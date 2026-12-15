@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "rev": 1,
+  "files": {
+    "data/poe2/campaign/guide-detail.json": {
+      "name": "campaign-guide-detail.json",
+      "size": 185430,
+      "sha256": "6b84aab47d5552556bef7ee548003657ca760415a18cdc8f2e8eee7aa84677b9"
+    },
+    "data/poe2/stash/layouts.json": {
+      "name": "stash-layouts.json",
+      "size": 27805,
+      "sha256": "ba8e30609851f2c466c00cdf67c5145e3d49e976a37b094ad442ef0392547fc7"
+    }
+  }
+}
