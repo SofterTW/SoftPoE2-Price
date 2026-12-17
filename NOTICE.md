@@ -1,6 +1,6 @@
 # 第三方授權聲明 / Third-party notices
 
-本程式(ExileAppraiser-PoE2)是 Hsiung-Shao 的 ExileAppraiser / 流亡鑑價 0.7.0(https://github.com/Hsiung-Shao/exile-appraiser ,MIT)的修改版,
+本程式(軟軟-POE2查價器 / SoftPoE2-Price)是 Hsiung-Shao 的 ExileAppraiser / 流亡鑑價 0.7.0(https://github.com/Hsiung-Shao/exile-appraiser ,MIT)的修改版,
 與原作者無關;修改部分同樣以 MIT 授權釋出。
 
 本專案(ExileAppraiser / 流亡鑑價)以 MIT 授權釋出(見 `LICENSE`)。以下元件之程式碼或資料被逐檔複製、
@@ -16,9 +16,7 @@
 | exile-leveling(HeartofPhos) | PoE1 章節助手:`data/poe1/campaign/guide.json` 的路線步驟(由 `seed/routes/act-*.txt` 以 `scripts/sync-campaign-guide.mjs` 轉出;區域 / 任務 / 頭目 / 獎勵名稱改取 GGPK),授權全文 `LICENSES/exile-leveling.MIT` | MIT | https://github.com/HeartofPhos/exile-leveling |
 | Exile UI(Lailloken) | PoE1 倉庫價格疊層:`data/poe1/stash/layouts.json`(由 `data/global/[stash-ninja] tabs.json` 的碎片頁三子頁轉出)與格子換算規則(`core/src/stash/layout.ts`,移植自 `modules/stash-ninja.ahk`);PoE2 倉庫版面 `data/poe2/stash/layouts.json` 同樣由它轉出 | MIT | https://github.com/Lailloken/Exile-UI |
 
-懸浮選單內建的密教速查表圖片 `renderer/public/cheatsheets/syndicate-3.29.webp` 由 El Rincón del Exiliado 產生
-(https://pathofexile.elrincondelexiliado.com/syndicate ,圖上保留其來源標示 elrincondelexiliado.com/syndicate),
-著作權屬原作者;該網站未標示授權條款。使用者可在懸浮選單改用自己匯入的圖片。
+懸浮選單的速查表不附帶任何圖片,只顯示使用者自己匯入的圖(2026-12-17 起;原本內建的第三方密教速查表因來源未標示授權而移除)。
 
 Path of Exile、遊戲內名詞、物品與相關資料為 Grinding Gear Games 所有。本專案與 GGG 無關,亦未獲其背書。
 `core/src/speedrun/areas.ts` 的劇情區域 id 與名稱取自 RePoE 匯出的 GGPK WorldAreas 表(https://github.com/repoe-fork ,`scripts/sync-speedrun-areas.mjs` 產生)。
