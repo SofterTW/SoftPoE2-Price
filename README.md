@@ -24,4 +24,8 @@ Path of Exile 2 繁中查價與攻略懸浮窗。在遊戲裡游標移到物品�
 
 ## 授權
 
-以 MIT 授權釋出。程式碼基於 Hsiung-Shao 的 [ExileAppraiser](https://github.com/Hsiung-Shao/exile-appraiser) 0.7.0（MIT）修改，與原作者和 Grinding Gear Games 無關；第三方元件見 `NOTICE.md`。
+以 GPL-3.0 授權釋出（全文見 `LICENSE`）。程式碼基於 Hsiung-Shao 的 [ExileAppraiser](https://github.com/Hsiung-Shao/exile-appraiser) 0.7.0（MIT）修改；「設定 › 工藝計算器」的機率引擎改寫自 poe2brain（GPL-3.0）。與原作者和 Grinding Gear Games 無關；第三方元件見 `NOTICE.md`。
+
+原始碼：每個版本的[下載頁](https://github.com/SofterTW/SoftPoE2-Price/releases)都附有 `SoftPoE2-Price-<版本>-source.zip`。
+
+Based on poe2brain by lifan-builds (https://github.com/lifan-builds/poe2brain)

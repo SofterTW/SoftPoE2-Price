@@ -1,9 +1,12 @@
 # 第三方授權聲明 / Third-party notices
 
 本程式(軟軟-POE2查價器 / SoftPoE2-Price)是 Hsiung-Shao 的 ExileAppraiser / 流亡鑑價 0.7.0(https://github.com/Hsiung-Shao/exile-appraiser ,MIT)的修改版,
-與原作者無關;修改部分同樣以 MIT 授權釋出。
+與原作者無關。2026-12-17 起內含由 poe2brain(GPL-3.0-only)衍生的工藝計算器(`craft-calc/`),**整個程式以 GPL-3.0-only 授權釋出**(全文見 `LICENSE`);
+原版 ExileAppraiser 的 MIT 授權全文保留在 `LICENSES/exile-appraiser.MIT`。
 
-本專案(ExileAppraiser / 流亡鑑價)以 MIT 授權釋出(見 `LICENSE`)。以下元件之程式碼或資料被逐檔複製、
+Based on poe2brain by lifan-builds (https://github.com/lifan-builds/poe2brain)
+
+原版 ExileAppraiser / 流亡鑑價以 MIT 授權釋出(見 `LICENSES/exile-appraiser.MIT`)。以下元件之程式碼或資料被逐檔複製、
 修改後併入本專案;各自的授權全文放在 `LICENSES/`。
 
 | 元件 | 用途 | 授權 | 來源 |
@@ -15,6 +18,7 @@
 | poe-disenchant-tool(deronek)與 @alserom 的 poe-dust gist | 拆粉排行:`data/dust/poe-dust.json`(由 `data/dust/poe-dust.js` 逐筆轉 JSON)的 goldCost / slots 與交叉比對用數值;數值最初由 @alserom 整理(https://gist.github.com/alserom/22bdd4106806cbd4f85a5cb8c4345c08) | MIT | https://github.com/deronek/poe-disenchant-tool |
 | exile-leveling(HeartofPhos) | PoE1 章節助手:`data/poe1/campaign/guide.json` 的路線步驟(由 `seed/routes/act-*.txt` 以 `scripts/sync-campaign-guide.mjs` 轉出;區域 / 任務 / 頭目 / 獎勵名稱改取 GGPK),授權全文 `LICENSES/exile-leveling.MIT` | MIT | https://github.com/HeartofPhos/exile-leveling |
 | Exile UI(Lailloken) | PoE1 倉庫價格疊層:`data/poe1/stash/layouts.json`(由 `data/global/[stash-ninja] tabs.json` 的碎片頁三子頁轉出)與格子換算規則(`core/src/stash/layout.ts`,移植自 `modules/stash-ninja.ahk`);PoE2 倉庫版面 `data/poe2/stash/layouts.json` 同樣由它轉出 | MIT | https://github.com/Lailloken/Exile-UI |
+| poe2brain(lifan-builds) | 設定 › 工藝計算器(`craft-calc/`,打包後在 `renderer/public/craft-calc/index.html`):機率引擎 `craft-calc/src/engine.js` 是 poe2brain `crafting/pool.py` 等的 JavaScript 移植(已修改),詞綴池 / 權重 / 通貨與預兆規則由 `craft-calc/build.py` 從 poe2brain 的資料匯出。Based on poe2brain by lifan-builds (https://github.com/lifan-builds/poe2brain);依其 GPL 第 7 條附加條款保留此標示、標明為修改版、不使用「poe2brain」名稱(條款全文 `LICENSES/poe2brain-ATTRIBUTION.md`) | GPL-3.0-only | https://github.com/lifan-builds/poe2brain |
 
 懸浮選單的速查表不附帶任何圖片,只顯示使用者自己匯入的圖(2026-12-17 起;原本內建的第三方密教速查表因來源未標示授權而移除)。
 
