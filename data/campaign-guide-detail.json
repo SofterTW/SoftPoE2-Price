@@ -213,25 +213,25 @@
    "act": 4,
    "id": "whaka",
    "title": "第 2 站：瓦卡帕努島 → 吟謠洞窟 → 交鯊魚鰭",
-   "note": "怪物等級約 47–48。拿第一塊武器部件、防禦永久加成、稀有項鍊、藏身處。"
+   "note": "怪物等級 46–47。拿第一塊武器部件、防禦永久加成、稀有項鍊、藏身處。"
   },
   {
    "act": 4,
    "id": "kin",
    "title": "第 3 站：金氏島 → 火山迷窟，救出馬提奇",
-   "note": "怪物等級約 48–49。拿高階符文、戒指，並解鎖悉妮蔻拉之眼。"
+   "note": "怪物等級 46–47。拿高階符文、戒指，並解鎖悉妮蔻拉之眼。"
   },
   {
    "act": 4,
    "id": "shrike",
    "title": "第 4 站：伯勞鳥之島",
-   "note": "怪物等級約 49。拿第二塊武器部件、最後一張地圖碎片、精魂寶石。"
+   "note": "怪物等級 46。拿第二塊武器部件、最後一張地圖碎片、精魂寶石。"
   },
   {
    "act": 4,
    "id": "prison",
    "title": "第 5 站：廢棄監獄 → 單獨禁閉室",
-   "note": "怪物等級約 50–51。拿藥劑永久加成，以及最後一塊武器部件。"
+   "note": "怪物等級 46–47。拿藥劑永久加成，以及最後一塊武器部件。"
   },
   {
    "act": 4,
@@ -243,7 +243,7 @@
    "act": 4,
    "id": "eye",
    "title": "第 7 站：悉妮蔻拉之眼 → 亡者之殿 → 祖靈的試煉，再去掠奪者之角",
-   "note": "怪物等級約 51–53。這站永久獎勵最多，不要趕。"
+   "note": "怪物等級 46–53：悉妮蔻拉之眼 46、亡者之殿 47、祖靈的試煉 51、掠奪者之角 53。這站永久獎勵最多，不要趕。"
   },
   {
    "act": 4,
@@ -297,7 +297,7 @@
    "act": 5,
    "id": "estate",
    "title": "第 6 站：高階聖堂莊園 → 地窖迴廊",
-   "note": "等級 58。找齊四個胸像。"
+   "note": "等級 58。找齊四個半身像。"
   },
   {
    "act": 5,
@@ -397,7 +397,8 @@
       {
        "en": "浮腫米勒",
        "zh": "浮腫米勒",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Bloated Miller"
       }
      ],
      "id": "1/river/a3",
@@ -421,7 +422,8 @@
          "t": "低頭衝過來時往旁邊翻滾。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Bloated Miller"
       }
      ]
     },
@@ -432,7 +434,8 @@
       {
        "en": "Clearfell Encampment",
        "zh": "皆伐營地",
-       "k": "area"
+       "k": "area",
+       "orig": "Clearfell Encampment"
       }
      ],
      "id": "1/river/a4",
@@ -468,12 +471,14 @@
       {
        "en": "Clearfell",
        "zh": "皆伐",
-       "k": "area"
+       "k": "area",
+       "orig": "Clearfell"
       },
       {
        "en": "Mud Burrow",
        "zh": "泥沼陋居",
-       "k": "area"
+       "k": "area",
+       "orig": "Mud Burrow"
       }
      ],
      "id": "1/clear/b1",
@@ -481,16 +486,17 @@
     },
     {
      "area": "G1_2",
-     "t": "地圖上有個神祕營地，殺掉守衛開{0}（Abandoned Stash），拿 1 級技能寶石。",
+     "t": "地圖上有個神祕營地，殺掉守衛開{0}，拿 1 級技能寶石。",
      "p": [
       {
-       "en": "被遺棄的箱子",
-       "zh": "被遺棄的箱子",
+       "en": "廢棄儲物箱",
+       "zh": "廢棄儲物箱",
        "k": "em"
       }
      ],
      "id": "1/clear/b2",
-     "st": 1
+     "st": 1,
+     "speedrunSkip": true
     },
     {
      "area": "G1_2",
@@ -499,7 +505,8 @@
       {
        "en": "腐敗獸群．貝伊拉",
        "zh": "腐敗獸群．貝伊拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Beira of the Rotten Pack"
       }
      ],
      "id": "1/clear/b3",
@@ -523,7 +530,8 @@
          "t": "地上的冰霜不要踩，會被緩速。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Beira of the Rotten Pack"
       }
      ]
     },
@@ -548,16 +556,19 @@
       {
        "en": "Mud Burrow",
        "zh": "泥沼陋居",
-       "k": "area"
+       "k": "area",
+       "orig": "Mud Burrow"
       },
       {
        "en": "吞噬獸",
        "zh": "吞噬獸",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Devourer"
       }
      ],
      "id": "1/clear/b5",
      "st": 1,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "吞噬獸",
@@ -581,7 +592,8 @@
          "t": "站在場地中間打，入口附近有酸液。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Devourer"
       }
      ]
     },
@@ -596,7 +608,8 @@
       }
      ],
      "id": "1/clear/b6",
-     "st": 1
+     "st": 1,
+     "speedrunSkip": true
     },
     {
      "area": "G1_2",
@@ -605,7 +618,8 @@
       {
        "en": "The Grelwood",
        "zh": "葛瑞爾林",
-       "k": "area"
+       "k": "area",
+       "orig": "The Grelwood"
       }
      ],
      "id": "1/clear/b7",
@@ -618,7 +632,8 @@
       {
        "en": "The Grelwood",
        "zh": "葛瑞爾林",
-       "k": "area"
+       "k": "area",
+       "orig": "The Grelwood"
       },
       {
        "en": "攝魂之樹",
@@ -641,11 +656,13 @@
       {
        "en": "荊棘懼怪",
        "zh": "荊棘懼怪",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Brambleghast"
       }
      ],
      "id": "1/tree/c2",
      "st": 2,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "荊棘懼怪",
@@ -665,7 +682,8 @@
          "t": "長出來的藤蔓先清掉。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Brambleghast"
       }
      ]
     },
@@ -680,7 +698,8 @@
       }
      ],
      "id": "1/tree/c3",
-     "st": 2
+     "st": 2,
+     "speedrunSkip": true
     },
     {
      "area": "G1_5",
@@ -689,7 +708,8 @@
       {
        "en": "The Red Vale",
        "zh": "赤谷",
-       "k": "area"
+       "k": "area",
+       "orig": "The Red Vale"
       }
      ],
      "id": "1/tree/c4",
@@ -715,7 +735,8 @@
       {
        "en": "鐵鏽之王",
        "zh": "鐵鏽之王",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Rust King"
       },
       {
        "en": "三件都要撿。",
@@ -748,7 +769,8 @@
          "t": "叫出的骷髏先清。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Rust King"
       }
      ]
     },
@@ -803,7 +825,8 @@
       {
        "en": "The Grim Tangle",
        "zh": "纏縛陰林",
-       "k": "area"
+       "k": "area",
+       "orig": "The Grim Tangle"
       }
      ],
      "id": "1/tomb/d1",
@@ -833,7 +856,8 @@
       }
      ],
      "id": "1/tomb/d3",
-     "st": 3
+     "st": 3,
+     "speedrunSkip": true
     },
     {
      "area": "G1_6",
@@ -842,11 +866,13 @@
       {
        "en": "腐敗的德魯伊．厄維格",
        "zh": "腐敗的德魯伊．厄維格",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Rotten Druid"
       }
      ],
      "id": "1/tomb/d4",
      "st": 3,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "腐敗的德魯伊．厄維格",
@@ -860,7 +886,8 @@
          "t": "聽到吼聲後會丟石頭，往側邊躲。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Rotten Druid"
       }
      ]
     },
@@ -871,7 +898,8 @@
       {
        "en": "Cemetery of the Eternals",
        "zh": "不朽帝國之墓",
-       "k": "area"
+       "k": "area",
+       "orig": "Cemetery of the Eternals"
       },
       {
        "en": "迷失者．拉克朗",
@@ -893,7 +921,8 @@
       }
      ],
      "id": "1/tomb/d6",
-     "st": 3
+     "st": 3,
+     "speedrunSkip": true
     },
     {
      "area": "G1_8",
@@ -902,12 +931,14 @@
       {
        "en": "Mausoleum of the Praetor",
        "zh": "政務官陵墓",
-       "k": "area"
+       "k": "area",
+       "orig": "Mausoleum of the Praetor"
       },
       {
        "en": "永恆政務官．德雷文",
        "zh": "永恆政務官．德雷文",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Draven, the Eternal Praetor"
       }
      ],
      "id": "1/tomb/d7",
@@ -935,7 +966,8 @@
          "t": "叫出的幽靈馬上清掉。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Draven, the Eternal Praetor"
       }
      ]
     },
@@ -946,12 +978,14 @@
       {
        "en": "Tomb of the Consort",
        "zh": "配偶的墓室",
-       "k": "area"
+       "k": "area",
+       "orig": "Tomb of the Consort"
       },
       {
        "en": "政務官配偶．阿席妮雅",
        "zh": "政務官配偶．阿席妮雅",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Asinia, the Praetor's Consort"
       }
      ],
      "id": "1/tomb/d8",
@@ -979,7 +1013,8 @@
          "t": "主動貼近她打，拉遠反而難躲。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Asinia, the Praetor's Consort"
       }
      ]
     },
@@ -995,7 +1030,8 @@
       {
        "en": "無盡悲歌的拉克朗",
        "zh": "無盡悲歌的拉克朗",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Lachlann of Endless Lament"
       }
      ],
      "id": "1/tomb/d9",
@@ -1019,7 +1055,8 @@
          "t": "鑽地的幽靈會追你，一直移動到牠冒出來。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Lachlann of Endless Lament"
       }
      ]
     },
@@ -1035,7 +1072,8 @@
       {
        "en": "Hunting Grounds",
        "zh": "獵場",
-       "k": "area"
+       "k": "area",
+       "orig": "Hunting Grounds"
       },
       {
        "en": "先點傳送點再回城",
@@ -1066,7 +1104,8 @@
       {
        "en": "Hunting Grounds",
        "zh": "獵場",
-       "k": "area"
+       "k": "area",
+       "orig": "Hunting Grounds"
       },
       {
        "en": "德爾溫",
@@ -1097,7 +1136,8 @@
       {
        "en": "鴉鈴",
        "zh": "鴉鈴",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Crowbell"
       }
      ],
      "id": "1/hunt/e3",
@@ -1125,7 +1165,8 @@
          "t": "每套連段打完才換你打。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Crowbell"
       }
      ]
     },
@@ -1150,7 +1191,8 @@
       {
        "en": "Freythorn",
        "zh": "弗雷索恩",
-       "k": "area"
+       "k": "area",
+       "orig": "Freythorn"
       },
       {
        "en": "三個小神壇",
@@ -1168,7 +1210,8 @@
       {
        "en": "迷霧之王",
        "zh": "迷霧之王",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The King in the Mists"
       }
      ],
      "id": "1/hunt/e6",
@@ -1192,7 +1235,8 @@
          "t": "他放出的圖騰要馬上打掉。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The King in the Mists"
       }
      ]
     },
@@ -1246,7 +1290,8 @@
       {
        "en": "Ogham Farmlands",
        "zh": "奧格姆農地",
-       "k": "area"
+       "k": "area",
+       "orig": "Ogham Farmlands"
       }
      ],
      "id": "1/village/f1",
@@ -1280,7 +1325,8 @@
      "t": "看到麥田圈就進去，打掉瘋狗群，拿 4 級技能寶石。",
      "p": [],
      "id": "1/village/f3",
-     "st": 5
+     "st": 5,
+     "speedrunSkip": true
     },
     {
      "area": "G1_13_2",
@@ -1289,7 +1335,8 @@
       {
        "en": "Ogham Village",
        "zh": "奧格姆村",
-       "k": "area"
+       "k": "area",
+       "orig": "Ogham Village"
       },
       {
        "en": "倫利的工作坊",
@@ -1303,7 +1350,18 @@
       }
      ],
      "id": "1/village/f4",
-     "st": 5
+     "st": 5,
+     "speedrunText": {
+      "t": "進{0}，點傳送點。倫利的工作坊（鍛造工具）跳過。",
+      "p": [
+       {
+        "en": "Ogham Village",
+        "zh": "奧格姆村",
+        "k": "area",
+        "orig": "Ogham Village"
+       }
+      ]
+     }
     },
     {
      "area": "G1_13_2",
@@ -1353,7 +1411,8 @@
       }
      ],
      "id": "1/village/f7",
-     "st": 5
+     "st": 5,
+     "speedrunSkip": true
     },
     {
      "area": "G1_13_2",
@@ -1367,7 +1426,8 @@
      ],
      "id": "1/village/f8",
      "st": 5,
-     "pick": true
+     "pick": true,
+     "speedrunSkip": true
     },
     {
      "area": "G1_13_2",
@@ -1376,7 +1436,8 @@
       {
        "en": "劊子手",
        "zh": "劊子手",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Executioner"
       }
      ],
      "id": "1/village/f9",
@@ -1408,7 +1469,8 @@
          "t": "叫出的士兵要一直清。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Executioner"
       }
      ]
     },
@@ -1432,7 +1494,8 @@
       {
        "en": "The Manor Ramparts",
        "zh": "宅第壁壘",
-       "k": "area"
+       "k": "area",
+       "orig": "The Manor Ramparts"
       },
       {
        "en": "蕾堤絲",
@@ -1441,7 +1504,18 @@
       }
      ],
      "id": "1/village/f11",
-     "st": 5
+     "st": 5,
+     "speedrunText": {
+      "t": "進{0}，點傳送點。先不用回營地領寶石。",
+      "p": [
+       {
+        "en": "The Manor Ramparts",
+        "zh": "宅第壁壘",
+        "k": "area",
+        "orig": "The Manor Ramparts"
+       }
+      ]
+     }
     },
     {
      "area": "G1_14",
@@ -1450,7 +1524,8 @@
       {
        "en": "The Manor Ramparts",
        "zh": "宅第壁壘",
-       "k": "area"
+       "k": "area",
+       "orig": "The Manor Ramparts"
       },
       {
        "en": "絞刑架",
@@ -1460,11 +1535,29 @@
       {
        "en": "Ogham Manor",
        "zh": "奧格姆宅第",
-       "k": "area"
+       "k": "area",
+       "orig": "Ogham Manor"
       }
      ],
      "id": "1/manor/g1",
-     "st": 6
+     "st": 6,
+     "speedrunText": {
+      "t": "傳送到{0}，往前進{1}。絞刑架跳過。",
+      "p": [
+       {
+        "en": "The Manor Ramparts",
+        "zh": "宅第壁壘",
+        "k": "area",
+        "orig": "The Manor Ramparts"
+       },
+       {
+        "en": "Ogham Manor",
+        "zh": "奧格姆宅第",
+        "k": "area",
+        "orig": "Ogham Manor"
+       }
+      ]
+     }
     },
     {
      "area": "G1_15",
@@ -1478,7 +1571,8 @@
       {
        "en": "存活儀式．燭光",
        "zh": "存活儀式．燭光",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Candlemass, the Living Rite"
       }
      ],
      "id": "1/manor/g2",
@@ -1506,7 +1600,8 @@
          "t": "噴火會跟著你轉，繞著他跑。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Candlemass, the Living Rite"
       }
      ]
     },
@@ -1544,7 +1639,8 @@
       {
        "en": "吉恩諾伯爵",
        "zh": "吉恩諾伯爵",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Count Geonor"
       }
      ],
      "id": "1/manor/g5",
@@ -1564,7 +1660,8 @@
           }
          ]
         }
-       ]
+       ],
+       "orig": "Count Geonor"
       },
       {
        "name": "狼形",
@@ -1613,7 +1710,8 @@
       {
        "en": "遺忘墓穴",
        "zh": "遺忘墓穴",
-       "k": "em"
+       "k": "em",
+       "orig": "Lost Catacombs"
       },
       {
        "en": "只有一個來源寫到步驟",
@@ -1622,7 +1720,8 @@
       }
      ],
      "id": "1/end1/h2",
-     "st": 7
+     "st": 7,
+     "speedrunSkip": true
     },
     {
      "area": "G1_town",
@@ -1635,7 +1734,8 @@
       }
      ],
      "id": "1/end1/h3",
-     "st": 7
+     "st": 7,
+     "speedrunSkip": true
     },
     {
      "area": "G1_town",
@@ -1680,7 +1780,11 @@
      "t": "沿懸崖找鬣狗人，路上的營地有一個稀有寶箱，順手開。",
      "p": [],
      "id": "2/outskirt/a2",
-     "st": 8
+     "st": 8,
+     "speedrunText": {
+      "t": "沿懸崖找鬣狗人。",
+      "p": []
+     }
     },
     {
      "area": "G2_1",
@@ -1689,7 +1793,8 @@
       {
        "en": "撕裂者",
        "zh": "撕裂者",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Rathbreaker"
       }
      ],
      "id": "2/outskirt/a3",
@@ -1713,7 +1818,8 @@
          "t": "他跳走時小怪會湧上來，用範圍技能清。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Rathbreaker"
       }
      ]
     },
@@ -1729,7 +1835,8 @@
       {
        "en": "The Ardura Caravan",
        "zh": "阿杜拉車隊",
-       "k": "area"
+       "k": "area",
+       "orig": "The Ardura Caravan"
       }
      ],
      "id": "2/outskirt/a4",
@@ -1765,7 +1872,8 @@
       {
        "en": "Mawdun Quarry",
        "zh": "莫頓挖石場",
-       "k": "area"
+       "k": "area",
+       "orig": "Mawdun Quarry"
       },
       {
        "en": "巧匠石",
@@ -1774,7 +1882,18 @@
       }
      ],
      "id": "2/mine/b1",
-     "st": 9
+     "st": 9,
+     "speedrunText": {
+      "t": "沙漠地圖選{0}，過橋往前找礦坑入口。",
+      "p": [
+       {
+        "en": "Mawdun Quarry",
+        "zh": "莫頓挖石場",
+        "k": "area",
+        "orig": "Mawdun Quarry"
+       }
+      ]
+     }
     },
     {
      "area": "G2_10_2",
@@ -1783,11 +1902,23 @@
       {
        "en": "Mawdun Mine",
        "zh": "莫頓礦坑",
-       "k": "area"
+       "k": "area",
+       "orig": "Mawdun Mine"
       }
      ],
      "id": "2/mine/b2",
-     "st": 9
+     "st": 9,
+     "speedrunText": {
+      "t": "進{0}，點傳送點。",
+      "p": [
+       {
+        "en": "Mawdun Mine",
+        "zh": "莫頓礦坑",
+        "k": "area",
+        "orig": "Mawdun Mine"
+       }
+      ]
+     }
     },
     {
      "area": "G2_10_2",
@@ -1796,7 +1927,8 @@
       {
        "en": "恐懼工程師．魯賈",
        "zh": "恐懼工程師．魯賈",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Rudja, the Dread Engineer"
       }
      ],
      "id": "2/mine/b3",
@@ -1816,7 +1948,8 @@
           }
          ]
         }
-       ]
+       ],
+       "orig": "Rudja, the Dread Engineer"
       }
      ]
     },
@@ -1858,7 +1991,8 @@
       {
        "en": "Traitor's Passage",
        "zh": "叛徒之路",
-       "k": "area"
+       "k": "area",
+       "orig": "Traitor's Passage"
       }
      ],
      "id": "2/gates/c1",
@@ -1897,7 +2031,8 @@
       {
        "en": "叛徒．芭芭拉",
        "zh": "叛徒．芭芭拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Balbala, the Traitor"
       },
       {
        "en": "芭芭拉的巨靈之幣",
@@ -1935,7 +2070,8 @@
          "t": "燃燒匕首會追蹤，繞圈跑。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Balbala, the Traitor"
       }
      ]
     },
@@ -1946,7 +2082,8 @@
       {
        "en": "The Halani Gates",
        "zh": "哈拉妮關口",
-       "k": "area"
+       "k": "area",
+       "orig": "The Halani Gates"
       }
      ],
      "id": "2/gates/c5",
@@ -1972,7 +2109,8 @@
       {
        "en": "崛起之王．賈嫚拉",
        "zh": "崛起之王．賈嫚拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Jamanra, the Risen King"
       }
      ],
      "id": "2/gates/c7",
@@ -2000,7 +2138,8 @@
          "t": "不要在場地邊緣打。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Jamanra, the Risen King"
       }
      ]
     },
@@ -2036,7 +2175,8 @@
       {
        "en": "Keth",
        "zh": "凱斯城",
-       "k": "area"
+       "k": "area",
+       "orig": "Keth"
       }
      ],
      "id": "2/keth/d1",
@@ -2072,7 +2212,8 @@
       {
        "en": "蟒蛇女王．卡巴拉",
        "zh": "蟒蛇女王．卡巴拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Kabala, Constrictor Queen"
       }
      ],
      "id": "2/keth/d3",
@@ -2100,7 +2241,8 @@
          "t": "留一瓶滿的生命藥劑應付中毒。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Kabala, Constrictor Queen"
       }
      ]
     },
@@ -2125,7 +2267,8 @@
       {
        "en": "The Lost City",
        "zh": "失落之城",
-       "k": "area"
+       "k": "area",
+       "orig": "The Lost City"
       },
       {
        "en": "黃金墓穴",
@@ -2134,7 +2277,18 @@
       }
      ],
      "id": "2/keth/d5",
-     "st": 11
+     "st": 11,
+     "speedrunText": {
+      "t": "進{0}，點傳送點。黃金墓穴（凱斯的第九寶藏）跳過。",
+      "p": [
+       {
+        "en": "The Lost City",
+        "zh": "失落之城",
+        "k": "area",
+        "orig": "The Lost City"
+       }
+      ]
+     }
     },
     {
      "area": "G2_4_2",
@@ -2143,7 +2297,8 @@
       {
        "en": "Buried Shrines",
        "zh": "掩埋神殿",
-       "k": "area"
+       "k": "area",
+       "orig": "Buried Shrines"
       }
      ],
      "id": "2/keth/d6",
@@ -2161,7 +2316,8 @@
      ],
      "id": "2/keth/d7",
      "st": 11,
-     "pick": true
+     "pick": true,
+     "speedrunSkip": true
     },
     {
      "area": "G2_4_3",
@@ -2170,7 +2326,8 @@
       {
        "en": "遺忘之子．阿薩里恩",
        "zh": "遺忘之子．阿薩里恩",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Azarian, the Forsaken Son"
       }
      ],
      "id": "2/keth/d8",
@@ -2198,7 +2355,8 @@
          "t": "火浪橫掃時翻滾穿過去。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Azarian, the Forsaken Son"
       }
      ]
     },
@@ -2245,7 +2403,8 @@
       {
        "en": "Mastodon Badlands",
        "zh": "乳齒象惡地",
-       "k": "area"
+       "k": "area",
+       "orig": "Mastodon Badlands"
       }
      ],
      "id": "2/bone/e1",
@@ -2256,7 +2415,8 @@
      "t": "找到巨大的骨頭神壇，開稀有寶箱拿 2 級輔助寶石。",
      "p": [],
      "id": "2/bone/e2",
-     "st": 12
+     "st": 12,
+     "speedrunSkip": true
     },
     {
      "area": "G2_5_1",
@@ -2265,16 +2425,19 @@
       {
        "en": "無光通道",
        "zh": "無光通道",
-       "k": "em"
+       "k": "em",
+       "orig": "Lightless Passage"
       },
       {
        "en": "靈魂之井",
        "zh": "靈魂之井",
-       "k": "em"
+       "k": "em",
+       "orig": "The Well of Souls"
       }
      ],
      "id": "2/bone/e3",
-     "st": 12
+     "st": 12,
+     "speedrunSkip": true
     },
     {
      "area": "G2_5_2",
@@ -2283,7 +2446,8 @@
       {
        "en": "The Bone Pits",
        "zh": "骨坑",
-       "k": "area"
+       "k": "area",
+       "orig": "The Bone Pits"
       },
       {
        "en": "看到鬣狗人就殺",
@@ -2340,7 +2504,8 @@
          "t": "坐騎會直線衝鋒，不要站在牠正前方。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Iktab, the Deathlord / Ekbab, Ancient Steed"
       }
      ]
     },
@@ -2369,7 +2534,8 @@
       {
        "en": "Valley of the Titans",
        "zh": "泰坦之谷",
-       "k": "area"
+       "k": "area",
+       "orig": "Valley of the Titans"
       }
      ],
      "id": "2/titan/f1",
@@ -2406,7 +2572,7 @@
      "id": "2/titan/f3",
      "st": 13,
      "pick": true,
-     "perm": "古老誓約：護符欄位 +1"
+     "perm": "遠古誓言：護符欄位 +1"
     },
     {
      "area": "G2_6",
@@ -2428,11 +2594,23 @@
       {
        "en": "The Titan Grotto",
        "zh": "泰坦石窟",
-       "k": "area"
+       "k": "area",
+       "orig": "The Titan Grotto"
       }
      ],
      "id": "2/titan/f5",
-     "st": 13
+     "st": 13,
+     "speedrunText": {
+      "t": "進{0}，點傳送點。",
+      "p": [
+       {
+        "en": "The Titan Grotto",
+        "zh": "泰坦石窟",
+        "k": "area",
+        "orig": "The Titan Grotto"
+       }
+      ]
+     }
     },
     {
      "area": "G2_7",
@@ -2441,7 +2619,8 @@
       {
        "en": "巨像．札爾瑪拉斯",
        "zh": "巨像．札爾瑪拉斯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Zalmarath, the Colossus"
       },
       {
        "en": "火焰紅寶石",
@@ -2484,7 +2663,8 @@
          "t": "邊緣飛來的構造體會自爆，先打掉。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Zalmarath, the Colossus"
       }
      ]
     },
@@ -2513,7 +2693,8 @@
       {
        "en": "Trial of the Sekhemas",
        "zh": "絲克瑪試煉",
-       "k": "area"
+       "k": "area",
+       "orig": "Trial of the Sekhemas"
       },
       {
        "en": "芭芭拉的巨靈之幣",
@@ -2539,20 +2720,28 @@
     },
     {
      "area": "G2_13",
-     "t": "走到最後，打倒守關頭目 Rattlecage。",
-     "p": [],
+     "t": "走到最後，打倒守關頭目{0}。",
+     "p": [
+      {
+       "en": "大地粉碎者．魔籠",
+       "zh": "大地粉碎者．魔籠",
+       "k": "kill",
+       "orig": "Rattlecage, the Earthbreaker"
+      }
+     ],
      "id": "2/ascend/g3",
      "st": 14,
      "boss": [
       {
-       "name": "Rattlecage",
+       "name": "大地粉碎者．魔籠",
        "note": "火焰＋落石。",
        "tips": [
         {
          "t": "一直移動，不要被落石砸到。榮譽比輸出重要，打一下就走。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Rattlecage, the Earthbreaker"
       }
      ]
     },
@@ -2585,7 +2774,8 @@
       {
        "en": "Traitor's Passage",
        "zh": "叛徒之路",
-       "k": "area"
+       "k": "area",
+       "orig": "Traitor's Passage"
       },
       {
        "en": "吹響號角",
@@ -2608,7 +2798,8 @@
       {
        "en": "Deshar",
        "zh": "戴斯哈",
-       "k": "area"
+       "k": "area",
+       "orig": "Deshar"
       }
      ],
      "id": "2/spire/h2",
@@ -2616,8 +2807,13 @@
     },
     {
      "area": "G2_8",
-     "t": "一進來附近有一具名叫 The Unremembered 的屍體，點它拿{0}。",
+     "t": "一進來附近有一具名叫{0}的屍體，點它拿{1}。",
      "p": [
+      {
+       "en": "忘卻",
+       "zh": "忘卻",
+       "k": "em"
+      },
       {
        "en": "巧匠石",
        "zh": "巧匠石",
@@ -2625,7 +2821,8 @@
       }
      ],
      "id": "2/spire/h3",
-     "st": 15
+     "st": 15,
+     "speedrunSkip": true
     },
     {
      "area": "G2_8",
@@ -2656,7 +2853,8 @@
       }
      ],
      "id": "2/spire/h5",
-     "st": 15
+     "st": 15,
+     "speedrunSkip": true
     },
     {
      "area": "G2_9_1",
@@ -2665,11 +2863,29 @@
       {
        "en": "Path of Mourning",
        "zh": "悼念之路",
-       "k": "area"
+       "k": "area",
+       "orig": "Path of Mourning"
       }
      ],
      "id": "2/spire/h6",
-     "st": 15
+     "st": 15,
+     "speedrunText": {
+      "t": "進{0}，點傳送點，直接往{1}走。",
+      "p": [
+       {
+        "en": "Path of Mourning",
+        "zh": "悼念之路",
+        "k": "area",
+        "orig": "Path of Mourning"
+       },
+       {
+        "en": "The Spires of Deshar",
+        "zh": "戴斯哈尖塔",
+        "k": "area",
+        "orig": "The Spires of Deshar"
+       }
+      ]
+     }
     },
     {
      "area": "G2_9_2",
@@ -2678,7 +2894,8 @@
       {
        "en": "The Spires of Deshar",
        "zh": "戴斯哈尖塔",
-       "k": "area"
+       "k": "area",
+       "orig": "The Spires of Deshar"
       }
      ],
      "id": "2/spire/h7",
@@ -2691,7 +2908,8 @@
       {
        "en": "卡洛翰的姐妹",
        "zh": "卡洛翰的姐妹",
-       "k": "em"
+       "k": "em",
+       "orig": "Sisters of Garukhan"
       },
       {
        "en": "旁邊的雕像會全部活過來",
@@ -2710,7 +2928,8 @@
       {
        "en": "玷汙者托爾．谷爾",
        "zh": "玷汙者托爾．谷爾",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Tor Gul, the Defiler"
       }
      ],
      "id": "2/spire/h9",
@@ -2742,7 +2961,8 @@
          "t": "毒池會叫出骷髏，順手清。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Tor Gul, the Defiler"
       }
      ]
     },
@@ -2790,7 +3010,8 @@
       {
        "en": "Dreadnought",
        "zh": "無畏隊",
-       "k": "area"
+       "k": "area",
+       "orig": "Dreadnought"
       }
      ],
      "id": "2/dread/i1",
@@ -2823,7 +3044,8 @@
       {
        "en": "憎惡者．賈嫚拉",
        "zh": "憎惡者．賈嫚拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Jamanra, the Abomination"
       }
      ],
      "id": "2/dread/i4",
@@ -2857,7 +3079,8 @@
          "t": "第二階段出招更快，藥劑留到這裡。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Jamanra, the Abomination"
       }
      ]
     },
@@ -2882,7 +3105,8 @@
       {
        "en": "泰坦之顱",
        "zh": "泰坦之顱",
-       "k": "em"
+       "k": "em",
+       "orig": "Skull of the Titan"
       },
       {
        "en": "先跳過",
@@ -2891,7 +3115,8 @@
       }
      ],
      "id": "2/end2/j2",
-     "st": 17
+     "st": 17,
+     "speedrunSkip": true
     },
     {
      "area": "G2_town",
@@ -2904,7 +3129,8 @@
       }
      ],
      "id": "2/end2/j3",
-     "st": 17
+     "st": 17,
+     "speedrunSkip": true
     },
     {
      "area": "G2_town",
@@ -2930,7 +3156,8 @@
       {
        "en": "Sandswept Marsh",
        "zh": "風沙沼澤",
-       "k": "area"
+       "k": "area",
+       "orig": "Sandswept Marsh"
       }
      ],
      "id": "2/end2/j5",
@@ -2959,14 +3186,16 @@
       }
      ],
      "id": "3/marsh/a2",
-     "st": 18
+     "st": 18,
+     "speedrunSkip": true
     },
     {
      "area": "G3_1",
      "t": "看到吊樹，點旁邊的屍體拿一枚魔法戒指。",
      "p": [],
      "id": "3/marsh/a3",
-     "st": 18
+     "st": 18,
+     "speedrunSkip": true
     },
     {
      "area": "G3_1",
@@ -2975,11 +3204,13 @@
       {
        "en": "根淤",
        "zh": "根淤",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Rootdredge"
       }
      ],
      "id": "3/marsh/a4",
      "st": 18,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "根淤",
@@ -2999,7 +3230,8 @@
          "t": "他會引爆屍體，離屍體堆遠一點。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Rootdredge"
       }
      ]
     },
@@ -3010,7 +3242,8 @@
       {
        "en": "Ziggurat Encampment",
        "zh": "高地神塔營地",
-       "k": "area"
+       "k": "area",
+       "orig": "Ziggurat Encampment"
       }
      ],
      "id": "3/marsh/a5",
@@ -3051,7 +3284,8 @@
       {
        "en": "Jungle Ruins",
        "zh": "叢林遺跡",
-       "k": "area"
+       "k": "area",
+       "orig": "Jungle Ruins"
       }
      ],
      "id": "3/jungle/b1",
@@ -3064,7 +3298,8 @@
       {
        "en": "神威銀拳",
        "zh": "神威銀拳",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Mighty Silverfist"
       },
       {
        "en": "專精之書",
@@ -3097,7 +3332,8 @@
          "t": "地上有標記就離開。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Mighty Silverfist"
       }
      ]
     },
@@ -3122,11 +3358,13 @@
       {
        "en": "Infested Barrens",
        "zh": "感染荒地",
-       "k": "area"
+       "k": "area",
+       "orig": "Infested Barrens"
       }
      ],
      "id": "3/jungle/b4",
-     "st": 19
+     "st": 19,
+     "speedrunSkip": true
     },
     {
      "area": "G3_4",
@@ -3135,7 +3373,8 @@
       {
        "en": "The Venom Crypts",
        "zh": "劇毒墓穴",
-       "k": "area"
+       "k": "area",
+       "orig": "The Venom Crypts"
       }
      ],
      "id": "3/jungle/b5",
@@ -3214,7 +3453,8 @@
       {
        "en": "Infested Barrens",
        "zh": "感染荒地",
-       "k": "area"
+       "k": "area",
+       "orig": "Infested Barrens"
       },
       {
        "en": "艾瓦",
@@ -3237,11 +3477,13 @@
       {
        "en": "Chimeral Wetlands",
        "zh": "龍蜥濕地",
-       "k": "area"
+       "k": "area",
+       "orig": "Chimeral Wetlands"
       }
      ],
      "id": "3/machine/c2",
-     "st": 20
+     "st": 20,
+     "speedrunSkip": true
     },
     {
      "area": "G3_5",
@@ -3250,16 +3492,35 @@
       {
        "en": "Chimeral Wetlands",
        "zh": "龍蜥濕地",
-       "k": "area"
+       "k": "area",
+       "orig": "Chimeral Wetlands"
       },
       {
        "en": "The Temple of Chaos",
        "zh": "混沌神殿",
-       "k": "area"
+       "k": "area",
+       "orig": "The Temple of Chaos"
       }
      ],
      "id": "3/machine/c3",
-     "st": 20
+     "st": 20,
+     "speedrunText": {
+      "t": "進{0}，點傳送點。找到被破壞的營地看那本日記，會標出{1}的位置，第二次昇華要用。",
+      "p": [
+       {
+        "en": "Chimeral Wetlands",
+        "zh": "龍蜥濕地",
+        "k": "area",
+        "orig": "Chimeral Wetlands"
+       },
+       {
+        "en": "The Temple of Chaos",
+        "zh": "混沌神殿",
+        "k": "area",
+        "orig": "The Temple of Chaos"
+       }
+      ]
+     }
     },
     {
      "area": "G3_5",
@@ -3268,7 +3529,8 @@
       {
        "en": "龍蜥．欽路錫安",
        "zh": "龍蜥．欽路錫安",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Xyclucian, the Chimera"
       },
       {
        "en": "龍蜥最後通牒雕刻",
@@ -3306,7 +3568,8 @@
          "t": "翻滾留給俯衝。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Xyclucian, the Chimera"
       }
      ]
     },
@@ -3317,7 +3580,8 @@
       {
        "en": "Jiquani's Machinarium",
        "zh": "吉卡尼的機械迷城",
-       "k": "area"
+       "k": "area",
+       "orig": "Jiquani's Machinarium"
       },
       {
        "en": "艾瓦",
@@ -3357,7 +3621,17 @@
       }
      ],
      "id": "3/machine/c7",
-     "st": 20
+     "st": 20,
+     "speedrunText": {
+      "t": "繼續找核心，還要兩顆：一顆開{0}的房間，一顆開往聖域的門。放三個寶箱的補給室跳過。",
+      "p": [
+       {
+        "en": "黑顎",
+        "zh": "黑顎",
+        "k": "em"
+       }
+      ]
+     }
     },
     {
      "area": "G3_6_1",
@@ -3366,7 +3640,8 @@
       {
        "en": "遺忘的黑顎",
        "zh": "遺忘的黑顎",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Blackjaw, the Remnant"
       }
      ],
      "id": "3/machine/c8",
@@ -3390,7 +3665,8 @@
           }
          ]
         }
-       ]
+       ],
+       "orig": "Blackjaw, the Remnant"
       }
      ]
     },
@@ -3415,7 +3691,8 @@
       {
        "en": "Jiquani's Sanctum",
        "zh": "吉卡尼的聖域",
-       "k": "area"
+       "k": "area",
+       "orig": "Jiquani's Sanctum"
       }
      ],
      "id": "3/machine/c10",
@@ -3471,7 +3748,8 @@
       }
      ],
      "id": "3/sanctum/d4",
-     "st": 21
+     "st": 21,
+     "speedrunSkip": true
     },
     {
      "area": "G3_6_2",
@@ -3493,7 +3771,8 @@
       {
        "en": "核心守衛．茲科亞特",
        "zh": "核心守衛．茲科亞特",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Zicoatl, Warden of the Core"
       },
       {
        "en": "大型靈魂核心",
@@ -3530,7 +3809,8 @@
          "t": "閃電導管充電時，不要站在兩座發亮的台座中間。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Zicoatl, Warden of the Core"
       }
      ]
     },
@@ -3541,7 +3821,8 @@
       {
        "en": "Jungle Ruins",
        "zh": "叢林遺跡",
-       "k": "area"
+       "k": "area",
+       "orig": "Jungle Ruins"
       }
      ],
      "id": "3/water/e1",
@@ -3554,7 +3835,8 @@
       {
        "en": "The Matlan Waterways",
        "zh": "瑪特蘭水道",
-       "k": "area"
+       "k": "area",
+       "orig": "The Matlan Waterways"
       }
      ],
      "id": "3/water/e2",
@@ -3578,7 +3860,8 @@
      "t": "路邊掛著頭骨的小屋可以進去打，會掉大瓶的生命藥劑。",
      "p": [],
      "id": "3/water/e4",
-     "st": 22
+     "st": 22,
+     "speedrunSkip": true
     },
     {
      "area": "G3_2_2",
@@ -3591,7 +3874,8 @@
       }
      ],
      "id": "3/water/e5",
-     "st": 22
+     "st": 22,
+     "speedrunSkip": true
     },
     {
      "area": "G3_2_2",
@@ -3613,7 +3897,8 @@
       {
        "en": "The Azak Bog",
        "zh": "阿札克泥沼",
-       "k": "area"
+       "k": "area",
+       "orig": "The Azak Bog"
       },
       {
        "en": "瑟維",
@@ -3640,7 +3925,8 @@
       }
      ],
      "id": "3/water/e8",
-     "st": 22
+     "st": 22,
+     "speedrunSkip": true
     },
     {
      "area": "G3_7",
@@ -3649,7 +3935,8 @@
       {
        "en": "沼澤女巫．尹娜杜克",
        "zh": "沼澤女巫．尹娜杜克",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Ignagduk, the Bog Witch"
       }
      ],
      "id": "3/water/e9",
@@ -3677,7 +3964,8 @@
          "t": "火牆和火浪要找縫隙穿過去。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Ignagduk, the Bog Witch"
       }
      ]
     },
@@ -3698,7 +3986,17 @@
      ],
      "id": "3/water/e10",
      "st": 22,
-     "perm": "尹娜杜克：精魂 +30"
+     "perm": "尹娜杜克：精魂 +30",
+     "speedrunText": {
+      "t": "撿{0}，右鍵使用，精魂永久 +30。",
+      "p": [
+       {
+        "en": "傑洛特顱骨",
+        "zh": "傑洛特顱骨",
+        "k": "em"
+       }
+      ]
+     }
     },
     {
      "area": "G3_town",
@@ -3711,7 +4009,8 @@
       }
      ],
      "id": "3/water/e11",
-     "st": 22
+     "st": 22,
+     "speedrunSkip": true
     },
     {
      "area": "G3_5",
@@ -3720,12 +4019,14 @@
       {
        "en": "Chimeral Wetlands",
        "zh": "龍蜥濕地",
-       "k": "area"
+       "k": "area",
+       "orig": "Chimeral Wetlands"
       },
       {
        "en": "The Temple of Chaos",
        "zh": "混沌神殿",
-       "k": "area"
+       "k": "area",
+       "orig": "The Temple of Chaos"
       }
      ],
      "id": "3/chaos/f1",
@@ -3789,7 +4090,8 @@
       {
        "en": "The Drowned City",
        "zh": "淹沒之城",
-       "k": "area"
+       "k": "area",
+       "orig": "The Drowned City"
       },
       {
        "en": "奧斯瓦德",
@@ -3820,11 +4122,13 @@
       {
        "en": "The Molten Vault",
        "zh": "熔岩寶庫",
-       "k": "area"
+       "k": "area",
+       "orig": "The Molten Vault"
       }
      ],
      "id": "3/drown/g3",
-     "st": 24
+     "st": 24,
+     "speedrunSkip": true
     },
     {
      "area": "G3_9",
@@ -3833,7 +4137,8 @@
       {
        "en": "冶煉師範．梅克圖",
        "zh": "冶煉師範．梅克圖",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Mektul, the Forgemaster"
       },
       {
        "en": "卡瑪薩之錘",
@@ -3843,6 +4148,7 @@
      ],
      "id": "3/drown/g4",
      "st": 24,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "冶煉師範．梅克圖",
@@ -3860,13 +4166,14 @@
          "t": "熔金倒下來時站到高台上。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Mektul, the Forgemaster"
       }
      ]
     },
     {
      "area": "G3_town",
-     "t": "把錘子交給{0}，解鎖{1}（Forgemaster’s Bench），再領 1,000 金幣、技能寶石和巧匠石。每個聯盟只要做一次。",
+     "t": "把錘子交給{0}，解鎖{1}（{2}），再領 1,000 金幣、技能寶石和巧匠石。每個聯盟只要做一次。",
      "p": [
       {
        "en": "奧斯瓦德",
@@ -3877,10 +4184,16 @@
        "en": "三合一工作台",
        "zh": "三合一工作台",
        "k": "em"
+      },
+      {
+       "en": "鑄匠台",
+       "zh": "鑄匠台",
+       "k": "em"
       }
      ],
      "id": "3/drown/g5",
-     "st": 24
+     "st": 24,
+     "speedrunSkip": true
     },
     {
      "area": "G3_8",
@@ -3889,7 +4202,8 @@
       {
        "en": "Apex of Filth",
        "zh": "污垢頂峰",
-       "k": "area"
+       "k": "area",
+       "orig": "Apex of Filth"
       }
      ],
      "id": "3/drown/g6",
@@ -3906,16 +4220,18 @@
       }
      ],
      "id": "3/drown/g7",
-     "st": 24
+     "st": 24,
+     "speedrunSkip": true
     },
     {
      "area": "G3_11",
-     "t": "打 {0}，撿{1}。",
+     "t": "打{0}，撿{1}。",
      "p": [
       {
-       "en": "Queen of Filth",
-       "zh": "Queen of Filth",
-       "k": "kill"
+       "en": "污垢女王",
+       "zh": "污垢女王",
+       "k": "kill",
+       "orig": "The Queen of Filth"
       },
       {
        "en": "神殿大門神像",
@@ -3927,7 +4243,7 @@
      "st": 24,
      "boss": [
       {
-       "name": "Queen of Filth",
+       "name": "污垢女王",
        "note": "混沌＋物理。",
        "tips": [
         {
@@ -3948,7 +4264,8 @@
          "t": "她舉高身體就是要砸，往側邊滾。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Queen of Filth"
       }
      ]
     },
@@ -3964,7 +4281,8 @@
       {
        "en": "Temple of Kopec",
        "zh": "科佩克神殿",
-       "k": "area"
+       "k": "area",
+       "orig": "Temple of Kopec"
       }
      ],
      "id": "3/drown/g9",
@@ -3997,7 +4315,8 @@
       {
        "en": "豔陽神聖主教．凱亞祖利",
        "zh": "豔陽神聖主教．凱亞祖利",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Ketzuli, High Priest of the Sun"
       }
      ],
      "id": "3/kopec/h3",
@@ -4025,7 +4344,8 @@
          "t": "他衝刺完會停一下，那時候輸出。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Ketzuli, High Priest of the Sun"
       }
      ]
     },
@@ -4054,7 +4374,8 @@
       {
        "en": "Utzaal",
        "zh": "奧札爾",
-       "k": "area"
+       "k": "area",
+       "orig": "Utzaal"
       }
      ],
      "id": "3/kopec/h5",
@@ -4067,7 +4388,8 @@
       {
        "en": "Utzaal",
        "zh": "奧札爾",
-       "k": "area"
+       "k": "area",
+       "orig": "Utzaal"
       }
      ],
      "id": "3/past/i1",
@@ -4084,7 +4406,8 @@
       }
      ],
      "id": "3/past/i2",
-     "st": 26
+     "st": 26,
+     "speedrunSkip": true
     },
     {
      "area": "G3_14",
@@ -4097,7 +4420,8 @@
       }
      ],
      "id": "3/past/i3",
-     "st": 26
+     "st": 26,
+     "speedrunSkip": true
     },
     {
      "area": "G3_14",
@@ -4129,7 +4453,8 @@
       {
        "en": "邪魔毒蛇．納普阿茲",
        "zh": "邪魔毒蛇．納普阿茲",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Viper Napuatzi"
       }
      ],
      "id": "3/past/i5",
@@ -4157,7 +4482,8 @@
          "t": "她死後士兵會全部衝上來，先別放鬆。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Viper Napuatzi"
       }
      ]
     },
@@ -4168,7 +4494,8 @@
       {
        "en": "Aggorat",
        "zh": "阿戈拉",
-       "k": "area"
+       "k": "area",
+       "orig": "Aggorat"
       }
      ],
      "id": "3/past/i6",
@@ -4207,7 +4534,8 @@
       {
        "en": "The Black Chambers",
        "zh": "漆黑密室",
-       "k": "area"
+       "k": "area",
+       "orig": "The Black Chambers"
       }
      ],
      "id": "3/past/i9",
@@ -4245,7 +4573,8 @@
       {
        "en": "皇家奇術師．多里亞尼",
        "zh": "皇家奇術師．多里亞尼",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Doryani, Royal Thaumaturge"
       }
      ],
      "id": "3/doryani/j3",
@@ -4267,7 +4596,8 @@
          "t": "藥劑留給下一場。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Doryani, Royal Thaumaturge"
       }
      ]
     },
@@ -4278,7 +4608,8 @@
       {
        "en": "多里亞尼的凱旋",
        "zh": "多里亞尼的凱旋",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Doryani's Triumph"
       }
      ],
      "id": "3/doryani/j4",
@@ -4302,7 +4633,8 @@
          "t": "地上的閃電陷阱不要踩。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Doryani's Triumph"
       }
      ]
     },
@@ -4344,7 +4676,8 @@
       }
      ],
      "id": "3/end3/k3",
-     "st": 28
+     "st": 28,
+     "speedrunSkip": true
     },
     {
      "area": "G3_town",
@@ -4365,7 +4698,8 @@
       {
        "en": "Kingsmarch",
        "zh": "金司馬區",
-       "k": "area"
+       "k": "area",
+       "orig": "Kingsmarch"
       }
      ],
      "id": "3/end3/k5",
@@ -4462,7 +4796,8 @@
       }
      ],
      "id": "4/start/a6",
-     "st": 29
+     "st": 29,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -4475,7 +4810,8 @@
       }
      ],
      "id": "4/start/a7",
-     "st": 29
+     "st": 29,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -4488,7 +4824,8 @@
       }
      ],
      "id": "4/start/a8",
-     "st": 29
+     "st": 29,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -4501,7 +4838,8 @@
       }
      ],
      "id": "4/start/a9",
-     "st": 29
+     "st": 29,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -4523,7 +4861,8 @@
       {
        "en": "Kedge Bay",
        "zh": "凱吉灣",
-       "k": "area"
+       "k": "area",
+       "orig": "Kedge Bay"
       }
      ],
      "id": "4/kedge/b1",
@@ -4531,8 +4870,13 @@
     },
     {
      "area": "G4_2_1",
-     "t": "沿海岸線一直往前，這張圖是直線，沒有岔路。途中找走私者藏東西的地方（Smuggler’s Stash），開{0}，拿{1}。旁邊的洞穴有一堆金幣，順手撿。",
+     "t": "沿海岸線一直往前，這張圖是直線，沒有岔路。途中找{0}，開{1}，拿{2}。旁邊的洞穴有一堆金幣，順手撿。",
      "p": [
+      {
+       "en": "走私者的藏身處",
+       "zh": "走私者的藏身處",
+       "k": "em"
+      },
       {
        "en": "亡者之箱",
        "zh": "亡者之箱",
@@ -4545,7 +4889,11 @@
       }
      ],
      "id": "4/kedge/b2",
-     "st": 30
+     "st": 30,
+     "speedrunText": {
+      "t": "沿海岸線一直往前，這張圖是直線，沒有岔路。走私者的藏身處（地圖碎片）跳過。",
+      "p": []
+     }
     },
     {
      "area": "G4_2_1",
@@ -4558,12 +4906,18 @@
       }
      ],
      "id": "4/kedge/b3",
-     "st": 30
+     "st": 30,
+     "speedrunSkip": true
     },
     {
      "area": "G4_2_1",
-     "t": "外側小半島的小競技場（Tidal Cay）{0}，沒有特別掉落。走到底進{1}，點傳送點。",
+     "t": "外側小半島的小競技場{0}{1}，沒有特別掉落。走到底進{2}，點傳送點。",
      "p": [
+      {
+       "en": "潮汐礁島",
+       "zh": "潮汐礁島",
+       "k": "em"
+      },
       {
        "en": "跳過",
        "zh": "跳過",
@@ -4572,7 +4926,8 @@
       {
        "en": "Journey's End",
        "zh": "旅程之末",
-       "k": "area"
+       "k": "area",
+       "orig": "Journey's End"
       }
      ],
      "id": "4/kedge/b4",
@@ -4616,7 +4971,8 @@
       {
        "en": "哈特林統帥",
        "zh": "哈特林統帥",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Captain Hartlin"
       },
       {
        "en": "維里西姆錠",
@@ -4664,7 +5020,8 @@
           }
          ]
         }
-       ]
+       ],
+       "orig": "Captain Hartlin"
       }
      ]
     },
@@ -4684,7 +5041,22 @@
       }
      ],
      "id": "4/kedge/b8",
-     "st": 30
+     "st": 30,
+     "speedrunText": {
+      "t": "開傳送門回金司馬區，找{0}交維里西姆錠，拿{1}。",
+      "p": [
+       {
+        "en": "丹尼格",
+        "zh": "丹尼格",
+        "k": "em"
+       },
+       {
+        "en": "維里西姆尖矢",
+        "zh": "維里西姆尖矢",
+        "k": "em"
+       }
+      ]
+     }
     },
     {
      "area": "G4_2_2",
@@ -4706,7 +5078,8 @@
       {
        "en": "恐懼造物．歐姆弗畢亞",
        "zh": "恐懼造物．歐姆弗畢亞",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Omniphobia, Fear Manifest"
       }
      ],
      "id": "4/kedge/b10",
@@ -4724,7 +5097,8 @@
          "t": "吐投射物時往側邊移動。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Omniphobia, Fear Manifest"
       }
      ]
     },
@@ -4767,7 +5141,8 @@
       {
        "en": "Whakapanu Island",
        "zh": "瓦卡帕努島",
-       "k": "area"
+       "k": "area",
+       "orig": "Whakapanu Island"
       },
       {
        "en": "地圖外緣",
@@ -4789,7 +5164,8 @@
       }
      ],
      "id": "4/whaka/c2",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_3_1",
@@ -4802,7 +5178,8 @@
       }
      ],
      "id": "4/whaka/c3",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_3_1",
@@ -4816,7 +5193,8 @@
       {
        "en": "大白鯊",
        "zh": "大白鯊",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Great White One"
       },
       {
        "en": "鯊魚鰭",
@@ -4839,7 +5217,8 @@
          "t": "場上的食人魚水池和水龍捲都要繞開。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Great White One"
       }
      ]
     },
@@ -4850,7 +5229,8 @@
       {
        "en": "Singing Caverns",
        "zh": "吟謠洞窟",
-       "k": "area"
+       "k": "area",
+       "orig": "Singing Caverns"
       },
       {
        "en": "起點的對面",
@@ -4872,14 +5252,16 @@
       }
      ],
      "id": "4/whaka/c6",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_3_2",
      "t": "檢查點旁有一個卵洞，門口守著稀有怪。進去把卵全部打破，保底一顆 4 級未切割的輔助寶石。",
      "p": [],
      "id": "4/whaka/c7",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_3_2",
@@ -4888,7 +5270,8 @@
       {
        "en": "死亡之謠．黛莫拉",
        "zh": "死亡之謠．黛莫拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Diamora, the Song of Death"
       },
       {
        "en": "武器部件",
@@ -4926,7 +5309,8 @@
          "t": "這段會一直出小海妖，邊背對鏡子邊清。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Diamora, the Song of Death"
       }
      ]
     },
@@ -4946,7 +5330,8 @@
       }
      ],
      "id": "4/whaka/c9",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -4959,7 +5344,8 @@
       }
      ],
      "id": "4/whaka/c10",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -4972,7 +5358,8 @@
       }
      ],
      "id": "4/whaka/c11",
-     "st": 31
+     "st": 31,
+     "speedrunSkip": true
     },
     {
      "area": "G4_11_1a",
@@ -4981,7 +5368,8 @@
       {
        "en": "Ngakanu",
        "zh": "尼加卡努",
-       "k": "area"
+       "k": "area",
+       "orig": "Ngakanu"
       },
       {
        "en": "凱馬拿",
@@ -5019,7 +5407,8 @@
       {
        "en": "Isle of Kin",
        "zh": "金氏島",
-       "k": "area"
+       "k": "area",
+       "orig": "Isle of Kin"
       }
      ],
      "id": "4/kin/d1",
@@ -5036,7 +5425,8 @@
       }
      ],
      "id": "4/kin/d2",
-     "st": 32
+     "st": 32,
+     "speedrunSkip": true
     },
     {
      "area": "G4_1_1",
@@ -5054,7 +5444,8 @@
       }
      ],
      "id": "4/kin/d3",
-     "st": 32
+     "st": 32,
+     "speedrunSkip": true
     },
     {
      "area": "G4_1_1",
@@ -5072,7 +5463,8 @@
       }
      ],
      "id": "4/kin/d4",
-     "st": 32
+     "st": 32,
+     "speedrunSkip": true
     },
     {
      "area": "G4_1_1",
@@ -5081,7 +5473,8 @@
       {
        "en": "眼盲巨獸",
        "zh": "眼盲巨獸",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Blind Beast"
       },
       {
        "en": "高階空白符文",
@@ -5091,6 +5484,7 @@
      ],
      "id": "4/kin/d5",
      "st": 32,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "眼盲巨獸",
@@ -5104,7 +5498,8 @@
          "t": "半血以後速度變快，留著翻滾。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Blind Beast"
       }
      ]
     },
@@ -5115,7 +5510,8 @@
       {
        "en": "Volcanic Warrens",
        "zh": "火山迷窟",
-       "k": "area"
+       "k": "area",
+       "orig": "Volcanic Warrens"
       },
       {
        "en": "火山之巢",
@@ -5128,7 +5524,7 @@
     },
     {
      "area": "G4_1_2",
-     "t": "{0}\n最後殺 Magmanore（火）：稀有{1}，火焰抗性 20–30%。\n最後殺 Sulphirox（電）：稀有{2}，閃電抗性 20–30%。\n先把兩隻都打到殘血，再決定順序。",
+     "t": "{0}\n最後殺熔岩．麥格瑪諾爾（火）：稀有{1}，火焰抗性 20–30%。\n最後殺魔痕．索斐洛克斯（電）：稀有{2}，閃電抗性 20–30%。\n先把兩隻都打到殘血，再決定順序。",
      "p": [
       {
        "en": "最後殺誰，決定掉哪種戒指：",
@@ -5148,7 +5544,8 @@
      ],
      "id": "4/kin/d7",
      "st": 32,
-     "pick": true
+     "pick": true,
+     "speedrunSkip": true
     },
     {
      "area": "G4_1_2",
@@ -5162,7 +5559,8 @@
       {
        "en": "金氏領主．克魯托克",
        "zh": "金氏領主．克魯托克",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Krutog, Lord of Kin"
       }
      ],
      "id": "4/kin/d8",
@@ -5194,7 +5592,8 @@
          "t": "丟出的屍體落地會爆炸，離開落點。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Krutog, Lord of Kin"
       }
      ]
     },
@@ -5237,7 +5636,8 @@
       }
      ],
      "id": "4/kin/d10",
-     "st": 32
+     "st": 32,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -5259,7 +5659,8 @@
       {
        "en": "Shrike Island",
        "zh": "伯勞鳥之島",
-       "k": "area"
+       "k": "area",
+       "orig": "Shrike Island"
       }
      ],
      "id": "4/shrike/e1",
@@ -5270,7 +5671,8 @@
      "t": "路邊有一具被樹枝刺穿的卡魯伊屍體，點他會掉一把稀有錘子。",
      "p": [],
      "id": "4/shrike/e2",
-     "st": 33
+     "st": 33,
+     "speedrunSkip": true
     },
     {
      "area": "G4_7",
@@ -5293,7 +5695,8 @@
       }
      ],
      "id": "4/shrike/e3",
-     "st": 33
+     "st": 33,
+     "speedrunSkip": true
     },
     {
      "area": "G4_7",
@@ -5302,7 +5705,8 @@
       {
        "en": "天之禍殃",
        "zh": "天之禍殃",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Scourge of the Skies"
       },
       {
        "en": "精魂寶石",
@@ -5333,7 +5737,8 @@
          "t": "大約 75% 血會召一隻狗形小怪，殺了會再出一隻，先殺掉，再輸出。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Scourge of the Skies"
       }
      ]
     },
@@ -5372,11 +5777,13 @@
       {
        "en": "Plunder's Point",
        "zh": "掠奪者之角",
-       "k": "area"
+       "k": "area",
+       "orig": "Plunder's Point"
       }
      ],
      "id": "4/shrike/e6",
-     "st": 33
+     "st": 33,
+     "speedrunSkip": true
     },
     {
      "area": "G4_5_1",
@@ -5385,7 +5792,8 @@
       {
        "en": "Abandoned Prison",
        "zh": "廢棄監獄",
-       "k": "area"
+       "k": "area",
+       "orig": "Abandoned Prison"
       },
       {
        "en": "拉桿",
@@ -5398,8 +5806,13 @@
     },
     {
      "area": "G4_5_1",
-     "t": "看到脊刺死靈法師（Spined Necromancer）就殺，他們會掉{0}。",
+     "t": "看到{0}就殺，他們會掉{1}。",
      "p": [
+      {
+       "en": "刺脊死靈法師",
+       "zh": "刺脊死靈法師",
+       "k": "em"
+      },
       {
        "en": "教堂鑰匙",
        "zh": "教堂鑰匙",
@@ -5416,7 +5829,8 @@
       {
        "en": "正義女神",
        "zh": "正義女神",
-       "k": "em"
+       "k": "em",
+       "orig": "Goddess of Justice"
       }
      ],
      "id": "4/prison/f3",
@@ -5458,7 +5872,8 @@
       }
      ],
      "id": "4/prison/f5",
-     "st": 34
+     "st": 34,
+     "speedrunSkip": true
     },
     {
      "area": "G4_5_2",
@@ -5467,7 +5882,8 @@
       {
        "en": "Solitary Confinement",
        "zh": "單獨禁閉室",
-       "k": "area"
+       "k": "area",
+       "orig": "Solitary Confinement"
       },
       {
        "en": "淹水時站上高台打。",
@@ -5504,7 +5920,8 @@
       }
      ],
      "id": "4/prison/f7",
-     "st": 34
+     "st": 34,
+     "speedrunSkip": true
     },
     {
      "area": "G4_5_2",
@@ -5513,7 +5930,8 @@
       {
        "en": "囚犯",
        "zh": "囚犯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Prisoner"
       }
      ],
      "id": "4/prison/f8",
@@ -5554,7 +5972,8 @@
          "t": "三連砸往他背後翻。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Prisoner"
       }
      ]
     },
@@ -5610,15 +6029,21 @@
       }
      ],
      "id": "4/varric/g1",
-     "st": 35
+     "st": 35,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
-     "t": "「號召起義」：打{0}，敵將 Tek Bor Gug。{1}，開寶庫，再回報。",
+     "t": "「號召起義」：打{0}，敵將{1}。{2}，開寶庫，再回報。",
      "p": [
       {
        "en": "迷失者儀式場",
        "zh": "迷失者儀式場",
+       "k": "em"
+      },
+      {
+       "en": "骨術師．泰克．博．古格",
+       "zh": "骨術師．泰克．博．古格",
        "k": "em"
       },
       {
@@ -5629,6 +6054,7 @@
      ],
      "id": "4/varric/g2",
      "st": 35,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "戰役通用打法",
@@ -5662,20 +6088,26 @@
     },
     {
      "area": "G4_town",
-     "t": "「族裔進軍」：打{0}，敵將 Gilgakire。撿鑰匙，開寶庫，再回報。",
+     "t": "「族裔進軍」：打{0}，敵將{1}。撿鑰匙，開寶庫，再回報。",
      "p": [
       {
        "en": "金氏獸園",
        "zh": "金氏獸園",
        "k": "em"
+      },
+      {
+       "en": "沙地潛獵者．吉爾加基爾",
+       "zh": "沙地潛獵者．吉爾加基爾",
+       "k": "em"
       }
      ],
      "id": "4/varric/g3",
-     "st": 35
+     "st": 35,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
-     "t": "「戰爭之道」：先守{0}（守完開獎勵箱），再打{1}的 Kaho，撿鑰匙，開寶庫。",
+     "t": "「戰爭之道」：先守{0}（守完開獎勵箱），再打{1}的{2}，撿鑰匙，開寶庫。",
      "p": [
       {
        "en": "受襲部落",
@@ -5686,17 +6118,24 @@
        "en": "劫掠者村莊",
        "zh": "劫掠者村莊",
        "k": "em"
+      },
+      {
+       "en": "墮落酋長．卡荷",
+       "zh": "墮落酋長．卡荷",
+       "k": "em"
       }
      ],
      "id": "4/varric/g4",
-     "st": 35
+     "st": 35,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
      "t": "如果第 5 站沒做到「囚牢中的鮮血」，現在傳送回單獨禁閉室再找一次。",
      "p": [],
      "id": "4/varric/g5",
-     "st": 35
+     "st": 35,
+     "speedrunSkip": true
     },
     {
      "area": "G4_4_1",
@@ -5705,7 +6144,8 @@
       {
        "en": "Eye of Hinekora",
        "zh": "悉妮蔻拉之眼",
-       "k": "area"
+       "k": "area",
+       "orig": "Eye of Hinekora"
       },
       {
        "en": "馬提奇",
@@ -5755,7 +6195,8 @@
       }
      ],
      "id": "4/eye/h3",
-     "st": 36
+     "st": 36,
+     "speedrunSkip": true
     },
     {
      "area": "G4_4_1",
@@ -5769,7 +6210,8 @@
       {
        "en": "沉默之廳",
        "zh": "沉默之廳",
-       "k": "em"
+       "k": "em",
+       "orig": "The Silent Hall"
       }
      ],
      "id": "4/eye/h4",
@@ -5783,7 +6225,8 @@
       {
        "en": "Halls of the Dead",
        "zh": "亡者之殿",
-       "k": "area"
+       "k": "area",
+       "orig": "Halls of the Dead"
       }
      ],
      "id": "4/eye/h5",
@@ -5846,7 +6289,8 @@
       {
        "en": "白之亞瑪",
        "zh": "白之亞瑪",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Yama The White"
       },
       {
        "en": "銀幣",
@@ -5887,7 +6331,8 @@
          "t": "有玩家回報他偶爾會隱形又打不到。遇到就回檢查點重打。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Yama The White"
       }
      ]
     },
@@ -5898,7 +6343,8 @@
       {
        "en": "Trial of the Ancestors",
        "zh": "祖靈的試煉",
-       "k": "area"
+       "k": "area",
+       "orig": "Trial of the Ancestors"
       },
       {
        "en": "娜瓦莉",
@@ -5935,7 +6381,8 @@
       {
        "en": "Plunder's Point",
        "zh": "掠奪者之角",
-       "k": "area"
+       "k": "area",
+       "orig": "Plunder's Point"
       },
       {
        "en": "丹尼格",
@@ -5944,7 +6391,8 @@
       }
      ],
      "id": "4/eye/h12",
-     "st": 36
+     "st": 36,
+     "speedrunSkip": true
     },
     {
      "area": "G4_13",
@@ -5956,22 +6404,25 @@
        "k": "alert"
       },
       {
-       "en": "廢棄哨站",
-       "zh": "廢棄哨站",
-       "k": "em"
+       "en": "荒廢哨站",
+       "zh": "荒廢哨站",
+       "k": "em",
+       "orig": "Deserted Post"
       }
      ],
      "id": "4/eye/h13",
-     "st": 36
+     "st": 36,
+     "speedrunSkip": true
     },
     {
      "area": "G4_13",
      "t": "進{0}清怪，走到液態維里西姆旁，召喚{1}看完對話。",
      "p": [
       {
-       "en": "廢棄哨站",
-       "zh": "廢棄哨站",
-       "k": "em"
+       "en": "荒廢哨站",
+       "zh": "荒廢哨站",
+       "k": "em",
+       "orig": "Deserted Post"
       },
       {
        "en": "法羅",
@@ -5980,7 +6431,8 @@
       }
      ],
      "id": "4/eye/h14",
-     "st": 36
+     "st": 36,
+     "speedrunSkip": true
     },
     {
      "area": "G4_town",
@@ -5998,7 +6450,8 @@
       }
      ],
      "id": "4/eye/h15",
-     "st": 36
+     "st": 36,
+     "speedrunSkip": true
     },
     {
      "area": "G4_8a",
@@ -6007,7 +6460,8 @@
       {
        "en": "Arastas",
        "zh": "阿拉塔斯",
-       "k": "area"
+       "k": "area",
+       "orig": "Arastas"
       },
       {
        "en": "傳道士羅蘭迪斯",
@@ -6042,7 +6496,8 @@
       }
      ],
      "id": "4/arastas/i3",
-     "st": 37
+     "st": 37,
+     "speedrunSkip": true
     },
     {
      "area": "G4_8a",
@@ -6055,7 +6510,8 @@
       }
      ],
      "id": "4/arastas/i4",
-     "st": 37
+     "st": 37,
+     "speedrunSkip": true
     },
     {
      "area": "G4_8a",
@@ -6064,7 +6520,8 @@
       {
        "en": "救贖者之手．托維安",
        "zh": "救贖者之手．托維安",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Torvian, Hand of the Saviour"
       }
      ],
      "id": "4/arastas/i5",
@@ -6096,7 +6553,8 @@
          "t": "彩色玻璃牆不要穿，會被緩速又容易被暴擊。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Torvian, Hand of the Saviour"
       }
      ]
     },
@@ -6107,7 +6565,8 @@
       {
        "en": "The Excavation",
        "zh": "挖掘",
-       "k": "area"
+       "k": "area",
+       "orig": "The Excavation"
       }
      ],
      "id": "4/arastas/i6",
@@ -6125,7 +6584,8 @@
       {
        "en": "烏托邦的第一使者．本篤特斯",
        "zh": "烏托邦的第一使者．本篤特斯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Benedictus, First Herald of Utopia"
       }
      ],
      "id": "4/arastas/i7",
@@ -6172,7 +6632,8 @@
          "t": "浮在空中的石頭會變成閃電柱，碰到就爆，繞開。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Benedictus, First Herald of Utopia"
       }
      ]
     },
@@ -6208,7 +6669,8 @@
       {
        "en": "Ngakanu",
        "zh": "尼加卡努",
-       "k": "area"
+       "k": "area",
+       "orig": "Ngakanu"
       }
      ],
      "id": "4/heart/j1",
@@ -6234,11 +6696,16 @@
     },
     {
      "area": "G4_11_1a",
-     "t": "{0}藥草圈（Medicine Circle）在村子{1}，沿外圍走會錯過。這張圖有幾種隨機版型，位置不固定。殺掉守在那裡的稀有怪，跟{2}對話拿藥膏增益。\n鯊魚鰭還沒交，就在這裡交給她。錯過的話，打完塔瓦凱再到金司馬區碼頭的船上找她。",
+     "t": "{0}{1}在村子{2}，沿外圍走會錯過。這張圖有幾種隨機版型，位置不固定。殺掉守在那裡的稀有怪，跟{3}對話拿藥膏增益。\n鯊魚鰭還沒交，就在這裡交給她。錯過的話，打完塔瓦凱再到金司馬區碼頭的船上找她。",
      "p": [
       {
        "en": "可以跳過：",
        "zh": "可以跳過：",
+       "k": "em"
+      },
+      {
+       "en": "醫藥之環",
+       "zh": "醫藥之環",
        "k": "em"
       },
       {
@@ -6253,7 +6720,8 @@
       }
      ],
      "id": "4/heart/j3",
-     "st": 38
+     "st": 38,
+     "speedrunSkip": true
     },
     {
      "area": "G4_11_1a",
@@ -6272,7 +6740,8 @@
       {
        "en": "Heart of the Tribe",
        "zh": "部族之心",
-       "k": "area"
+       "k": "area",
+       "orig": "Heart of the Tribe"
       }
      ],
      "id": "4/heart/j4",
@@ -6289,7 +6758,18 @@
       }
      ],
      "id": "4/heart/j5",
-     "st": 38
+     "st": 38,
+     "speedrunText": {
+      "t": "進{0}，點傳送點，穿過叢林往頭目房走。",
+      "p": [
+       {
+        "en": "Heart of the Tribe",
+        "zh": "部族之心",
+        "k": "area",
+        "orig": "Heart of the Tribe"
+       }
+      ]
+     }
     },
     {
      "area": "G4_11_2",
@@ -6305,7 +6785,8 @@
       {
        "en": "酋長．塔瓦凱",
        "zh": "酋長．塔瓦凱",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Tavakai, the Chieftain"
       }
      ],
      "id": "4/heart/j7",
@@ -6327,7 +6808,8 @@
          "t": "邊走邊連砸三下，往他背後繞。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Tavakai, the Chieftain"
       },
       {
        "name": "第二階段：墮落",
@@ -6445,7 +6927,8 @@
       {
        "en": "Oriath Harbour",
        "zh": "奧瑞亞港口",
-       "k": "area"
+       "k": "area",
+       "orig": "Oriath Harbour"
       }
      ],
      "id": "4/end/k6",
@@ -6494,16 +6977,27 @@
     },
     {
      "area": "G5_1",
-     "t": "途中會遇到稀有怪海軍上將，殺掉撿{0}，回頭開「晴空瑪莉琳號」上的鎖住寶箱。沒遇到就算了，不用繞路找。",
+     "t": "港口停著{0}，{1}和另一艘，船上各有一把鑰匙和一個{2}。順路就上去開，兩艘都可以拿。不用繞路找。",
      "p": [
       {
-       "en": "船長鑰匙",
-       "zh": "船長鑰匙",
+       "en": "兩艘空船",
+       "zh": "兩艘空船",
+       "k": "em"
+      },
+      {
+       "en": "瑪莉琳號",
+       "zh": "瑪莉琳號",
+       "k": "em"
+      },
+      {
+       "en": "上鎖的箱子",
+       "zh": "上鎖的箱子",
        "k": "em"
       }
      ],
      "id": "5/harbour/a3",
-     "st": 40
+     "st": 40,
+     "speedrunSkip": true
     },
     {
      "area": "G5_1",
@@ -6512,7 +7006,8 @@
       {
        "en": "監守中士．奧迪格",
        "zh": "監守中士．奧迪格",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Odyg, the Watch Sergeant"
       }
      ],
      "id": "5/harbour/a4",
@@ -6544,7 +7039,8 @@
          "t": "身上出現光盾時打斷他，來不及就拉遠，他接著會砸地。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Odyg, the Watch Sergeant"
       }
      ]
     },
@@ -6555,7 +7051,8 @@
       {
        "en": "The Hideaway",
        "zh": "藏匿處",
-       "k": "area"
+       "k": "area",
+       "orig": "The Hideaway"
       }
      ],
      "id": "5/harbour/a5",
@@ -6599,7 +7096,8 @@
       {
        "en": "Slums of Theopolis",
        "zh": "費歐普羅斯貧民窟",
-       "k": "area"
+       "k": "area",
+       "orig": "Slums of Theopolis"
       },
       {
        "en": "這張圖沒有傳送點",
@@ -6617,12 +7115,14 @@
       {
        "en": "The Cisterns",
        "zh": "蓄水池",
-       "k": "area"
+       "k": "area",
+       "orig": "The Cisterns"
       },
       {
        "en": "貧民保姆．愛爾薩",
        "zh": "貧民保姆．愛爾薩",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Ursea, Matron of the Slumborn"
       }
      ],
      "id": "5/cistern/b4",
@@ -6644,7 +7144,8 @@
          "t": "會叫小孩出來，先清。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Ursea, Matron of the Slumborn"
       }
      ]
     },
@@ -6655,7 +7156,8 @@
       {
        "en": "The Cisterns",
        "zh": "蓄水池",
-       "k": "area"
+       "k": "area",
+       "orig": "The Cisterns"
       }
      ],
      "id": "5/cistern/b5",
@@ -6686,12 +7188,14 @@
       {
        "en": "害獸領主",
        "zh": "害獸領主",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Vermin Lord"
       },
       {
        "en": "Plaza of Patrons",
        "zh": "守護神廣場",
-       "k": "area"
+       "k": "area",
+       "orig": "Plaza of Patrons"
       }
      ],
      "id": "5/cistern/b7",
@@ -6719,7 +7223,8 @@
          "t": "轉身砸會打到背後，所以站側面比站背後安全。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Vermin Lord"
       }
      ]
     },
@@ -6762,7 +7267,8 @@
       {
        "en": "Plaza of Patrons",
        "zh": "守護神廣場",
-       "k": "area"
+       "k": "area",
+       "orig": "Plaza of Patrons"
       },
       {
        "en": "先不要走",
@@ -6793,12 +7299,14 @@
       {
        "en": "The Grand Arena",
        "zh": "衛士角鬥場",
-       "k": "area"
+       "k": "area",
+       "orig": "The Grand Arena"
       },
       {
        "en": "墮道巨像",
        "zh": "墮道巨像",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Profane Colossus"
       }
      ],
      "id": "5/arena/c3",
@@ -6816,7 +7324,8 @@
          "t": "地上的黏液池不要站。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Profane Colossus"
       }
      ]
     },
@@ -6827,7 +7336,8 @@
       {
        "en": "特拉特斯獨眼巨人．薩克斯",
        "zh": "特拉特斯獨眼巨人．薩克斯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Thrax, Cyclops of Trarthus"
       }
      ],
      "id": "5/arena/c4",
@@ -6859,7 +7369,8 @@
          "t": "半血後鐵球會著火，地上的火不要踩。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Thrax, Cyclops of Trarthus"
       }
      ]
     },
@@ -6925,7 +7436,8 @@
       {
        "en": "Eternal Pantheon",
        "zh": "永恆眾神殿",
-       "k": "area"
+       "k": "area",
+       "orig": "Eternal Pantheon"
       }
      ],
      "id": "5/crypt/d1",
@@ -6970,7 +7482,8 @@
       }
      ],
      "id": "5/crypt/d3",
-     "st": 43
+     "st": 43,
+     "speedrunSkip": true
     },
     {
      "area": "G5_8_1",
@@ -6979,7 +7492,8 @@
       {
        "en": "The Hallowed Tombs",
        "zh": "神聖陵墓",
-       "k": "area"
+       "k": "area",
+       "orig": "The Hallowed Tombs"
       },
       {
        "en": "先找凋落陵墓的入口",
@@ -7002,7 +7516,8 @@
          "t": "分身會跟他一起砍，往外圈跑。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Caelus, Blighted Knight"
       }
      ]
     },
@@ -7013,7 +7528,8 @@
       {
        "en": "Blighted Crypt",
        "zh": "凋落陵墓",
-       "k": "area"
+       "k": "area",
+       "orig": "Blighted Crypt"
       },
       {
        "en": "艾爾維尼",
@@ -7031,12 +7547,14 @@
       {
        "en": "凋落之心",
        "zh": "凋落之心",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Heart of the Blight"
       },
       {
        "en": "凋落憎惡",
        "zh": "凋落憎惡",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Blighted Revulsion"
       }
      ],
      "id": "5/crypt/d6",
@@ -7054,7 +7572,8 @@
          "t": "留一瓶生命藥劑給後面的凋落憎惡，兩場是連著的。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Heart of the Blight / Blighted Revulsion"
       }
      ]
     },
@@ -7112,12 +7631,14 @@
       {
        "en": "The Hallowed Tombs",
        "zh": "神聖陵墓",
-       "k": "area"
+       "k": "area",
+       "orig": "The Hallowed Tombs"
       },
       {
        "en": "Gardens of Cecilia",
        "zh": "塞西莉亞的花園",
-       "k": "area"
+       "k": "area",
+       "orig": "Gardens of Cecilia"
       }
      ],
      "id": "5/den/e1",
@@ -7130,7 +7651,8 @@
       {
        "en": "Fallen Estates",
        "zh": "墮落莊園",
-       "k": "area"
+       "k": "area",
+       "orig": "Fallen Estates"
       },
       {
        "en": "跳過",
@@ -7148,12 +7670,14 @@
       {
        "en": "Fallen Estates",
        "zh": "墮落莊園",
-       "k": "area"
+       "k": "area",
+       "orig": "Fallen Estates"
       },
       {
        "en": "Den of Pleasure",
        "zh": "逸樂之窟",
-       "k": "area"
+       "k": "area",
+       "orig": "Den of Pleasure"
       }
      ],
      "id": "5/den/e3",
@@ -7166,7 +7690,8 @@
       {
        "en": "Den of Pleasure",
        "zh": "逸樂之窟",
-       "k": "area"
+       "k": "area",
+       "orig": "Den of Pleasure"
       }
      ],
      "id": "5/den/e4",
@@ -7179,7 +7704,8 @@
       {
        "en": "墮落邪豬．歐爾曼多",
        "zh": "墮落邪豬．歐爾曼多",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Armando, the Showman"
       }
      ],
      "id": "5/den/e5",
@@ -7211,7 +7737,8 @@
          "t": "放出碎石圈後整場會爆炸，找圈內的空地站。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Armando, the Showman"
       }
      ]
     },
@@ -7249,7 +7776,8 @@
       {
        "en": "Fallen Estates",
        "zh": "墮落莊園",
-       "k": "area"
+       "k": "area",
+       "orig": "Fallen Estates"
       },
       {
        "en": "瑟卓斯",
@@ -7267,7 +7795,8 @@
       {
        "en": "Estate of the High Templar",
        "zh": "高階聖堂莊園",
-       "k": "area"
+       "k": "area",
+       "orig": "Estate of the High Templar"
       },
       {
        "en": "艾爾維尼",
@@ -7280,11 +7809,11 @@
     },
     {
      "area": "G5_11",
-     "t": "搜各個房間，收集{0}：Voll、Maxarius、Gallio、Speratus。一間一間開，別漏小房間。",
+     "t": "搜各個房間，收集{0}：福爾、瑪薩里歐斯、加利奧、瑟普拉圖斯。一間一間開，別漏小房間。",
      "p": [
       {
-       "en": "四個胸像",
-       "zh": "四個胸像",
+       "en": "四個半身像",
+       "zh": "四個半身像",
        "k": "em"
       }
      ],
@@ -7293,14 +7822,14 @@
     },
     {
      "area": "G5_11",
-     "t": "如果 Maxarius 的胸像撿不起來，是已知的問題：離開這張圖再進來，就能撿。",
+     "t": "如果瑪薩里歐斯的半身像撿不起來，是已知的問題：離開這張圖再進來，就能撿。",
      "p": [],
      "id": "5/estate/f4",
      "st": 45
     },
     {
      "area": "G5_11",
-     "t": "到{0}，把四個胸像放上台座。放完第四個頭目就會出來，{1}。",
+     "t": "到{0}，把四個半身像放上底座。放完第四個頭目就會出來，{1}。",
      "p": [
       {
        "en": "餐廳",
@@ -7323,12 +7852,14 @@
       {
        "en": "受折磨的野獸．席洛",
        "zh": "受折磨的野獸．席洛",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Siro, the Tortured Beast"
       },
       {
        "en": "The Undercroft",
        "zh": "地窖迴廊",
-       "k": "area"
+       "k": "area",
+       "orig": "The Undercroft"
       }
      ],
      "id": "5/estate/f6",
@@ -7354,7 +7885,8 @@
          "t": "寶石雨看地上的標記走位。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Siro, the Tortured Beast"
       }
      ]
     },
@@ -7365,7 +7897,8 @@
       {
        "en": "Cradle of the Nine",
        "zh": "九之搖籃",
-       "k": "area"
+       "k": "area",
+       "orig": "Cradle of the Nine"
       },
       {
        "en": "跳過",
@@ -7383,7 +7916,8 @@
       {
        "en": "Cradle of the Nine",
        "zh": "九之搖籃",
-       "k": "area"
+       "k": "area",
+       "orig": "Cradle of the Nine"
       },
       {
        "en": "瑟卓斯",
@@ -7399,13 +7933,14 @@
      "t": "路上的寶箱有一本{0}，右鍵使用可以拿經驗值。",
      "p": [
       {
-       "en": "Twilight Doctrine",
-       "zh": "Twilight Doctrine",
+       "en": "黎明教義",
+       "zh": "黎明教義",
        "k": "em"
       }
      ],
      "id": "5/cradle/g2",
-     "st": 46
+     "st": 46,
+     "speedrunSkip": true
     },
     {
      "area": "G5_13",
@@ -7427,7 +7962,8 @@
       {
        "en": "九之守護者．保利厄斯",
        "zh": "九之守護者．保利厄斯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Paulius, Protector of the Nine"
       }
      ],
      "id": "5/cradle/g4",
@@ -7449,7 +7985,8 @@
          "t": "跳起來就離開落點。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Paulius, Protector of the Nine"
       }
      ]
     },
@@ -7483,7 +8020,8 @@
       {
        "en": "The Procession Hall",
        "zh": "附身大殿",
-       "k": "area"
+       "k": "area",
+       "orig": "The Procession Hall"
       }
      ],
      "id": "5/cradle/g6",
@@ -7496,12 +8034,14 @@
       {
        "en": "烏托邦祭司長．尼祿",
        "zh": "烏托邦祭司長．尼祿",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Nero, Pontifex of Utopia"
       },
       {
        "en": "Noble Terraces",
        "zh": "貴族露臺",
-       "k": "area"
+       "k": "area",
+       "orig": "Noble Terraces"
       }
      ],
      "id": "5/cradle/g7",
@@ -7533,7 +8073,8 @@
          "t": "後半會變成惡魔型態，出招更快，保持中距離。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Nero, Pontifex of Utopia"
       }
      ]
     },
@@ -7548,7 +8089,8 @@
       }
      ],
      "id": "5/varric5/h1",
-     "st": 47
+     "st": 47,
+     "speedrunSkip": true
     },
     {
      "area": "G5_town",
@@ -7562,6 +8104,7 @@
      ],
      "id": "5/varric5/h2",
      "st": 47,
+     "speedrunSkip": true,
      "boss": [
       {
        "name": "戰役通用打法",
@@ -7596,7 +8139,8 @@
       }
      ],
      "id": "5/varric5/h3",
-     "st": 47
+     "st": 47,
+     "speedrunSkip": true
     },
     {
      "area": "G5_town",
@@ -7619,14 +8163,16 @@
       }
      ],
      "id": "5/varric5/h4",
-     "st": 47
+     "st": 47,
+     "speedrunSkip": true
     },
     {
      "area": "G5_town",
      "t": "「墓穴下的鮮血」：到神聖陵墓找血腥之池，召喚瓦雷克。位置是攻略站推測的，找不到就跳過。",
      "p": [],
      "id": "5/varric5/h5",
-     "st": 47
+     "st": 47,
+     "speedrunSkip": true
     },
     {
      "area": "G5_15",
@@ -7635,7 +8181,8 @@
       {
        "en": "Noble Terraces",
        "zh": "貴族露臺",
-       "k": "area"
+       "k": "area",
+       "orig": "Noble Terraces"
       }
      ],
      "id": "5/saviour/i1",
@@ -7648,7 +8195,8 @@
       {
        "en": "救世者之槌．馬格努斯",
        "zh": "救世者之槌．馬格努斯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Magnus, Gavel of the Saviour"
       }
      ],
      "id": "5/saviour/i2",
@@ -7670,7 +8218,8 @@
          "t": "敲完鐘會接頭槌，別馬上貼上去。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Magnus, Gavel of the Saviour"
       }
      ]
     },
@@ -7694,7 +8243,8 @@
       {
        "en": "Square of the Saviour",
        "zh": "救贖者廣場",
-       "k": "area"
+       "k": "area",
+       "orig": "Square of the Saviour"
       }
      ],
      "id": "5/saviour/i4",
@@ -7702,7 +8252,7 @@
     },
     {
      "area": "G5_16",
-     "t": "先過兩個小頭目（Tiberius 和 Augustus）。補滿藥劑。",
+     "t": "先過兩個小頭目（狂信殉道者．提比留、虔誠之手．奧古斯都）。補滿藥劑。",
      "p": [],
      "id": "5/saviour/i5",
      "st": 48
@@ -7727,7 +8277,8 @@
       {
        "en": "救世者．魯默里厄斯",
        "zh": "救世者．魯默里厄斯",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Lumerius, the Saviour"
       }
      ],
      "id": "5/saviour/i7",
@@ -7751,7 +8302,8 @@
          "t": "大砸地不能格擋，一律翻滾。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Lumerius, the Saviour"
       },
       {
        "name": "第二階段：飛上天",
@@ -7829,7 +8381,8 @@
       {
        "en": "All That Remains",
        "zh": "留存之境",
-       "k": "area"
+       "k": "area",
+       "orig": "All That Remains"
       }
      ],
      "id": "6/expanse/a1",
@@ -7855,7 +8408,8 @@
       {
        "en": "Corrupted Expanse",
        "zh": "腐化疆域",
-       "k": "area"
+       "k": "area",
+       "orig": "Corrupted Expanse"
       },
       {
        "en": "黑衣幽魂",
@@ -7886,7 +8440,8 @@
       {
        "en": "Doryani's Dream",
        "zh": "多里亞尼之夢",
-       "k": "area"
+       "k": "area",
+       "orig": "Doryani's Dream"
       }
      ],
      "id": "6/doryani/b1",
@@ -7912,7 +8467,8 @@
       {
        "en": "奇才．多里亞尼",
        "zh": "奇才．多里亞尼",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Doryani, the Prodigium"
       }
      ],
      "id": "6/doryani/b3",
@@ -7948,7 +8504,8 @@
          "t": "上勾拳不能格擋，他蓄力時不要貼身。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Doryani, the Prodigium"
       }
      ]
     },
@@ -7972,7 +8529,8 @@
       {
        "en": "Corrupted Expanse",
        "zh": "腐化疆域",
-       "k": "area"
+       "k": "area",
+       "orig": "Corrupted Expanse"
       }
      ],
      "id": "6/doryani/b5",
@@ -7985,7 +8543,8 @@
       {
        "en": "Tavakai's Dream",
        "zh": "塔瓦凱之夢",
-       "k": "area"
+       "k": "area",
+       "orig": "Tavakai's Dream"
       }
      ],
      "id": "6/tavakai/c1",
@@ -7993,11 +8552,16 @@
     },
     {
      "area": "G6_4",
-     "t": "找到{0}對話，沿著雪地木棧道走到頭目場。",
+     "t": "找到{0}對話，沿著雪地木棧道走到頭目場。地圖上標著{1}的地方是興趣點，順路可以看一下。",
      "p": [
       {
        "en": "黑衣幽魂",
        "zh": "黑衣幽魂",
+       "k": "em"
+      },
+      {
+       "en": "翠玉傳承",
+       "zh": "翠玉傳承",
        "k": "em"
       }
      ],
@@ -8011,7 +8575,8 @@
       {
        "en": "尼加庫拉馬寇伊．塔瓦凱",
        "zh": "尼加庫拉馬寇伊．塔瓦凱",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Tavakai, the Ngakuramakoi"
       }
      ],
      "id": "6/tavakai/c3",
@@ -8047,7 +8612,8 @@
          "t": "不要被逼到場地邊緣。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Tavakai, the Ngakuramakoi"
       }
      ]
     },
@@ -8058,7 +8624,8 @@
       {
        "en": "Corrupted Expanse",
        "zh": "腐化疆域",
-       "k": "area"
+       "k": "area",
+       "orig": "Corrupted Expanse"
       }
      ],
      "id": "6/tavakai/c4",
@@ -8071,7 +8638,8 @@
       {
        "en": "Asala's Dream",
        "zh": "阿薩拉之夢",
-       "k": "area"
+       "k": "area",
+       "orig": "Asala's Dream"
       }
      ],
      "id": "6/asala/d1",
@@ -8079,11 +8647,16 @@
     },
     {
      "area": "G6_2",
-     "t": "找到{0}對話。這裡的稀有怪很痛，一次拉一隻。",
+     "t": "找到{0}對話。這裡的稀有怪很痛，一次拉一隻。途中遇到{1}，可以跟她拿一件物品。",
      "p": [
       {
        "en": "黑衣幽魂",
        "zh": "黑衣幽魂",
+       "k": "em"
+      },
+      {
+       "en": "水之女祭司．卡拉迪",
+       "zh": "水之女祭司．卡拉迪",
        "k": "em"
       }
      ],
@@ -8097,7 +8670,8 @@
       {
        "en": "無盡之泉絲克瑪．阿薩拉",
        "zh": "無盡之泉絲克瑪．阿薩拉",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Asala, the Divine Sekhema"
       }
      ],
      "id": "6/asala/d3",
@@ -8129,7 +8703,8 @@
          "t": "全武器連擊最後會接一發狙擊箭，先別急著打。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Asala, the Divine Sekhema"
       }
      ]
     },
@@ -8140,7 +8715,8 @@
       {
        "en": "Corrupted Expanse",
        "zh": "腐化疆域",
-       "k": "area"
+       "k": "area",
+       "orig": "Corrupted Expanse"
       }
      ],
      "id": "6/asala/d4",
@@ -8158,7 +8734,8 @@
       {
        "en": "Oriana's Dream",
        "zh": "歐莉雅娜之夢",
-       "k": "area"
+       "k": "area",
+       "orig": "Oriana's Dream"
       }
      ],
      "id": "6/oriana/e1",
@@ -8184,7 +8761,8 @@
       {
        "en": "支離破碎．歐莉雅娜",
        "zh": "支離破碎．歐莉雅娜",
-       "k": "kill"
+       "k": "kill",
+       "orig": "Oriana, the Fractured"
       }
      ],
      "id": "6/oriana/e3",
@@ -8224,7 +8802,8 @@
          "t": "直線劈砍不能格擋，往側邊滾。",
          "p": []
         }
-       ]
+       ],
+       "orig": "Oriana, the Fractured"
       }
      ]
     },
@@ -8267,7 +8846,8 @@
       {
        "en": "Domain of the Beast",
        "zh": "巨獸領域",
-       "k": "area"
+       "k": "area",
+       "orig": "Domain of the Beast"
       }
      ],
      "id": "6/oriana/e6",
@@ -8280,7 +8860,8 @@
       {
        "en": "Domain of the Beast",
        "zh": "巨獸領域",
-       "k": "area"
+       "k": "area",
+       "orig": "Domain of the Beast"
       }
      ],
      "id": "6/beast/f1",
@@ -8293,7 +8874,8 @@
       {
        "en": "Nexus of Nightmare",
        "zh": "夢魘核心",
-       "k": "area"
+       "k": "area",
+       "orig": "Nexus of Nightmare"
       }
      ],
      "id": "6/beast/f2",
@@ -8310,7 +8892,8 @@
       }
      ],
      "id": "6/beast/f3",
-     "st": 55
+     "st": 55,
+     "speedrunSkip": true
     },
     {
      "area": "G6_6_2",
@@ -8326,7 +8909,8 @@
       {
        "en": "巨獸",
        "zh": "巨獸",
-       "k": "kill"
+       "k": "kill",
+       "orig": "The Beast"
       }
      ],
      "id": "6/beast/f5",
@@ -8354,7 +8938,8 @@
          "t": "長方形衝擊波是最痛的一招，留翻滾給它。",
          "p": []
         }
-       ]
+       ],
+       "orig": "The Beast"
       },
       {
        "name": "第二型態",
@@ -8423,7 +9008,8 @@
       {
        "en": "The Ziggurat Refuge",
        "zh": "高地神塔庇護所",
-       "k": "area"
+       "k": "area",
+       "orig": "Ziggurat Refuge"
       }
      ],
      "id": "6/end6/g1",
@@ -8486,6 +9072,6269 @@
      ],
      "id": "6/end6/g5",
      "st": 56
+    }
+   ]
+  }
+ ],
+ "speedrun": {
+  "acts": {
+   "1": {
+    "level": "13–14",
+    "time": "35 分鐘",
+    "firstTime": "約 1 小時",
+    "route": [
+     {
+      "en": "The Riverbank",
+      "zh": "河岸"
+     },
+     {
+      "en": "Clearfell Encampment",
+      "zh": "皆伐營地"
+     },
+     {
+      "en": "Clearfell",
+      "zh": "皆伐"
+     },
+     {
+      "en": "The Grelwood",
+      "zh": "葛瑞爾林"
+     },
+     {
+      "en": "The Red Vale",
+      "zh": "赤谷"
+     },
+     {
+      "en": "The Grim Tangle",
+      "zh": "纏縛陰林"
+     },
+     {
+      "en": "Cemetery of the Eternals",
+      "zh": "不朽帝國之墓"
+     },
+     {
+      "en": "Hunting Grounds",
+      "zh": "獵場"
+     },
+     {
+      "en": "Freythorn",
+      "zh": "弗雷索恩"
+     },
+     {
+      "en": "Ogham Farmlands",
+      "zh": "奧格姆農地"
+     },
+     {
+      "en": "Ogham Village",
+      "zh": "奧格姆村"
+     },
+     {
+      "en": "The Manor Ramparts",
+      "zh": "宅第壁壘"
+     },
+     {
+      "en": "Ogham Manor",
+      "zh": "奧格姆宅第"
+     }
+    ],
+    "tells": [
+     "葛瑞爾林：赤谷的入口在傳送點的對面。",
+     "赤谷：三座鐵鏽方尖碑順序不限，第三座會叫出鐵鏽之王。",
+     "弗雷索恩：黑色光柱指著還沒做的小神壇（攻略站說法）。",
+     "奧格姆農地：烏娜的小屋在傳送點往南偏東、靠近地圖中間。",
+     "奧格姆宅第：燭光的祭壇在一樓；樓層是之字形，一樓頭目房在左邊，二樓就往右邊找（攻略站說法）。"
+    ],
+    "trial": "這一章沒有昇華試煉。",
+    "skip": "吞噬獸（泥沼陋居）、荊棘懼怪、腐敗的德魯伊．厄維格。"
+   },
+   "2": {
+    "level": "28–29",
+    "time": "45 分鐘",
+    "firstTime": "約 1.5 小時",
+    "route": [
+     {
+      "en": "Vastiri Outskirts",
+      "zh": "瓦斯提里郊區"
+     },
+     {
+      "en": "The Ardura Caravan",
+      "zh": "阿杜拉車隊"
+     },
+     {
+      "en": "Mawdun Quarry",
+      "zh": "莫頓挖石場"
+     },
+     {
+      "en": "Mawdun Mine",
+      "zh": "莫頓礦坑"
+     },
+     {
+      "en": "Traitor's Passage",
+      "zh": "叛徒之路"
+     },
+     {
+      "en": "The Halani Gates",
+      "zh": "哈拉妮關口"
+     },
+     {
+      "en": "Keth",
+      "zh": "凱斯城"
+     },
+     {
+      "en": "The Lost City",
+      "zh": "失落之城"
+     },
+     {
+      "en": "Buried Shrines",
+      "zh": "掩埋神殿"
+     },
+     {
+      "en": "Mastodon Badlands",
+      "zh": "乳齒象惡地"
+     },
+     {
+      "en": "The Bone Pits",
+      "zh": "骨坑"
+     },
+     {
+      "en": "Valley of the Titans",
+      "zh": "泰坦之谷"
+     },
+     {
+      "en": "The Titan Grotto",
+      "zh": "泰坦石窟"
+     },
+     {
+      "en": "Trial of the Sekhemas",
+      "zh": "絲克瑪試煉"
+     },
+     {
+      "en": "Deshar",
+      "zh": "戴斯哈"
+     },
+     {
+      "en": "Path of Mourning",
+      "zh": "悼念之路"
+     },
+     {
+      "en": "The Spires of Deshar",
+      "zh": "戴斯哈尖塔"
+     },
+     {
+      "en": "Dreadnought",
+      "zh": "無畏隊"
+     }
+    ],
+    "tells": [
+     "叛徒之路：找六座雕像圍成的半圓樓梯，從那裡開始跟著牆上的紙符走。",
+     "凱斯城：卡巴拉在地圖角落的沙坑；蛇人看到就殺，聖物這張或失落之城掉都可以。",
+     "泰坦之谷：遺跡祭壇就在傳送點旁的泰坦雕像；三個古代封印在三條路的盡頭，點完用旁邊的傳送門回中間。",
+     "戴斯哈：遺書在靠近地圖後段那座高塔的底層，每座塔只看底層。",
+     "無畏隊：怪會成群衝過來，退到窄的地方再打。"
+    ],
+    "trial": "第一次昇華（絲克瑪試煉，試煉等級 22）：叛徒之路的芭芭拉一定要撿巨靈之幣。建議 24–26 級、拿到護符欄位後（泰坦石窟之後、去戴斯哈之前）從沙漠地圖直接進去。失敗要另找一枚巨靈之幣，所以寧可多 1–2 級再進。",
+    "skip": "凱斯的第九寶藏（失落之城的黃金墓穴）。"
+   },
+   "3": {
+    "level": "約 41",
+    "time": "50 分鐘",
+    "firstTime": "約 1.5 小時",
+    "route": [
+     {
+      "en": "Sandswept Marsh",
+      "zh": "風沙沼澤"
+     },
+     {
+      "en": "Ziggurat Encampment",
+      "zh": "高地神塔營地"
+     },
+     {
+      "en": "Jungle Ruins",
+      "zh": "叢林遺跡"
+     },
+     {
+      "en": "The Venom Crypts",
+      "zh": "劇毒墓穴"
+     },
+     {
+      "en": "Infested Barrens",
+      "zh": "感染荒地"
+     },
+     {
+      "en": "Chimeral Wetlands",
+      "zh": "龍蜥濕地"
+     },
+     {
+      "en": "Jiquani's Machinarium",
+      "zh": "吉卡尼的機械迷城"
+     },
+     {
+      "en": "Jiquani's Sanctum",
+      "zh": "吉卡尼的聖域"
+     },
+     {
+      "en": "The Matlan Waterways",
+      "zh": "瑪特蘭水道"
+     },
+     {
+      "en": "The Azak Bog",
+      "zh": "阿札克泥沼"
+     },
+     {
+      "en": "The Temple of Chaos",
+      "zh": "混沌神殿"
+     },
+     {
+      "en": "The Drowned City",
+      "zh": "淹沒之城"
+     },
+     {
+      "en": "Apex of Filth",
+      "zh": "污垢頂峰"
+     },
+     {
+      "en": "Temple of Kopec",
+      "zh": "科佩克神殿"
+     },
+     {
+      "en": "Utzaal",
+      "zh": "奧札爾"
+     },
+     {
+      "en": "Aggorat",
+      "zh": "阿戈拉"
+     },
+     {
+      "en": "The Black Chambers",
+      "zh": "漆黑密室"
+     }
+    ],
+    "tells": [
+     "叢林遺跡：劇毒墓穴的入口靠近地圖中間、離傳送點不遠。",
+     "機械迷城：小型靈魂核心離開地圖就消失，中途不要換圖；核心掉落時有聲音，開著拾取音效比較好找（攻略站說法）。",
+     "聖域：兩台發電機在地圖最遠的兩個角落。",
+     "瑪特蘭水道：壓力板每塊都踩，水退了路才通。",
+     "科佩克神殿：沿牆的陰影走，樓梯在角落，第二層的出口在地板裂開的那一側。",
+     "奧札爾：出口多半在右邊（攻略站說法，約一成在左邊）。"
+    ],
+    "trial": "第二次昇華（混沌試煉，門票等級 40）：龍蜥濕地打欽路錫安撿最後通牒雕刻，日記會標出混沌神殿。阿札克泥沼拿完精魂（約 41 級）後，從龍蜥濕地的傳送點順路去，做完再走淹沒之城。失敗的話奧札爾的混沌雕像還有一張門票（速通模式把那步藏起來了，失敗時切回一般模式看）。",
+    "skip": "根淤、惡言的納瑞格（沒遇到不用找）、熔岩寶庫的冶煉師範．梅克圖（傷害夠才打，拿鑄匠台和金幣）。"
+   },
+   "4": {
+    "level": "約 48",
+    "time": "45 分鐘",
+    "firstTime": "約 1.5 小時",
+    "route": [
+     {
+      "en": "Kingsmarch",
+      "zh": "金司馬區"
+     },
+     {
+      "en": "Kedge Bay",
+      "zh": "凱吉灣"
+     },
+     {
+      "en": "Journey's End",
+      "zh": "旅程之末"
+     },
+     {
+      "en": "Whakapanu Island",
+      "zh": "瓦卡帕努島"
+     },
+     {
+      "en": "Singing Caverns",
+      "zh": "吟謠洞窟"
+     },
+     {
+      "en": "Ngakanu",
+      "zh": "尼加卡努"
+     },
+     {
+      "en": "Isle of Kin",
+      "zh": "金氏島"
+     },
+     {
+      "en": "Volcanic Warrens",
+      "zh": "火山迷窟"
+     },
+     {
+      "en": "Shrike Island",
+      "zh": "伯勞鳥之島"
+     },
+     {
+      "en": "Abandoned Prison",
+      "zh": "廢棄監獄"
+     },
+     {
+      "en": "Solitary Confinement",
+      "zh": "單獨禁閉室"
+     },
+     {
+      "en": "Eye of Hinekora",
+      "zh": "悉妮蔻拉之眼"
+     },
+     {
+      "en": "Halls of the Dead",
+      "zh": "亡者之殿"
+     },
+     {
+      "en": "Trial of the Ancestors",
+      "zh": "祖靈的試煉"
+     },
+     {
+      "en": "Arastas",
+      "zh": "阿拉塔斯"
+     },
+     {
+      "en": "The Excavation",
+      "zh": "挖掘"
+     },
+     {
+      "en": "Ngakanu",
+      "zh": "尼加卡努"
+     },
+     {
+      "en": "Heart of the Tribe",
+      "zh": "部族之心"
+     }
+    ],
+    "tells": [
+     "凱吉灣：沿海岸線一直走，這張是直線。",
+     "瓦卡帕努島：鯊坑在海岸邊，沿外緣繞一圈；吟謠洞窟的頭目在正中央，入口在起點對面，沿外圈走。",
+     "伯勞鳥之島：幾乎是直線，沿懸崖往前。",
+     "廢棄監獄：像迷宮，門鎖住就找附近的拉桿；單獨禁閉室淹水時站上高台。",
+     "亡者之殿：主路是直線，三間考驗房就在路上，走進去就開始。",
+     "尼加卡努：沿地圖最外圍走最順，醫藥之環在中間（不用去）。",
+     "這一章的島嶼順序和地圖會隨聯盟種子變（攻略站說法），照本攻略的順序走就好。"
+    ],
+    "trial": "這一章沒有昇華試煉。祖靈的試煉是拿天賦點的劇情試煉，不是昇華。",
+    "skip": "支線（地圖碎片、潮汐礁島、眼盲巨獸、火山之巢的魔像、掠奪者之角、兩座鐘）都在藏起來的步驟裡。"
+   },
+   "5": {
+    "level": "54–55",
+    "time": "35 分鐘",
+    "firstTime": "約 1 小時",
+    "route": [
+     {
+      "en": "Oriath Harbour",
+      "zh": "奧瑞亞港口"
+     },
+     {
+      "en": "The Hideaway",
+      "zh": "藏匿處"
+     },
+     {
+      "en": "Slums of Theopolis",
+      "zh": "費歐普羅斯貧民窟"
+     },
+     {
+      "en": "The Cisterns",
+      "zh": "蓄水池"
+     },
+     {
+      "en": "Plaza of Patrons",
+      "zh": "守護神廣場"
+     },
+     {
+      "en": "The Grand Arena",
+      "zh": "衛士角鬥場"
+     },
+     {
+      "en": "Eternal Pantheon",
+      "zh": "永恆眾神殿"
+     },
+     {
+      "en": "The Hallowed Tombs",
+      "zh": "神聖陵墓"
+     },
+     {
+      "en": "Blighted Crypt",
+      "zh": "凋落陵墓"
+     },
+     {
+      "en": "Gardens of Cecilia",
+      "zh": "塞西莉亞的花園"
+     },
+     {
+      "en": "Fallen Estates",
+      "zh": "墮落莊園"
+     },
+     {
+      "en": "Den of Pleasure",
+      "zh": "逸樂之窟"
+     },
+     {
+      "en": "Estate of the High Templar",
+      "zh": "高階聖堂莊園"
+     },
+     {
+      "en": "The Undercroft",
+      "zh": "地窖迴廊"
+     },
+     {
+      "en": "Cradle of the Nine",
+      "zh": "九之搖籃"
+     },
+     {
+      "en": "The Procession Hall",
+      "zh": "附身大殿"
+     },
+     {
+      "en": "Noble Terraces",
+      "zh": "貴族露臺"
+     },
+     {
+      "en": "Square of the Saviour",
+      "zh": "救贖者廣場"
+     }
+    ],
+    "tells": [
+     "費歐普羅斯貧民窟：沒有傳送點，一次走完，中途不要回城。",
+     "守護神廣場：主出口通往永恆眾神殿，先去角鬥場再回來走主出口。",
+     "神聖陵墓：先找凋落陵墓的入口，不要走往花園的主出口。",
+     "塞西莉亞的花園：直接找墮落莊園的入口，樹籬迷宮、溫室、棋桌都不用碰。",
+     "高階聖堂莊園：四個半身像一間一間開，小房間也要看。"
+    ],
+    "trial": "這一章沒有昇華試煉。",
+    "skip": "墮道巨像（擋路才打）、歐力亞最後的門徒．法諾斯、凋落騎士．凱盧斯、貧民保姆．愛爾薩。"
+   },
+   "6": {
+    "level": "58 以上",
+    "time": "30 分鐘",
+    "firstTime": "約 50 分鐘",
+    "route": [
+     {
+      "en": "All That Remains",
+      "zh": "留存之境"
+     },
+     {
+      "en": "Corrupted Expanse",
+      "zh": "腐化疆域"
+     },
+     {
+      "en": "Doryani's Dream",
+      "zh": "多里亞尼之夢"
+     },
+     {
+      "en": "Tavakai's Dream",
+      "zh": "塔瓦凱之夢"
+     },
+     {
+      "en": "Asala's Dream",
+      "zh": "阿薩拉之夢"
+     },
+     {
+      "en": "Oriana's Dream",
+      "zh": "歐莉雅娜之夢"
+     },
+     {
+      "en": "Domain of the Beast",
+      "zh": "巨獸領域"
+     },
+     {
+      "en": "Nexus of Nightmare",
+      "zh": "夢魘核心"
+     },
+     {
+      "en": "Ziggurat Refuge",
+      "zh": "高地神塔庇護所"
+     }
+    ],
+    "tells": [
+     "腐化疆域：三個夢境的入口都在這張圖，稀有怪血很多，擋路才打。",
+     "三個夢的順序不限；歐莉雅娜之夢要三個都做完才會開。",
+     "巨獸領域：稀有怪血很多，帶精髓的也跳過，直接往前找鬆動的薄膜。"
+    ],
+    "trial": "第三、四次昇華要 60 級以上的巨靈之幣或最後通牒雕刻，進終局再做，不擋輿圖。",
+    "skip": "夢境裡的稀有怪（被棄置的原型機等）都沒有永久獎勵。"
+   }
+  },
+  "rules": [
+   "只拿永久獎勵和主線必經的東西；支線、選打頭目、不必要的回城都跳過。速通模式已經把這些步驟藏起來。",
+   "只清擋路的怪，貼著外牆找路；同一張圖裡用檢查點互相傳送。",
+   "回城只在交任務、補藥劑、換裝時，一次辦完。",
+   "經驗：角色等級跟區域等級相差 3 +（角色等級 ÷ 16，無條件捨去）級以內拿全額經驗，超過就大減。低於 16 級時是 3 級、16–31 級是 4 級、32–47 級是 5 級、48 級以上是 6 級（社群整理的公式，不是官方）。落後時在下一張圖多清幾群怪補回來，不要回頭刷。"
+  ],
+  "build": [
+   "沒有小號裝：武器優先（大約每 10 級換一次），其次是移動速度鞋子，抗性第三章前維持 30% 以上、第四章結束補到 75%。",
+   "技能選範圍大、一鍵就能清一群的，頭目另外帶一個單體高傷害的技能。",
+   "小號裝（倉庫拿給新角色）：maxroll 的閃電箭小號（0.4 版）用鰥寡之托（Widowhail）配箭袋、勝者之冠（Crown of the Victor）、狐毛鎧（Foxshade）、苦行之履（Wanderlust）或閃爍步伐（Luminous Pace），27 級換顫慄之鋼（Thrillsteel），33 級換突襲（Bushwhack，移速鞋）。",
+   "1.0 改動：梅吉諾德的力量泉源（Meginord's Girdle）需求等級變成 40，前期穿不了；狐毛鎧滿血時移速提高為 20%。小號裝的其他數值以 1.0 實際物品為準。"
+  ],
+  "atlas": [
+   "第六章在夢魘核心打倒巨獸，看完劇情，跟現場的多里亞尼對話。",
+   "打開世界地圖，傳送到高地神塔庇護所。",
+   "找多里亞尼對話：領第二本專精之書（右鍵使用，+2 武器套裝天賦點），再拿第一顆換界石。",
+   "抗性補回 75%，把換界石放進地圖裝置，開第一張地圖 = 輿圖開啟。"
+  ],
+  "source": "時間目標是我們推估的：ExileCon 2026 競速（0.5.5f）冠軍第一到四章 1 小時 51 分（平均每章約 28 分）；speedrun.com 全劇情含全部永久獎勵紀錄 4 小時 02 分（0.3 版，四章加三個間章）。1.0 六章還沒有公開的速通紀錄。"
+ },
+ "diagrams": [
+  {
+   "act": 1,
+   "id": "river",
+   "st": "river",
+   "area": "河岸",
+   "m": "pos",
+   "s": [
+    "1/river/a1",
+    "1/river/a2",
+    "1/river/a3",
+    "1/river/a4"
+   ],
+   "q": [
+    [
+     "1/river/m",
+     "一條路走到底"
+    ],
+    [
+     "1/river/a2",
+     "路中間的大寶箱一定要開"
+    ],
+    [
+     "1/river/a3",
+     "走到底打浮腫米勒"
+    ],
+    [
+     "1/river/a4",
+     "進皆伐營地"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "x": 4,
+     "y": 55,
+     "r": 0,
+     "l": "入口"
+    },
+    {
+     "k": "chest",
+     "x": 46,
+     "y": 55,
+     "r": 1,
+     "l": "路中間：大寶箱（技能寶石）"
+    },
+    {
+     "k": "boss",
+     "x": 80,
+     "y": 55,
+     "r": 2,
+     "l": "浮腫米勒",
+     "lp": "t"
+    },
+    {
+     "k": "out",
+     "x": 96,
+     "y": 55,
+     "r": 3,
+     "l": "皆伐營地",
+     "lp": "b"
+    }
+   ],
+   "p": [
+    [
+     4,
+     55
+    ],
+    [
+     93,
+     55
+    ]
+   ]
+  },
+  {
+   "act": 1,
+   "id": "clear",
+   "st": "clear",
+   "area": "皆伐",
+   "m": "pos",
+   "s": [
+    "1/clear/b1",
+    "1/clear/b2",
+    "1/clear/b3",
+    "1/clear/b4",
+    "1/clear/b5",
+    "1/clear/b7"
+   ],
+   "q": [
+    [
+     "1/clear/b1",
+     "進皆伐，點傳送點"
+    ],
+    [
+     "1/clear/b1",
+     "順著地上的大爪痕走，會找到泥沼陋居的地洞"
+    ],
+    [
+     "1/clear/b2",
+     "地圖上有個神祕營地",
+     1
+    ],
+    [
+     "1/clear/b3",
+     "找到積雪的小山坡，打腐敗獸群．貝伊拉"
+    ],
+    [
+     "1/clear/b7",
+     "走到另一頭進葛瑞爾林"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "x": 4,
+     "y": 72,
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "road",
+     "d": [
+      [
+       38,
+       72
+      ],
+      [
+       46,
+       30
+      ]
+     ],
+     "r": 1,
+     "l": "沿大爪痕",
+     "lp": "r"
+    },
+    {
+     "k": "cave",
+     "x": 47,
+     "y": 20,
+     "r": 1,
+     "l": "泥沼陋居的地洞",
+     "u": 1,
+     "lp": "r"
+    },
+    {
+     "k": "out",
+     "x": 96,
+     "y": 72,
+     "r": 4,
+     "l": "另一頭：葛瑞爾林"
+    },
+    {
+     "k": "chest",
+     "r": 2,
+     "l": "神祕營地（儲物箱）"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "積雪小山坡：貝伊拉"
+    }
+   ],
+   "p": [
+    [
+     4,
+     72
+    ],
+    [
+     93,
+     72
+    ]
+   ]
+  },
+  {
+   "act": 1,
+   "id": "grelwood",
+   "st": "tree",
+   "area": "葛瑞爾林",
+   "m": "pos",
+   "s": [
+    "1/tree/c1",
+    "1/tree/c2",
+    "1/tree/c3",
+    "1/tree/c4",
+    "1/tree/c8",
+    "1/tree/c9",
+    "1/tomb/d1"
+   ],
+   "q": [
+    [
+     "1/tree/c1",
+     "點傳送點。在附近找到攝魂之樹"
+    ],
+    [
+     "1/tree/c4",
+     "入口在傳送點的對面"
+    ],
+    [
+     "1/tree/c3",
+     "找到女巫小屋，開裡面的大鍋",
+     1
+    ],
+    [
+     "1/tree/c2",
+     "打荊棘懼怪",
+     1
+    ],
+    [
+     "1/tomb/d1",
+     "找地洞進纏縛陰林"
+    ]
+   ],
+   "e": [
+    {
+     "k": "wp",
+     "x": 12,
+     "y": 55,
+     "r": 0,
+     "l": "傳送點"
+    },
+    {
+     "k": "quest",
+     "x": 24,
+     "y": 25,
+     "r": 0,
+     "l": "附近：攝魂之樹",
+     "lp": "r"
+    },
+    {
+     "k": "out",
+     "x": 92,
+     "y": 55,
+     "r": 1,
+     "l": "對面：赤谷入口",
+     "lp": "t"
+    },
+    {
+     "k": "chest",
+     "r": 2,
+     "l": "女巫小屋（大鍋）"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "荊棘懼怪"
+    },
+    {
+     "k": "cave",
+     "r": 4,
+     "l": "往纏縛陰林的地洞"
+    }
+   ],
+   "p": [
+    [
+     12,
+     55
+    ],
+    [
+     89,
+     55
+    ]
+   ]
+  },
+  {
+   "act": 1,
+   "id": "redvale",
+   "st": "tree",
+   "area": "赤谷",
+   "m": "flow",
+   "s": [
+    "1/tree/c5",
+    "1/tree/c6"
+   ],
+   "q": [
+    [
+     "1/tree/c4",
+     "進赤谷"
+    ],
+    [
+     "1/tree/c5",
+     "三座鐵鏽方尖碑，哪座先都可以"
+    ],
+    [
+     "1/tree/c6",
+     "第三座會叫出鐵鏽之王"
+    ],
+    [
+     "1/tree/c6",
+     "三件都要撿"
+    ],
+    [
+     "1/tree/c7",
+     "回營地找倫利"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "方尖碑（哪座先都可以）"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "第二座方尖碑"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "第三座：鐵鏽之王"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "三件符文物品都要撿"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "回營地找倫利"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "tangle",
+   "st": "tomb",
+   "area": "纏縛陰林",
+   "m": "flow",
+   "s": [
+    "1/tomb/d1",
+    "1/tomb/d2",
+    "1/tomb/d3",
+    "1/tomb/d4"
+   ],
+   "q": [
+    [
+     "1/tomb/d1",
+     "找地洞進纏縛陰林"
+    ],
+    [
+     "1/tomb/d1",
+     "洞口附近的黃色蘑菇會爆炸"
+    ],
+    [
+     "1/tomb/d2",
+     "樹根擋路，召喚烏娜對話"
+    ],
+    [
+     "1/tomb/d3",
+     "三塊石頭圍著的符文陣，召喚法羅對話",
+     1
+    ],
+    [
+     "1/tomb/d4",
+     "打腐敗的德魯伊．厄維格",
+     1
+    ],
+    [
+     "1/tomb/d5",
+     "進不朽帝國之墓"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "從地洞進來"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "洞口黃色蘑菇會爆炸"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "樹根擋路：召喚烏娜"
+    },
+    {
+     "k": "npc",
+     "r": 3,
+     "l": "石頭圍的符文陣：召喚法羅"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "德魯伊．厄維格"
+    },
+    {
+     "k": "out",
+     "r": 5,
+     "l": "不朽帝國之墓"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "cemetery",
+   "st": "tomb",
+   "area": "不朽帝國之墓",
+   "m": "flow",
+   "s": [
+    "1/tomb/d5",
+    "1/tomb/d6",
+    "1/tomb/d7",
+    "1/tomb/d8",
+    "1/tomb/d9",
+    "1/tomb/d10"
+   ],
+   "q": [
+    [
+     "1/tomb/d5",
+     "點傳送點，跟迷失者．拉克朗對話"
+    ],
+    [
+     "1/tomb/d7",
+     "進政務官陵墓，打永恆政務官．德雷文，撿他的鑰匙碎片"
+    ],
+    [
+     "1/tomb/d8",
+     "回墓園，進配偶的墓室"
+    ],
+    [
+     "1/tomb/d9",
+     "回墓園找拉克朗，打開紀念之門"
+    ],
+    [
+     "1/tomb/d9",
+     "打無盡悲歌的拉克朗"
+    ],
+    [
+     "1/tomb/d10",
+     "往前進獵場，先點傳送點再回城"
+    ],
+    [
+     "1/tomb/d6",
+     "地圖邊緣有古老遺跡，開石棺拿一枚戒指",
+     1
+    ]
+   ],
+   "e": [
+    {
+     "k": "npc",
+     "r": 0,
+     "l": "傳送點：拉克朗"
+    },
+    {
+     "k": "boss",
+     "r": 1,
+     "l": "政務官陵墓：德雷文（鑰匙碎片）"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "回墓園 → 配偶的墓室：阿席妮雅"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "回墓園：紀念之門"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "無盡悲歌的拉克朗"
+    },
+    {
+     "k": "out",
+     "r": 5,
+     "l": "獵場（先點傳送點）"
+    },
+    {
+     "k": "note",
+     "r": 6,
+     "l": "古老遺跡在地圖邊緣（石棺：戒指）。"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "hunting",
+   "st": "hunt",
+   "area": "獵場",
+   "m": "pos",
+   "s": [
+    "1/hunt/e1",
+    "1/hunt/e2",
+    "1/hunt/e3",
+    "1/hunt/e4",
+    "1/village/f1"
+   ],
+   "q": [
+    [
+     "1/hunt/e2",
+     "靠近地圖中間有一個祭祀神壇"
+    ],
+    [
+     "1/hunt/e3",
+     "找到巨大的鐘，跟著鴉鈴走到牠的場地"
+    ],
+    [
+     "1/hunt/e1",
+     "跟德爾溫對話"
+    ],
+    [
+     "1/hunt/e5",
+     "進弗雷索恩"
+    ],
+    [
+     "1/village/f1",
+     "走到奧格姆農地"
+    ]
+   ],
+   "e": [
+    {
+     "k": "zone",
+     "d": [
+      [
+       30,
+       25
+      ],
+      [
+       70,
+       75
+      ]
+     ],
+     "r": 0,
+     "l": "地圖中間"
+    },
+    {
+     "k": "quest",
+     "x": 50,
+     "y": 52,
+     "r": 0,
+     "l": "祭祀神壇"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "德爾溫"
+    },
+    {
+     "k": "boss",
+     "r": 1,
+     "l": "巨大的鐘 → 跟鴉鈴走"
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "弗雷索恩"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "奧格姆農地"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "freythorn",
+   "st": "hunt",
+   "area": "弗雷索恩",
+   "m": "pos",
+   "s": [
+    "1/hunt/e5",
+    "1/hunt/e6",
+    "1/hunt/e7"
+   ],
+   "q": [
+    [
+     "1/hunt/e5",
+     "進弗雷索恩，點傳送點。完成三個小神壇的祭祀"
+    ],
+    [
+     "1/hunt/e6",
+     "回到正中間，黑霧會散開。點最後的大神壇，打迷霧之王"
+    ],
+    [
+     "tell:1:2",
+     "黑色光柱指著還沒做的小神壇（攻略站說法）"
+    ]
+   ],
+   "e": [
+    {
+     "k": "zone",
+     "d": [
+      [
+       36,
+       32
+      ],
+      [
+       64,
+       72
+      ]
+     ],
+     "r": 1,
+     "l": "黑霧"
+    },
+    {
+     "k": "boss",
+     "x": 50,
+     "y": 55,
+     "r": 1,
+     "l": "正中間：大神壇（迷霧之王）"
+    },
+    {
+     "k": "quest",
+     "x": 12,
+     "y": 18,
+     "r": 0,
+     "l": "小神壇",
+     "u": 1
+    },
+    {
+     "k": "quest",
+     "x": 88,
+     "y": 18,
+     "r": 0,
+     "l": "小神壇",
+     "u": 1
+    },
+    {
+     "k": "quest",
+     "x": 88,
+     "y": 86,
+     "r": 0,
+     "l": "小神壇",
+     "u": 1,
+     "lp": "l"
+    },
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "note",
+     "r": 2,
+     "l": "黑色光柱指著還沒做的小神壇（攻略站說法）。三個都做完再回正中間。"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "farmlands",
+   "st": "village",
+   "area": "奧格姆農地",
+   "m": "pos",
+   "s": [
+    "1/village/f1",
+    "1/village/f2",
+    "1/village/f3"
+   ],
+   "q": [
+    [
+     "1/village/f2",
+     "從傳送點往南偏東走，靠近地圖中間有烏娜的小屋"
+    ],
+    [
+     "1/village/f2",
+     "點裡面的盒子拿烏娜的魯特琴"
+    ],
+    [
+     "1/village/f3",
+     "看到麥田圈就進去",
+     1
+    ],
+    [
+     "1/village/f4",
+     "進奧格姆村"
+    ]
+   ],
+   "e": [
+    {
+     "k": "wp",
+     "x": 30,
+     "y": 18,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "l"
+    },
+    {
+     "k": "road",
+     "d": [
+      [
+       33,
+       24
+      ],
+      [
+       52,
+       56
+      ]
+     ],
+     "r": 0,
+     "l": "往南偏東",
+     "lp": "r"
+    },
+    {
+     "k": "quest",
+     "x": 54,
+     "y": 62,
+     "r": [
+      0,
+      1
+     ],
+     "l": "地圖中間：烏娜的小屋（魯特琴）"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "麥田圈（瘋狗群）"
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "奧格姆村"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "village",
+   "st": "village",
+   "area": "奧格姆村",
+   "m": "flow",
+   "s": [
+    "1/village/f4",
+    "1/village/f9",
+    "1/village/f10",
+    "1/village/f11"
+   ],
+   "q": [
+    [
+     "1/village/f4",
+     "進奧格姆村，點傳送點"
+    ],
+    [
+     "1/village/f4",
+     "找到倫利的工作坊，撿鍛造工具",
+     1
+    ],
+    [
+     "1/village/f9",
+     "走到底打劊子手"
+    ],
+    [
+     "1/village/f10",
+     "拉平台上的拉桿，救下蕾堤絲"
+    ],
+    [
+     "1/village/f11",
+     "進宅第壁壘"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "倫利的工作坊（鍛造工具）"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "走到底：劊子手"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "平台拉桿：救蕾堤絲"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "宅第壁壘"
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "id": "ramparts",
+   "st": "manor",
+   "area": "宅第壁壘",
+   "m": "pos",
+   "s": [
+    "1/manor/g1"
+   ],
+   "q": [
+    [
+     "1/manor/g1",
+     "邊緣有絞刑架，點繩子拿輔助寶石",
+     1
+    ],
+    [
+     "1/manor/g1",
+     "傳送到宅第壁壘"
+    ],
+    [
+     "1/manor/g1",
+     "往前進奧格姆宅第"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "x": 4,
+     "y": 62,
+     "r": 1,
+     "l": "入口"
+    },
+    {
+     "k": "quest",
+     "x": 50,
+     "y": 10,
+     "r": 0,
+     "l": "邊緣：絞刑架（輔助寶石）",
+     "u": 1,
+     "lp": "r"
+    },
+    {
+     "k": "out",
+     "x": 96,
+     "y": 62,
+     "r": 2,
+     "l": "往前：奧格姆宅第",
+     "lp": "t"
+    }
+   ],
+   "p": [
+    [
+     4,
+     62
+    ],
+    [
+     93,
+     62
+    ]
+   ]
+  },
+  {
+   "act": 1,
+   "id": "manor",
+   "st": "manor",
+   "area": "奧格姆宅第",
+   "m": "pos",
+   "s": [
+    "1/manor/g2",
+    "1/manor/g3",
+    "1/manor/g4",
+    "1/manor/g5"
+   ],
+   "q": [
+    [
+     "1/manor/g2",
+     "在一樓找到詭異的祭壇，點上面的書，打存活儀式．燭光"
+    ],
+    [
+     "tell:1:4",
+     "樓層是之字形，一樓頭目房在左邊，二樓就往右邊找（攻略站說法）"
+    ],
+    [
+     "1/manor/g4",
+     "往頭目房走"
+    ],
+    [
+     "1/manor/g5",
+     "打吉恩諾伯爵"
+    ]
+   ],
+   "e": [
+    {
+     "k": "room",
+     "d": [
+      [
+       2,
+       56
+      ],
+      [
+       98,
+       98
+      ]
+     ],
+     "r": 1,
+     "l": "一樓：往左",
+     "lp": "r"
+    },
+    {
+     "k": "room",
+     "d": [
+      [
+       2,
+       2
+      ],
+      [
+       98,
+       44
+      ]
+     ],
+     "r": 1,
+     "l": "二樓：往右",
+     "lp": "r"
+    },
+    {
+     "k": "in",
+     "x": 88,
+     "y": 84,
+     "r": 1,
+     "l": "入口",
+     "u": 1
+    },
+    {
+     "k": "boss",
+     "x": 18,
+     "y": 82,
+     "r": 0,
+     "l": "一樓祭壇：燭光",
+     "lp": "t"
+    },
+    {
+     "k": "boss",
+     "x": 86,
+     "y": 22,
+     "r": [
+      2,
+      3
+     ],
+     "l": "頭目房：吉恩諾伯爵",
+     "lp": "l"
+    },
+    {
+     "k": "note",
+     "r": 1,
+     "l": "之字形和左右方向是攻略站說法，沒有實測。"
+    }
+   ],
+   "p": [
+    [
+     85,
+     84
+    ],
+    [
+     23,
+     84
+    ],
+    [
+     8,
+     74
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     80,
+     22
+    ]
+   ]
+  },
+  {
+   "act": 2,
+   "id": "outskirts",
+   "st": "outskirt",
+   "area": "瓦斯提里郊區",
+   "m": "pos",
+   "s": [
+    "2/outskirt/a1",
+    "2/outskirt/a2",
+    "2/outskirt/a3"
+   ],
+   "q": [
+    [
+     "2/outskirt/a1",
+     "點傳送點，往前找到車隊，跟札卡對話"
+    ],
+    [
+     "2/outskirt/a2",
+     "沿懸崖找鬣狗人，路上的營地有一個稀有寶箱",
+     1
+    ],
+    [
+     "2/outskirt/a3",
+     "打撕裂者"
+    ],
+    [
+     "2/outskirt/a4",
+     "進阿杜拉車隊"
+    ]
+   ],
+   "e": [
+    {
+     "k": "cliff",
+     "d": [
+      [
+       34,
+       30
+      ],
+      [
+       98,
+       30
+      ]
+     ],
+     "r": 1,
+     "l": "懸崖",
+     "lp": "t"
+    },
+    {
+     "k": "wp",
+     "x": 4,
+     "y": 70,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "t"
+    },
+    {
+     "k": "npc",
+     "x": 22,
+     "y": 70,
+     "r": 0,
+     "l": "車隊：札卡"
+    },
+    {
+     "k": "chest",
+     "x": 54,
+     "y": 52,
+     "r": 1,
+     "l": "路上營地：稀有寶箱",
+     "u": 1
+    },
+    {
+     "k": "boss",
+     "x": 84,
+     "y": 52,
+     "r": 2,
+     "l": "撕裂者",
+     "u": 1
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "回札卡 → 阿杜拉車隊"
+    }
+   ],
+   "p": [
+    [
+     4,
+     70
+    ],
+    [
+     30,
+     70
+    ],
+    [
+     42,
+     52
+    ],
+    [
+     80,
+     52
+    ]
+   ]
+  },
+  {
+   "act": 2,
+   "id": "quarry",
+   "st": "mine",
+   "area": "莫頓挖石場",
+   "m": "flow",
+   "s": [
+    "2/mine/b1"
+   ],
+   "q": [
+    [
+     "2/mine/b1",
+     "沙漠地圖選莫頓挖石場"
+    ],
+    [
+     "2/mine/b1",
+     "過橋後有法里登的補給箱",
+     1
+    ],
+    [
+     "2/mine/b1",
+     "過橋"
+    ],
+    [
+     "2/mine/b2",
+     "莫頓礦坑"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "過橋"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "補給箱（巧匠石）"
+    },
+    {
+     "k": "cave",
+     "r": 3,
+     "l": "莫頓礦坑"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "mine",
+   "st": "mine",
+   "area": "莫頓礦坑",
+   "m": "flow",
+   "s": [
+    "2/mine/b2",
+    "2/mine/b3",
+    "2/mine/b4"
+   ],
+   "q": [
+    [
+     "2/mine/b2",
+     "點傳送點"
+    ],
+    [
+     "2/mine/b2",
+     "路上有一個精髓怪，一定會出現",
+     1
+    ],
+    [
+     "2/mine/b3",
+     "走到底打恐懼工程師．魯賈"
+    ],
+    [
+     "2/mine/b4",
+     "打開籠子救芮蘇"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "boss",
+     "r": 1,
+     "l": "路上：精髓怪"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "走到底：魯賈"
+    },
+    {
+     "k": "npc",
+     "r": 3,
+     "l": "籠子：芮蘇"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "traitor",
+   "st": "gates",
+   "area": "叛徒之路",
+   "m": "flow",
+   "s": [
+    "2/gates/c1",
+    "2/gates/c2",
+    "2/gates/c3",
+    "2/gates/c4"
+   ],
+   "q": [
+    [
+     "2/gates/c1",
+     "沙漠地圖選叛徒之路，點傳送點"
+    ],
+    [
+     "2/gates/c2",
+     "找到六座雕像圍成的半圓樓梯。從那裡開始，跟著牆上的紙符走"
+    ],
+    [
+     "2/gates/c3",
+     "點開古代封印，再點掉三個符文封印，上到二樓"
+    ],
+    [
+     "2/gates/c4",
+     "打叛徒．芭芭拉，撿芭芭拉的巨靈之幣"
+    ],
+    [
+     "2/gates/c5",
+     "繼續往前進哈拉妮關口"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "六座雕像的半圓樓梯"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "跟著牆上的紙符走"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "古代封印 + 三個符文封印"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "二樓：芭芭拉（撿巨靈之幣）"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "哈拉妮關口"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "halani",
+   "st": "gates",
+   "area": "哈拉妮關口",
+   "m": "flow",
+   "s": [
+    "2/gates/c5",
+    "2/gates/c6",
+    "2/gates/c7",
+    "2/gates/c8"
+   ],
+   "q": [
+    [
+     "2/gates/c5",
+     "點傳送點"
+    ],
+    [
+     "2/gates/c6",
+     "召喚阿薩拉，她去拉門的時候幫她擋怪。一共三道門"
+    ],
+    [
+     "2/gates/c7",
+     "第三道門後打崛起之王．賈嫚拉"
+    ],
+    [
+     "2/gates/c8",
+     "追到沙塵暴前就過不去了"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "召喚阿薩拉"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "三道門（她拉門你擋怪）"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "第三道門後：賈嫚拉"
+    },
+    {
+     "k": "warn",
+     "r": 3,
+     "l": "沙塵暴前停下，回車隊"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "keth",
+   "st": "keth",
+   "area": "凱斯城",
+   "m": "pos",
+   "s": [
+    "2/keth/d1",
+    "2/keth/d2",
+    "2/keth/d3",
+    "2/keth/d4"
+   ],
+   "q": [
+    [
+     "2/keth/d1",
+     "沙漠地圖選凱斯城，點傳送點"
+    ],
+    [
+     "2/keth/d2",
+     "看到蛇人就殺，會隨機掉卡巴拉部落聖物。這張或下一張圖掉都可以"
+    ],
+    [
+     "2/keth/d3",
+     "在地圖角落的沙坑打蟒蛇女王．卡巴拉"
+    ],
+    [
+     "2/keth/d5",
+     "進失落之城"
+    ]
+   ],
+   "e": [
+    {
+     "k": "zone",
+     "d": [
+      [
+       72,
+       62
+      ],
+      [
+       98,
+       98
+      ]
+     ],
+     "r": 2,
+     "l": "角落的沙坑"
+    },
+    {
+     "k": "boss",
+     "x": 86,
+     "y": 84,
+     "r": 2,
+     "l": "卡巴拉",
+     "u": 1,
+     "lp": "l"
+    },
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "失落之城"
+    },
+    {
+     "k": "note",
+     "r": 1,
+     "l": "蛇人看到就殺（卡巴拉部落聖物，這張或下一張圖掉都可以）。哪個角落不固定。"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "lostcity",
+   "st": "keth",
+   "area": "失落之城 → 掩埋神殿",
+   "m": "flow",
+   "s": [
+    "2/keth/d5",
+    "2/keth/d6",
+    "2/keth/d7",
+    "2/keth/d8",
+    "2/keth/d9"
+   ],
+   "q": [
+    [
+     "2/keth/d5",
+     "進失落之城，點傳送點"
+    ],
+    [
+     "2/keth/d5",
+     "找黃金墓穴，開石棺拿 7 級精魂寶石",
+     1
+    ],
+    [
+     "2/keth/d6",
+     "進掩埋神殿，點傳送點"
+    ],
+    [
+     "2/keth/d7",
+     "路上有三個元素祭壇的房間，選一個",
+     1
+    ],
+    [
+     "2/keth/d8",
+     "打遺忘之子．阿薩里恩"
+    ],
+    [
+     "2/keth/d9",
+     "跟後面的水之女神對話"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "失落之城"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "黃金墓穴（精魂寶石）"
+    },
+    {
+     "k": "out",
+     "r": 2,
+     "l": "掩埋神殿"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "路上：三個元素房選一個"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "阿薩里恩"
+    },
+    {
+     "k": "npc",
+     "r": 5,
+     "l": "後面：水之女神"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "badlands",
+   "st": "bone",
+   "area": "乳齒象惡地",
+   "m": "pos",
+   "s": [
+    "2/bone/e1",
+    "2/bone/e2",
+    "2/bone/e3"
+   ],
+   "q": [
+    [
+     "2/bone/e3",
+     "靠近地圖中間有無光通道的入口",
+     1
+    ],
+    [
+     "2/bone/e2",
+     "找到巨大的骨頭神壇，開稀有寶箱",
+     1
+    ],
+    [
+     "2/bone/e4",
+     "進骨坑"
+    ],
+    [
+     "2/bone/e1",
+     "沙漠地圖選乳齒象惡地，點傳送點"
+    ]
+   ],
+   "e": [
+    {
+     "k": "zone",
+     "d": [
+      [
+       30,
+       25
+      ],
+      [
+       70,
+       75
+      ]
+     ],
+     "r": 0,
+     "l": "地圖中間"
+    },
+    {
+     "k": "cave",
+     "x": 50,
+     "y": 52,
+     "r": 0,
+     "l": "無光通道入口"
+    },
+    {
+     "k": "in",
+     "r": 3,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "骨頭神壇的寶箱"
+    },
+    {
+     "k": "out",
+     "r": 2,
+     "l": "骨坑"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "bonepits",
+   "st": "bone",
+   "area": "骨坑",
+   "m": "flow",
+   "s": [
+    "2/bone/e4",
+    "2/bone/e5",
+    "2/bone/e6"
+   ],
+   "q": [
+    [
+     "2/bone/e4",
+     "進骨坑，點傳送點"
+    ],
+    [
+     "2/bone/e4",
+     "看到鬣狗人就殺，會隨機掉太陽部落聖物"
+    ],
+    [
+     "2/bone/e5",
+     "進黑肋坑，打伊克塔和他的坐騎埃克巴勃"
+    ],
+    [
+     "2/bone/e6",
+     "撿乳齒象象牙"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "item",
+     "r": 1,
+     "l": "殺鬣狗人：太陽部落聖物"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "黑肋坑：伊克塔＋埃克巴勃"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "撿乳齒象象牙"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "valley",
+   "st": "titan",
+   "area": "泰坦之谷",
+   "m": "pos",
+   "s": [
+    "2/titan/f1",
+    "2/titan/f2",
+    "2/titan/f3",
+    "2/titan/f4"
+   ],
+   "q": [
+    [
+     "2/titan/f2",
+     "傳送點旁邊的泰坦雕像有遺跡祭壇"
+    ],
+    [
+     "2/titan/f4",
+     "地圖分成三條路，每條盡頭有一尊泰坦和古代封印"
+    ],
+    [
+     "2/titan/f4",
+     "點完旁邊會出現傳送門，直接回中間"
+    ],
+    [
+     "2/titan/f5",
+     "進泰坦石窟"
+    ]
+   ],
+   "e": [
+    {
+     "k": "road",
+     "d": [
+      [
+       50,
+       54
+      ],
+      [
+       12,
+       14
+      ]
+     ],
+     "r": 1
+    },
+    {
+     "k": "road",
+     "d": [
+      [
+       50,
+       54
+      ],
+      [
+       88,
+       14
+      ]
+     ],
+     "r": 1
+    },
+    {
+     "k": "road",
+     "d": [
+      [
+       50,
+       54
+      ],
+      [
+       50,
+       90
+      ]
+     ],
+     "r": 1
+    },
+    {
+     "k": "wp",
+     "x": 50,
+     "y": 54,
+     "r": 2,
+     "l": "中間：傳送點",
+     "lp": "l"
+    },
+    {
+     "k": "quest",
+     "x": 58,
+     "y": 66,
+     "r": 0,
+     "l": "旁邊：泰坦雕像遺跡祭壇",
+     "lp": "r"
+    },
+    {
+     "k": "quest",
+     "x": 10,
+     "y": 12,
+     "r": 1,
+     "l": "盡頭：古代封印",
+     "lp": "r"
+    },
+    {
+     "k": "quest",
+     "x": 90,
+     "y": 12,
+     "r": 1,
+     "l": "盡頭：古代封印",
+     "lp": "l"
+    },
+    {
+     "k": "quest",
+     "x": 50,
+     "y": 90,
+     "r": 1,
+     "l": "盡頭：古代封印",
+     "lp": "r"
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "泰坦石窟"
+    },
+    {
+     "k": "note",
+     "r": 2,
+     "l": "每個封印點完，旁邊會出現傳送門，直接回中間。三條路往哪邊是排版，不是實際方向。"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "grotto",
+   "st": "titan",
+   "area": "泰坦石窟",
+   "m": "flow",
+   "s": [
+    "2/titan/f5",
+    "2/titan/f6"
+   ],
+   "q": [
+    [
+     "2/titan/f5",
+     "進泰坦石窟，點傳送點"
+    ],
+    [
+     "2/titan/f5",
+     "石化泰坦脖子上插著一把大匕首",
+     1
+    ],
+    [
+     "2/titan/f6",
+     "找到藍色祭壇點下去，打巨像．札爾瑪拉斯"
+    ],
+    [
+     "2/titan/f6",
+     "撿火焰紅寶石"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "石化泰坦脖子上的大匕首"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "藍色祭壇：札爾瑪拉斯"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "撿火焰紅寶石"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "sekhemas",
+   "st": "ascend",
+   "area": "絲克瑪試煉",
+   "m": "flow",
+   "s": [
+    "2/ascend/g1",
+    "2/ascend/g2",
+    "2/ascend/g3",
+    "2/ascend/g4"
+   ],
+   "q": [
+    [
+     "2/ascend/g1",
+     "沙漠地圖選絲克瑪試煉，放入芭芭拉的巨靈之幣"
+    ],
+    [
+     "2/ascend/g2",
+     "被打會扣榮譽"
+    ],
+    [
+     "2/ascend/g3",
+     "走到最後，打倒守關頭目大地粉碎者．魔籠"
+    ],
+    [
+     "2/ascend/g4",
+     "選你的昇華職業"
+    ]
+   ],
+   "e": [
+    {
+     "k": "trial",
+     "r": 0,
+     "l": "放入巨靈之幣"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "被打會扣榮譽：寧可慢"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "最後：魔籠"
+    },
+    {
+     "k": "trial",
+     "r": 3,
+     "l": "選昇華職業"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "deshar",
+   "st": "spire",
+   "area": "戴斯哈",
+   "m": "pos",
+   "s": [
+    "2/spire/h2",
+    "2/spire/h3",
+    "2/spire/h4",
+    "2/spire/h5"
+   ],
+   "q": [
+    [
+     "2/spire/h2",
+     "再選戴斯哈，點傳送點"
+    ],
+    [
+     "2/spire/h3",
+     "一進來附近有一具名叫忘卻的屍體",
+     1
+    ],
+    [
+     "2/spire/h4",
+     "檢查每座高塔的底層，靠近地圖後段的那座有一具屍體，點它拿遺書"
+    ],
+    [
+     "2/spire/h5",
+     "看到兩隻稀有禿鷲就打",
+     1
+    ],
+    [
+     "2/spire/h6",
+     "進悼念之路"
+    ]
+   ],
+   "e": [
+    {
+     "k": "room",
+     "d": [
+      [
+       26,
+       62
+      ],
+      [
+       38,
+       84
+      ]
+     ],
+     "r": 2,
+     "l": "塔"
+    },
+    {
+     "k": "room",
+     "d": [
+      [
+       48,
+       62
+      ],
+      [
+       60,
+       84
+      ]
+     ],
+     "r": 2,
+     "l": "塔"
+    },
+    {
+     "k": "room",
+     "d": [
+      [
+       70,
+       62
+      ],
+      [
+       84,
+       84
+      ]
+     ],
+     "r": 2,
+     "l": "塔"
+    },
+    {
+     "k": "in",
+     "x": 4,
+     "y": 50,
+     "r": 0,
+     "l": "入口（傳送點）",
+     "lp": "t"
+    },
+    {
+     "k": "item",
+     "x": 16,
+     "y": 24,
+     "r": 1,
+     "l": "附近：「忘卻」的屍體（巧匠石）",
+     "lp": "r"
+    },
+    {
+     "k": "item",
+     "x": 77,
+     "y": 74,
+     "r": 2,
+     "l": "後段那座塔的底層：遺書",
+     "lp": "b",
+     "u": 1
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "兩隻稀有禿鷲"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "悼念之路"
+    }
+   ],
+   "p": [
+    [
+     4,
+     50
+    ],
+    [
+     94,
+     50
+    ]
+   ]
+  },
+  {
+   "act": 2,
+   "id": "mourning",
+   "st": "spire",
+   "area": "悼念之路 → 戴斯哈尖塔",
+   "m": "flow",
+   "s": [
+    "2/spire/h6",
+    "2/spire/h7",
+    "2/spire/h8",
+    "2/spire/h9"
+   ],
+   "q": [
+    [
+     "2/spire/h6",
+     "進悼念之路，點傳送點"
+    ],
+    [
+     "2/spire/h6",
+     "有一個被金幣圍住的花瓶",
+     1
+    ],
+    [
+     "2/spire/h7",
+     "進戴斯哈尖塔，點傳送點"
+    ],
+    [
+     "2/spire/h8",
+     "找到卡洛翰的姐妹雕像點下去，閃電抗性永久 +10%"
+    ],
+    [
+     "2/spire/h8",
+     "旁邊的雕像會全部活過來"
+    ],
+    [
+     "2/spire/h9",
+     "打玷汙者托爾．谷爾"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "悼念之路"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "被金幣圍住的花瓶"
+    },
+    {
+     "k": "out",
+     "r": 2,
+     "l": "戴斯哈尖塔"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "卡洛翰的姐妹雕像（閃電抗性 +10%）"
+    },
+    {
+     "k": "warn",
+     "r": 4,
+     "l": "旁邊的雕像會活過來"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "托爾．谷爾"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "id": "dreadnought",
+   "st": "dread",
+   "area": "無畏隊",
+   "m": "flow",
+   "s": [
+    "2/dread/i1",
+    "2/dread/i2",
+    "2/dread/i3",
+    "2/dread/i4"
+   ],
+   "q": [
+    [
+     "2/dread/i1",
+     "沙漠地圖選無畏隊，點傳送點"
+    ],
+    [
+     "2/dread/i2",
+     "怪會成群衝過來，退到窄的地方打"
+    ],
+    [
+     "2/dread/i3",
+     "進頭目房前補滿藥劑"
+    ],
+    [
+     "2/dread/i4",
+     "打憎惡者．賈嫚拉"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "怪成群衝來：退到窄處打"
+    },
+    {
+     "k": "warn",
+     "r": 2,
+     "l": "頭目房前補滿藥劑"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "憎惡者．賈嫚拉"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "jungle",
+   "st": "jungle",
+   "area": "叢林遺跡",
+   "m": "pos",
+   "s": [
+    "3/jungle/b1",
+    "3/jungle/b2",
+    "3/jungle/b4",
+    "3/jungle/b5",
+    "3/machine/c1",
+    "3/water/e1",
+    "3/water/e2"
+   ],
+   "q": [
+    [
+     "3/jungle/b1",
+     "從營地上方出口進叢林遺跡，點傳送點"
+    ],
+    [
+     "3/jungle/b5",
+     "靠近地圖中間、離傳送點不遠，進劇毒墓穴"
+    ],
+    [
+     "3/water/e1",
+     "傳送點附近有一座石壇，放入大型靈魂核心"
+    ],
+    [
+     "3/water/e2",
+     "進旁邊出現的瑪特蘭水道"
+    ],
+    [
+     "3/jungle/b2",
+     "打神威銀拳"
+    ],
+    [
+     "3/jungle/b4",
+     "看到被怪攻擊的營地就救",
+     1
+    ],
+    [
+     "3/machine/c1",
+     "走到感染荒地"
+    ]
+   ],
+   "e": [
+    {
+     "k": "zone",
+     "d": [
+      [
+       25,
+       18
+      ],
+      [
+       75,
+       82
+      ]
+     ],
+     "r": 1,
+     "l": "地圖中間"
+    },
+    {
+     "k": "wp",
+     "x": 44,
+     "y": 50,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "l"
+    },
+    {
+     "k": "cave",
+     "x": 62,
+     "y": 36,
+     "r": 1,
+     "l": "劇毒墓穴",
+     "lp": "r"
+    },
+    {
+     "k": "quest",
+     "x": 42,
+     "y": 70,
+     "r": 2,
+     "l": "石壇（第 5 站放大型核心）",
+     "lp": "r"
+    },
+    {
+     "k": "cave",
+     "x": 16,
+     "y": 86,
+     "r": 3,
+     "l": "旁邊：瑪特蘭水道（放核心後）",
+     "u": 1,
+     "lp": "r"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "神威銀拳"
+    },
+    {
+     "k": "npc",
+     "r": 5,
+     "l": "被攻擊的營地"
+    },
+    {
+     "k": "out",
+     "r": 6,
+     "l": "感染荒地"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "venom",
+   "st": "jungle",
+   "area": "劇毒墓穴",
+   "m": "flow",
+   "s": [
+    "3/jungle/b6"
+   ],
+   "q": [
+    [
+     "3/jungle/b5",
+     "進劇毒墓穴"
+    ],
+    [
+     "3/jungle/b6",
+     "走到最深處，點屍體，拿屍蛇毒液"
+    ],
+    [
+     "3/jungle/b7",
+     "回營地交給瑟維"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口"
+    },
+    {
+     "k": "item",
+     "r": 1,
+     "l": "最深處：屍體（屍蛇毒液）"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "回營地交給瑟維"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "barrens",
+   "st": "machine",
+   "area": "感染荒地 → 龍蜥濕地",
+   "m": "flow",
+   "s": [
+    "3/machine/c1",
+    "3/machine/c2",
+    "3/machine/c3",
+    "3/machine/c4"
+   ],
+   "q": [
+    [
+     "3/machine/c1",
+     "走到感染荒地，點傳送點"
+    ],
+    [
+     "3/machine/c1",
+     "看到石壇就召喚艾瓦對話"
+    ],
+    [
+     "3/machine/c2",
+     "救下被攻擊的營地，商人會標出龍蜥濕地",
+     1
+    ],
+    [
+     "3/machine/c3",
+     "找到被破壞的營地開三個寶箱，再看那本日記，會標出混沌神殿的位置",
+     1
+    ],
+    [
+     "3/machine/c4",
+     "打龍蜥．欽路錫安，撿龍蜥最後通牒雕刻"
+    ],
+    [
+     "3/machine/c5",
+     "頭目房裡就是吉卡尼的機械迷城入口"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "感染荒地"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "石壇：召喚艾瓦"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "救營地：標出龍蜥濕地"
+    },
+    {
+     "k": "chest",
+     "r": 3,
+     "l": "龍蜥濕地：被破壞的營地、日記（標出混沌神殿）"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "欽路錫安（撿最後通牒雕刻）"
+    },
+    {
+     "k": "cave",
+     "r": 5,
+     "l": "同一間頭目房：機械迷城入口"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "machinarium",
+   "st": "machine",
+   "area": "吉卡尼的機械迷城",
+   "m": "flow",
+   "s": [
+    "3/machine/c5",
+    "3/machine/c6",
+    "3/machine/c7",
+    "3/machine/c8",
+    "3/machine/c9",
+    "3/machine/c10"
+   ],
+   "q": [
+    [
+     "3/machine/c5",
+     "進去點傳送點，召喚艾瓦"
+    ],
+    [
+     "3/machine/c6",
+     "找一顆小型靈魂核心，放進石壇開第一道門"
+    ],
+    [
+     "3/machine/c6",
+     "核心離開這張圖就會消失"
+    ],
+    [
+     "3/machine/c7",
+     "一顆開黑顎的房間"
+    ],
+    [
+     "3/machine/c7",
+     "一顆開有三個稀有寶箱的補給室",
+     1
+    ],
+    [
+     "3/machine/c7",
+     "一顆開往聖域的門"
+    ],
+    [
+     "3/machine/c8",
+     "打遺忘的黑顎"
+    ],
+    [
+     "3/machine/c9",
+     "撿火焰核心，右鍵使用，火焰抗性永久 +10%"
+    ],
+    [
+     "tell:3:1",
+     "核心掉落時有聲音，開著拾取音效比較好找（攻略站說法）"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點：召喚艾瓦"
+    },
+    {
+     "k": "item",
+     "r": 1,
+     "l": "核心 → 石壇：第一道門"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "核心 → 黑顎的房間"
+    },
+    {
+     "k": "boss",
+     "r": 6,
+     "l": "黑顎"
+    },
+    {
+     "k": "item",
+     "r": 7,
+     "l": "火焰核心（火抗 +10%）"
+    },
+    {
+     "k": "chest",
+     "r": 4,
+     "l": "核心 → 三個寶箱的補給室"
+    },
+    {
+     "k": "out",
+     "r": 5,
+     "l": "核心 → 往聖域的門"
+    },
+    {
+     "k": "note",
+     "r": 2,
+     "l": "核心離開這張圖就會消失，中途不要換圖。三扇門哪扇先開不固定。"
+    },
+    {
+     "k": "note",
+     "r": 8,
+     "l": "核心掉落時有聲音（攻略站說法）。"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "sanctum",
+   "st": "sanctum",
+   "area": "吉卡尼的聖域",
+   "m": "pos",
+   "s": [
+    "3/sanctum/d1",
+    "3/sanctum/d2",
+    "3/sanctum/d3",
+    "3/sanctum/d4",
+    "3/sanctum/d5",
+    "3/sanctum/d6"
+   ],
+   "q": [
+    [
+     "3/sanctum/d1",
+     "往前找到地上的大符號，召喚艾瓦對話"
+    ],
+    [
+     "3/sanctum/d2",
+     "兩顆中型靈魂核心，位置每次不同"
+    ],
+    [
+     "3/sanctum/d3",
+     "兩台發電機在地圖最遠的兩個角落，各放一顆"
+    ],
+    [
+     "3/sanctum/d4",
+     "入口後面的腐化祭壇會讓裝備不能再改",
+     1
+    ],
+    [
+     "3/sanctum/d5",
+     "回到艾瓦旁邊，點大型靈魂核心，頭目就會出來"
+    ],
+    [
+     "3/sanctum/d6",
+     "打核心守衛．茲科亞特"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "x": 50,
+     "y": 66,
+     "r": 0,
+     "l": "入口",
+     "lp": "l"
+    },
+    {
+     "k": "warn",
+     "x": 50,
+     "y": 84,
+     "r": 3,
+     "l": "入口後面：腐化祭壇",
+     "lp": "r"
+    },
+    {
+     "k": "npc",
+     "x": 50,
+     "y": 40,
+     "r": 0,
+     "l": "往前：大符號（艾瓦）",
+     "lp": "t"
+    },
+    {
+     "k": "quest",
+     "x": 6,
+     "y": 6,
+     "r": 2,
+     "l": "最遠的角落：發電機",
+     "lp": "r"
+    },
+    {
+     "k": "quest",
+     "x": 94,
+     "y": 6,
+     "r": 2,
+     "l": "發電機",
+     "lp": "l"
+    },
+    {
+     "k": "item",
+     "r": 1,
+     "l": "中型靈魂核心 ×2（位置每次不同）"
+    },
+    {
+     "k": "note",
+     "r": [
+      4,
+      5
+     ],
+     "l": "兩台發電機都放好核心後，回艾瓦旁點大型靈魂核心，叫出茲科亞特。"
+    },
+    {
+     "k": "note",
+     "r": 3,
+     "l": "腐化祭壇會讓裝備不能再改，別拿身上的裝備試。"
+    }
+   ],
+   "p": [
+    [
+     50,
+     63
+    ],
+    [
+     50,
+     46
+    ]
+   ]
+  },
+  {
+   "act": 3,
+   "id": "waterways",
+   "st": "water",
+   "area": "瑪特蘭水道",
+   "m": "flow",
+   "s": [
+    "3/water/e2",
+    "3/water/e3",
+    "3/water/e4",
+    "3/water/e5",
+    "3/water/e6"
+   ],
+   "q": [
+    [
+     "3/water/e2",
+     "進旁邊出現的瑪特蘭水道，點傳送點"
+    ],
+    [
+     "3/water/e3",
+     "一路踩壓力板，水會退掉、路就通了。每塊都踩"
+    ],
+    [
+     "3/water/e4",
+     "掛著頭骨的小屋可以進去打",
+     1
+    ],
+    [
+     "3/water/e5",
+     "看到柱子前有一具被刺穿的屍體",
+     1
+    ],
+    [
+     "3/water/e6",
+     "走到最後，拉下大拉桿"
+    ],
+    [
+     "3/water/e7",
+     "進阿札克泥沼"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "壓力板每塊都踩（水退才通）"
+    },
+    {
+     "k": "chest",
+     "r": 2,
+     "l": "頭骨小屋（大瓶生命藥劑）"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "柱子前的屍體 + 召喚瑟維"
+    },
+    {
+     "k": "quest",
+     "r": 4,
+     "l": "最後：大拉桿"
+    },
+    {
+     "k": "out",
+     "r": 5,
+     "l": "阿札克泥沼"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "bog",
+   "st": "water",
+   "area": "阿札克泥沼",
+   "m": "flow",
+   "s": [
+    "3/water/e7",
+    "3/water/e8",
+    "3/water/e9",
+    "3/water/e10"
+   ],
+   "q": [
+    [
+     "3/water/e7",
+     "進阿札克泥沼，點傳送點，召喚瑟維對話"
+    ],
+    [
+     "3/water/e8",
+     "找到五個小雕像圍著的儀式場，五個都點亮",
+     1
+    ],
+    [
+     "3/water/e9",
+     "打沼澤女巫．尹娜杜克"
+    ],
+    [
+     "3/water/e10",
+     "撿傑洛特顱骨，右鍵使用，精魂永久 +30"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點：召喚瑟維"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "五個小雕像的儀式場：都點亮"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "尹娜杜克"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "傑洛特顱骨（精魂 +30）"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "chaos",
+   "st": "chaos",
+   "area": "混沌試煉",
+   "m": "flow",
+   "s": [
+    "3/chaos/f1",
+    "3/chaos/f2",
+    "3/chaos/f3",
+    "3/chaos/f4"
+   ],
+   "q": [
+    [
+     "3/chaos/f1",
+     "傳送到龍蜥濕地，走到混沌神殿，點傳送點"
+    ],
+    [
+     "3/chaos/f2",
+     "把龍蜥最後通牒雕刻放上祭壇開始。一共四回合"
+    ],
+    [
+     "3/chaos/f3",
+     "每回合會要你加一個負面效果，三選一"
+    ],
+    [
+     "3/chaos/f4",
+     "完成後把 2 點昇華點數點掉"
+    ]
+   ],
+   "e": [
+    {
+     "k": "wp",
+     "r": 0,
+     "l": "龍蜥濕地 → 混沌神殿"
+    },
+    {
+     "k": "trial",
+     "r": 1,
+     "l": "放上最後通牒雕刻：四回合"
+    },
+    {
+     "k": "warn",
+     "r": 2,
+     "l": "每回合選一個負面效果"
+    },
+    {
+     "k": "trial",
+     "r": 3,
+     "l": "昇華點數 +2"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "drowned",
+   "st": "drown",
+   "area": "淹沒之城 → 熔岩寶庫",
+   "m": "flow",
+   "s": [
+    "3/drown/g1",
+    "3/drown/g2",
+    "3/drown/g3",
+    "3/drown/g4",
+    "3/drown/g6"
+   ],
+   "q": [
+    [
+     "3/drown/g1",
+     "走營地樓下找艾瓦對話，進淹沒之城"
+    ],
+    [
+     "3/drown/g2",
+     "會移動的藍綠色光球會讓你看不見"
+    ],
+    [
+     "3/drown/g3",
+     "進熔岩寶庫，點傳送點",
+     1
+    ],
+    [
+     "3/drown/g3",
+     "拉拉桿倒出熔金開路",
+     1
+    ],
+    [
+     "3/drown/g3",
+     "走到底拉水閘拉桿，搭升降機下去",
+     1
+    ],
+    [
+     "3/drown/g4",
+     "打冶煉師範．梅克圖",
+     1
+    ],
+    [
+     "3/drown/g6",
+     "找到污垢頂峰進去"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "營地樓下 → 淹沒之城"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "藍綠色光球：馬上走開"
+    },
+    {
+     "k": "cave",
+     "r": 2,
+     "l": "熔岩寶庫"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "拉桿倒熔金開路"
+    },
+    {
+     "k": "quest",
+     "r": 4,
+     "l": "走到底：水閘拉桿 → 升降機"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "梅克圖"
+    },
+    {
+     "k": "out",
+     "r": 6,
+     "l": "回淹沒之城：污垢頂峰"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "apex",
+   "st": "drown",
+   "area": "污垢頂峰",
+   "m": "flow",
+   "s": [
+    "3/drown/g6",
+    "3/drown/g7",
+    "3/drown/g8"
+   ],
+   "q": [
+    [
+     "3/drown/g6",
+     "找到污垢頂峰進去，點傳送點"
+    ],
+    [
+     "3/drown/g7",
+     "路上撿紅、綠、藍三種蘑菇，丟進大鍋",
+     1
+    ],
+    [
+     "3/drown/g8",
+     "打污垢女王，撿神殿大門神像"
+    ],
+    [
+     "3/drown/g9",
+     "回營地樓下找艾瓦，打開科佩克神殿的門"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "三色蘑菇 → 大鍋（順路才做）"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "污垢女王（神殿大門神像）"
+    },
+    {
+     "k": "npc",
+     "r": 3,
+     "l": "營地樓下：艾瓦開科佩克神殿"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "kopec",
+   "st": "kopec",
+   "area": "科佩克神殿",
+   "m": "pos",
+   "s": [
+    "3/kopec/h1",
+    "3/kopec/h2",
+    "3/kopec/h3"
+   ],
+   "q": [
+    [
+     "3/kopec/h1",
+     "中間有一顆假太陽，照到光會一直扣血，沿著牆的陰影走"
+    ],
+    [
+     "3/kopec/h2",
+     "在角落找樓梯往上，連上兩次"
+    ],
+    [
+     "3/kopec/h2",
+     "第二層的出口在地板裂開的那一側"
+    ],
+    [
+     "3/kopec/h3",
+     "到頂樓打豔陽神聖主教．凱亞祖利"
+    ]
+   ],
+   "e": [
+    {
+     "k": "room",
+     "d": [
+      [
+       3,
+       3
+      ],
+      [
+       97,
+       97
+      ]
+     ],
+     "r": 0
+    },
+    {
+     "k": "lava",
+     "d": [
+      [
+       30,
+       26
+      ],
+      [
+       70,
+       74
+      ]
+     ],
+     "r": 0
+    },
+    {
+     "k": "warn",
+     "x": 50,
+     "y": 50,
+     "r": 0,
+     "l": "中間：假太陽（照到會扣血）"
+    },
+    {
+     "k": "in",
+     "x": 10,
+     "y": 86,
+     "r": 0,
+     "l": "入口",
+     "u": 1,
+     "lp": "r"
+    },
+    {
+     "k": "out",
+     "x": 88,
+     "y": 14,
+     "r": 1,
+     "l": "角落：樓梯（連上兩次）",
+     "u": 1,
+     "lp": "b"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "頂樓：凱亞祖利"
+    },
+    {
+     "k": "note",
+     "r": 2,
+     "l": "第二層：出口在地板裂開的那一側。"
+    },
+    {
+     "k": "note",
+     "r": 0,
+     "l": "第一層。虛線 = 沿著牆的陰影走，不要穿過中間。"
+    }
+   ],
+   "p": [
+    [
+     10,
+     82
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     84,
+     8
+    ]
+   ]
+  },
+  {
+   "act": 3,
+   "id": "utzaal",
+   "st": "past",
+   "area": "奧札爾",
+   "m": "pos",
+   "s": [
+    "3/past/i1",
+    "3/past/i2",
+    "3/past/i3",
+    "3/past/i4",
+    "3/past/i5"
+   ],
+   "q": [
+    [
+     "tell:3:5",
+     "出口多半在右邊（攻略站說法，約一成在左邊）"
+    ],
+    [
+     "3/past/i1",
+     "進奧札爾，點傳送點"
+    ],
+    [
+     "3/past/i2",
+     "找到混沌雕像，拿走上面的門票",
+     1
+    ],
+    [
+     "3/past/i3",
+     "三間密室裡各有一個黃金雕像",
+     1
+    ],
+    [
+     "3/past/i4",
+     "大型的瓦爾巨人一定要打，會隨機掉犧牲之心"
+    ],
+    [
+     "3/past/i5",
+     "打邪魔毒蛇．納普阿茲"
+    ],
+    [
+     "3/past/i6",
+     "進阿戈拉"
+    ]
+   ],
+   "e": [
+    {
+     "k": "zone",
+     "d": [
+      [
+       66,
+       4
+      ],
+      [
+       98,
+       96
+      ]
+     ],
+     "r": 0,
+     "l": "右邊"
+    },
+    {
+     "k": "out",
+     "x": 92,
+     "y": 50,
+     "r": [
+      0,
+      6
+     ],
+     "l": "出口（多半在右邊）→ 阿戈拉",
+     "lp": "l"
+    },
+    {
+     "k": "in",
+     "r": 1,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "混沌雕像（門票）"
+    },
+    {
+     "k": "chest",
+     "r": 3,
+     "l": "三間密室：黃金雕像"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "大型瓦爾巨人（犧牲之心）"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "納普阿茲"
+    },
+    {
+     "k": "note",
+     "r": 0,
+     "l": "攻略站說法：約一成的版型出口在左邊。"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "aggorat",
+   "st": "past",
+   "area": "阿戈拉",
+   "m": "flow",
+   "s": [
+    "3/past/i6",
+    "3/past/i7",
+    "3/past/i8"
+   ],
+   "q": [
+    [
+     "3/past/i6",
+     "進阿戈拉，點傳送點"
+    ],
+    [
+     "3/past/i6",
+     "前半張圖還有三個可以賣錢的雕像"
+    ],
+    [
+     "3/past/i7",
+     "找到獻祭講臺：放上犧牲之心，撿起旁邊的獻祭匕首，再點一次刺下去"
+    ],
+    [
+     "3/past/i9",
+     "進漆黑密室"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "前半：三個雕像（賣錢）"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "獻祭講臺：放心 → 撿匕首 → 刺下去"
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "漆黑密室"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "id": "chambers",
+   "st": "doryani",
+   "area": "漆黑密室",
+   "m": "flow",
+   "s": [
+    "3/doryani/j1",
+    "3/doryani/j2",
+    "3/doryani/j3",
+    "3/doryani/j4"
+   ],
+   "q": [
+    [
+     "3/doryani/j1",
+     "靠近水面時橋會自己升起來，往前走就好"
+    ],
+    [
+     "3/doryani/j2",
+     "走到試煉巨坑外面，補滿藥劑。走進去就開打"
+    ],
+    [
+     "3/doryani/j3",
+     "打皇家奇術師．多里亞尼"
+    ],
+    [
+     "3/doryani/j4",
+     "接著打多里亞尼的凱旋"
+    ]
+   ],
+   "e": [
+    {
+     "k": "quest",
+     "r": 0,
+     "l": "水面：橋自己升起"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "試煉巨坑外補滿藥劑（進去就開打）"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "多里亞尼"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "多里亞尼的凱旋"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "kedge",
+   "st": "kedge",
+   "area": "凱吉灣",
+   "m": "pos",
+   "s": [
+    "4/kedge/b1",
+    "4/kedge/b2",
+    "4/kedge/b3",
+    "4/kedge/b4"
+   ],
+   "q": [
+    [
+     "4/kedge/b1",
+     "找瑪寇魯開船到凱吉灣，點傳送點"
+    ],
+    [
+     "4/kedge/b2",
+     "沿海岸線一直往前，這張圖是直線，沒有岔路"
+    ],
+    [
+     "4/kedge/b2",
+     "途中找走私者的藏身處，開亡者之箱",
+     1
+    ],
+    [
+     "4/kedge/b3",
+     "經過擱淺的破船時開稀有寶箱",
+     1
+    ],
+    [
+     "4/kedge/b4",
+     "外側小半島的小競技場潮汐礁島跳過"
+    ],
+    [
+     "4/kedge/b4",
+     "走到底進旅程之末"
+    ]
+   ],
+   "e": [
+    {
+     "k": "coast",
+     "d": [
+      [
+       2,
+       30
+      ],
+      [
+       98,
+       30
+      ]
+     ],
+     "r": 1,
+     "l": "海岸線",
+     "lp": "t"
+    },
+    {
+     "k": "island",
+     "d": [
+      [
+       66,
+       2
+      ],
+      [
+       88,
+       22
+      ]
+     ],
+     "r": 4,
+     "l": "外側半島：潮汐礁島（跳過）",
+     "o": 1
+    },
+    {
+     "k": "in",
+     "x": 4,
+     "y": 58,
+     "r": 0,
+     "l": "上岸（傳送點）",
+     "lp": "t"
+    },
+    {
+     "k": "chest",
+     "x": 30,
+     "y": 58,
+     "r": 2,
+     "l": "途中：走私者的藏身處",
+     "u": 1
+    },
+    {
+     "k": "chest",
+     "x": 58,
+     "y": 58,
+     "r": 3,
+     "l": "擱淺的破船：寶箱",
+     "u": 1,
+     "lp": "t"
+    },
+    {
+     "k": "out",
+     "x": 96,
+     "y": 58,
+     "r": 5,
+     "l": "走到底：旅程之末"
+    }
+   ],
+   "p": [
+    [
+     4,
+     58
+    ],
+    [
+     93,
+     58
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "journey",
+   "st": "kedge",
+   "area": "旅程之末",
+   "m": "pos",
+   "s": [
+    "4/kedge/b5",
+    "4/kedge/b6",
+    "4/kedge/b7",
+    "4/kedge/b9",
+    "4/kedge/b10"
+   ],
+   "q": [
+    [
+     "4/kedge/b4",
+     "走到底進旅程之末，點傳送點"
+    ],
+    [
+     "4/kedge/b5",
+     "往前找到被圖騰困住的芙雷雅．哈特林"
+    ],
+    [
+     "4/kedge/b6",
+     "繼續沿著海岸和船骸走"
+    ],
+    [
+     "4/kedge/b6",
+     "中段有一艘船，船上放著稀有寶箱，不要開"
+    ],
+    [
+     "4/kedge/b7",
+     "走到大船甲板上的「船長之椅」，打哈特林統帥"
+    ],
+    [
+     "4/kedge/b9",
+     "回旅程之末的芙雷雅身邊，把她周圍的五根卡魯伊圖騰逐一點掉"
+    ],
+    [
+     "4/kedge/b10",
+     "打倒恐懼造物．歐姆弗畢亞"
+    ]
+   ],
+   "e": [
+    {
+     "k": "coast",
+     "d": [
+      [
+       2,
+       24
+      ],
+      [
+       98,
+       24
+      ]
+     ],
+     "r": 2,
+     "l": "海岸和船骸",
+     "lp": "t"
+    },
+    {
+     "k": "in",
+     "x": 4,
+     "y": 62,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "t"
+    },
+    {
+     "k": "npc",
+     "x": 24,
+     "y": 62,
+     "r": 1,
+     "l": "芙雷雅（圖騰困住）"
+    },
+    {
+     "k": "warn",
+     "x": 52,
+     "y": 44,
+     "r": 3,
+     "l": "中段的船：寶箱不要開（會爆炸）",
+     "lp": "b"
+    },
+    {
+     "k": "boss",
+     "x": 88,
+     "y": 62,
+     "r": 4,
+     "l": "大船甲板：哈特林",
+     "lp": "b"
+    },
+    {
+     "k": "note",
+     "r": 5,
+     "l": "打完回芙雷雅身邊，點掉五根圖騰。"
+    },
+    {
+     "k": "note",
+     "r": 6,
+     "l": "接著打恐懼造物．歐姆弗畢亞。"
+    }
+   ],
+   "p": [
+    [
+     4,
+     62
+    ],
+    [
+     85,
+     62
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "whakapanu",
+   "st": "whaka",
+   "area": "瓦卡帕努島",
+   "m": "pos",
+   "s": [
+    "4/whaka/c1",
+    "4/whaka/c2",
+    "4/whaka/c3",
+    "4/whaka/c4",
+    "4/whaka/c5"
+   ],
+   "q": [
+    [
+     "4/whaka/c1",
+     "開船到瓦卡帕努島，點傳送點"
+    ],
+    [
+     "4/whaka/c1",
+     "重點都在地圖外緣，所以沿著海岸繞一圈"
+    ],
+    [
+     "4/whaka/c2",
+     "找到石化的海盜",
+     1
+    ],
+    [
+     "4/whaka/c3",
+     "找海岸邊滿是貝殼和骨頭的蟹殼洞穴",
+     1
+    ],
+    [
+     "4/whaka/c4",
+     "找一圈尖牙狀石頭圍起來的鯊坑，打大白鯊，撿鯊魚鰭"
+    ],
+    [
+     "tell:4:1",
+     "鯊坑在海岸邊"
+    ],
+    [
+     "4/whaka/c5",
+     "進吟謠洞窟"
+    ]
+   ],
+   "e": [
+    {
+     "k": "island",
+     "d": [
+      [
+       3,
+       3
+      ],
+      [
+       97,
+       97
+      ]
+     ],
+     "r": 1
+    },
+    {
+     "k": "in",
+     "x": 50,
+     "y": 90,
+     "r": 0,
+     "l": "上岸（傳送點）",
+     "u": 1,
+     "lp": "t"
+    },
+    {
+     "k": "boss",
+     "x": 12,
+     "y": 40,
+     "r": [
+      4,
+      5
+     ],
+     "l": "海岸邊：鯊坑（大白鯊、鯊魚鰭）",
+     "u": 1,
+     "lp": "b"
+    },
+    {
+     "k": "cave",
+     "x": 88,
+     "y": 62,
+     "r": 3,
+     "l": "海岸邊：蟹殼洞穴",
+     "u": 1,
+     "lp": "t"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "石化的海盜（地圖碎片）"
+    },
+    {
+     "k": "out",
+     "r": 6,
+     "l": "吟謠洞窟入口"
+    },
+    {
+     "k": "note",
+     "r": 1,
+     "l": "虛線 = 沿著海岸繞一圈。"
+    }
+   ],
+   "p": [
+    [
+     46,
+     88
+    ],
+    [
+     18,
+     78
+    ],
+    [
+     9,
+     50
+    ],
+    [
+     20,
+     18
+    ],
+    [
+     50,
+     10
+    ],
+    [
+     80,
+     18
+    ],
+    [
+     91,
+     50
+    ],
+    [
+     82,
+     78
+    ],
+    [
+     56,
+     88
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "singing",
+   "st": "whaka",
+   "area": "吟謠洞窟",
+   "m": "pos",
+   "s": [
+    "4/whaka/c5",
+    "4/whaka/c6",
+    "4/whaka/c7",
+    "4/whaka/c8"
+   ],
+   "q": [
+    [
+     "4/whaka/c5",
+     "進吟謠洞窟，點傳送點"
+    ],
+    [
+     "4/whaka/c5",
+     "頭目在正中央，但入口在起點的對面，所以沿外圈走過去"
+    ],
+    [
+     "4/whaka/c6",
+     "大蚌殼就點，打完伏擊撿嗡鳴珍珠",
+     1
+    ],
+    [
+     "4/whaka/c7",
+     "檢查點旁有一個卵洞",
+     1
+    ],
+    [
+     "4/whaka/c8",
+     "打死亡之謠．黛莫拉"
+    ],
+    [
+     "4/whaka/c8",
+     "打完點武器部件，召喚黑衣幽魂取走"
+    ]
+   ],
+   "e": [
+    {
+     "k": "room",
+     "d": [
+      [
+       34,
+       34
+      ],
+      [
+       66,
+       72
+      ]
+     ],
+     "r": 1,
+     "l": "正中央"
+    },
+    {
+     "k": "boss",
+     "x": 50,
+     "y": 56,
+     "r": [
+      1,
+      4
+     ],
+     "l": "黛莫拉"
+    },
+    {
+     "k": "quest",
+     "x": 50,
+     "y": 30,
+     "r": 1,
+     "l": "頭目房入口（起點的對面）",
+     "lp": "t"
+    },
+    {
+     "k": "in",
+     "x": 50,
+     "y": 88,
+     "r": 0,
+     "l": "起點（傳送點）",
+     "lp": "r"
+    },
+    {
+     "k": "chest",
+     "r": 2,
+     "l": "大蚌殼（嗡鳴珍珠）"
+    },
+    {
+     "k": "cave",
+     "r": 3,
+     "l": "檢查點旁的卵洞"
+    },
+    {
+     "k": "note",
+     "r": 5,
+     "l": "打完點武器部件，召喚黑衣幽魂取走。"
+    }
+   ],
+   "p": [
+    [
+     46,
+     86
+    ],
+    [
+     14,
+     78
+    ],
+    [
+     6,
+     44
+    ],
+    [
+     20,
+     14
+    ],
+    [
+     44,
+     8
+    ],
+    [
+     50,
+     26
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "kin",
+   "st": "kin",
+   "area": "金氏島",
+   "m": "pos",
+   "s": [
+    "4/kin/d1",
+    "4/kin/d2",
+    "4/kin/d3",
+    "4/kin/d4",
+    "4/kin/d5"
+   ],
+   "q": [
+    [
+     "4/kin/d1",
+     "地圖中間有一塊很大的硫磺岩，先點它"
+    ],
+    [
+     "4/kin/d1",
+     "效果快沒了就回來再點"
+    ],
+    [
+     "4/kin/d2",
+     "到海岸邊的破船旁，搜被剝皮的水手",
+     1
+    ],
+    [
+     "4/kin/d3",
+     "找獸欄，打被關著的稀有巨獸",
+     1
+    ],
+    [
+     "4/kin/d4",
+     "到厄命礦坑（舊礦場），開化石寶箱",
+     1
+    ],
+    [
+     "4/kin/d5",
+     "到木架圍起來的「原始競技場」，打眼盲巨獸",
+     1
+    ],
+    [
+     "4/kin/d6",
+     "進火山迷窟"
+    ]
+   ],
+   "e": [
+    {
+     "k": "island",
+     "d": [
+      [
+       3,
+       3
+      ],
+      [
+       97,
+       97
+      ]
+     ],
+     "r": 2
+    },
+    {
+     "k": "quest",
+     "x": 50,
+     "y": 50,
+     "r": 0,
+     "l": "中間：硫磺岩（先點）"
+    },
+    {
+     "k": "item",
+     "x": 84,
+     "y": 22,
+     "r": 2,
+     "l": "海岸邊破船：剝皮的水手",
+     "u": 1,
+     "lp": "l"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "獸欄：稀有巨獸"
+    },
+    {
+     "k": "chest",
+     "r": 4,
+     "l": "厄命礦坑：化石寶箱"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "原始競技場：眼盲巨獸"
+    },
+    {
+     "k": "out",
+     "r": 6,
+     "l": "火山迷窟"
+    },
+    {
+     "k": "note",
+     "r": 1,
+     "l": "硫磺岩的效果快沒了就回中間再點。"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "volcanic",
+   "st": "kin",
+   "area": "火山迷窟",
+   "m": "pos",
+   "s": [
+    "4/kin/d6",
+    "4/kin/d7",
+    "4/kin/d8",
+    "4/kin/d9"
+   ],
+   "q": [
+    [
+     "4/kin/d6",
+     "進火山迷窟，點傳送點"
+    ],
+    [
+     "4/kin/d6",
+     "找岩漿湖中間的火山之巢，裡面有兩隻稀有魔像"
+    ],
+    [
+     "4/kin/d7",
+     "最後殺誰，決定掉哪種戒指",
+     1
+    ],
+    [
+     "4/kin/d8",
+     "走到洞窟最深處的王座廳，打金氏領主．克魯托克"
+    ],
+    [
+     "4/kin/d9",
+     "點頭目房旁的籠子，放出馬提奇"
+    ]
+   ],
+   "e": [
+    {
+     "k": "lava",
+     "d": [
+      [
+       28,
+       6
+      ],
+      [
+       62,
+       46
+      ]
+     ],
+     "r": 1,
+     "l": "岩漿湖",
+     "u": 1
+    },
+    {
+     "k": "boss",
+     "x": 45,
+     "y": 28,
+     "r": 1,
+     "l": "湖中間：火山之巢（魔像 ×2）",
+     "lp": "b"
+    },
+    {
+     "k": "in",
+     "x": 4,
+     "y": 72,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "t"
+    },
+    {
+     "k": "boss",
+     "x": 88,
+     "y": 72,
+     "r": 3,
+     "l": "最深處：王座廳 克魯托克",
+     "lp": "t"
+    },
+    {
+     "k": "npc",
+     "x": 90,
+     "y": 94,
+     "r": 4,
+     "l": "頭目房旁：籠子（馬提奇）",
+     "lp": "l"
+    },
+    {
+     "k": "note",
+     "r": 2,
+     "l": "兩隻魔像最後殺誰，決定掉哪種戒指。"
+    }
+   ],
+   "p": [
+    [
+     4,
+     72
+    ],
+    [
+     85,
+     72
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "shrike",
+   "st": "shrike",
+   "area": "伯勞鳥之島",
+   "m": "pos",
+   "s": [
+    "4/shrike/e1",
+    "4/shrike/e2",
+    "4/shrike/e3",
+    "4/shrike/e4",
+    "4/shrike/e5"
+   ],
+   "q": [
+    [
+     "4/shrike/e1",
+     "開船到伯勞鳥之島，點傳送點"
+    ],
+    [
+     "4/shrike/e1",
+     "整張圖幾乎是一直線，沿懸崖往前走"
+    ],
+    [
+     "4/shrike/e2",
+     "路邊有一具被樹枝刺穿的卡魯伊屍體",
+     1
+    ],
+    [
+     "4/shrike/e3",
+     "找屍骸巢穴，點上面的屍體拿襤褸的地圖碎片",
+     1
+    ],
+    [
+     "4/shrike/e4",
+     "走到底的巨大鳥巢，打天之禍殃"
+    ],
+    [
+     "4/shrike/e5",
+     "點武器部件，召喚黑衣幽魂取走"
+    ]
+   ],
+   "e": [
+    {
+     "k": "cliff",
+     "d": [
+      [
+       2,
+       32
+      ],
+      [
+       98,
+       32
+      ]
+     ],
+     "r": 1,
+     "l": "懸崖",
+     "lp": "t"
+    },
+    {
+     "k": "in",
+     "x": 4,
+     "y": 62,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "t"
+    },
+    {
+     "k": "item",
+     "x": 34,
+     "y": 62,
+     "r": 2,
+     "l": "路邊：被刺穿的屍體",
+     "u": 1
+    },
+    {
+     "k": "boss",
+     "x": 90,
+     "y": 62,
+     "r": 4,
+     "l": "走到底：巨大鳥巢（天之禍殃）",
+     "lp": "t"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "屍骸巢穴（地圖碎片）"
+    },
+    {
+     "k": "note",
+     "r": 5,
+     "l": "打完點武器部件，召喚黑衣幽魂取走。"
+    }
+   ],
+   "p": [
+    [
+     4,
+     62
+    ],
+    [
+     87,
+     62
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "prison",
+   "st": "prison",
+   "area": "廢棄監獄",
+   "m": "flow",
+   "s": [
+    "4/prison/f1",
+    "4/prison/f2",
+    "4/prison/f3",
+    "4/prison/f4",
+    "4/prison/f5"
+   ],
+   "q": [
+    [
+     "4/prison/f1",
+     "開船到廢棄監獄，點傳送點"
+    ],
+    [
+     "4/prison/f1",
+     "這裡像迷宮，門鎖著就找附近的拉桿"
+    ],
+    [
+     "4/prison/f2",
+     "看到刺脊死靈法師就殺，他們會掉教堂鑰匙"
+    ],
+    [
+     "4/prison/f3",
+     "用鑰匙開教堂門，先殺裡面的稀有死靈法師，再點正義女神雕像"
+    ],
+    [
+     "4/prison/f5",
+     "被遺忘的囚籠的拉桿不要拉",
+     1
+    ],
+    [
+     "4/prison/f6",
+     "進單獨禁閉室"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "門鎖著：找附近的拉桿"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "刺脊死靈法師（教堂鑰匙）"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "教堂：正義女神雕像"
+    },
+    {
+     "k": "warn",
+     "r": 4,
+     "l": "被遺忘的囚籠：拉桿不要拉",
+     "o": 1
+    },
+    {
+     "k": "out",
+     "r": 5,
+     "l": "單獨禁閉室"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "solitary",
+   "st": "prison",
+   "area": "單獨禁閉室",
+   "m": "flow",
+   "s": [
+    "4/prison/f6",
+    "4/prison/f8",
+    "4/prison/f9"
+   ],
+   "q": [
+    [
+     "4/prison/f6",
+     "進單獨禁閉室，點傳送點"
+    ],
+    [
+     "4/prison/f6",
+     "這裡每 20 秒淹水 10 秒"
+    ],
+    [
+     "4/prison/f6",
+     "淹水時站上高台打"
+    ],
+    [
+     "4/prison/f8",
+     "往深處走，打開三道厚鐵門，打囚犯"
+    ],
+    [
+     "4/prison/f9",
+     "點武器部件，召喚黑衣幽魂取走"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "warn",
+     "r": [
+      1,
+      2
+     ],
+     "l": "每 20 秒淹水：站上高台"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "往深處：三道厚鐵門"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "囚犯"
+    },
+    {
+     "k": "item",
+     "r": 4,
+     "l": "武器部件：召喚黑衣幽魂"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "eye",
+   "st": "eye",
+   "area": "悉妮蔻拉之眼",
+   "m": "flow",
+   "s": [
+    "4/eye/h1",
+    "4/eye/h2",
+    "4/eye/h3",
+    "4/eye/h4"
+   ],
+   "q": [
+    [
+     "4/eye/h1",
+     "開船到悉妮蔻拉之眼，點傳送點"
+    ],
+    [
+     "4/eye/h1",
+     "順著通道走到封住的路口，找馬提奇對話，再看傳承之井"
+    ],
+    [
+     "4/eye/h2",
+     "依路線完成三場實力考驗：岡姆 → 瑪塔 → 萊基亞塔"
+    ],
+    [
+     "4/eye/h3",
+     "在瑪塔和萊基亞塔的考驗之間，找一道瀑布，後面藏著寶箱",
+     1
+    ],
+    [
+     "4/eye/h4",
+     "三場打完後先不要進亡者之殿"
+    ],
+    [
+     "4/eye/h4",
+     "旁邊的沉默之廳有娜瓦莉的玉石遺體，上前致敬，拿最大魔力 +5%"
+    ],
+    [
+     "4/eye/h5",
+     "進亡者之殿"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "通道 → 封住的路口：馬提奇"
+    },
+    {
+     "k": "trial",
+     "r": 2,
+     "l": "考驗：岡姆"
+    },
+    {
+     "k": "trial",
+     "r": 2,
+     "l": "考驗：瑪塔"
+    },
+    {
+     "k": "chest",
+     "r": 3,
+     "l": "瀑布後面的寶箱"
+    },
+    {
+     "k": "trial",
+     "r": 2,
+     "l": "考驗：萊基亞塔"
+    },
+    {
+     "k": "quest",
+     "r": [
+      4,
+      5
+     ],
+     "l": "先別進亡者之殿：旁邊的沉默之廳（魔力 +5%）"
+    },
+    {
+     "k": "out",
+     "r": 6,
+     "l": "亡者之殿"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "halls",
+   "st": "eye",
+   "area": "亡者之殿",
+   "m": "pos",
+   "s": [
+    "4/eye/h5",
+    "4/eye/h6",
+    "4/eye/h7",
+    "4/eye/h8",
+    "4/eye/h9",
+    "4/eye/h10"
+   ],
+   "q": [
+    [
+     "4/eye/h5",
+     "進亡者之殿，點傳送點"
+    ],
+    [
+     "4/eye/h5",
+     "主路是直線，路上有三間考驗房，一走進去就開始三波怪"
+    ],
+    [
+     "4/eye/h6",
+     "點同一間房的悉妮蔻拉圖騰"
+    ],
+    [
+     "4/eye/h9",
+     "走到底打白之亞瑪，撿銀幣"
+    ],
+    [
+     "4/eye/h10",
+     "繼續往裡走，進傳送門到祖靈的試煉"
+    ],
+    [
+     "4/eye/h10",
+     "找娜瓦莉對話並交出銀幣"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "x": 4,
+     "y": 58,
+     "r": 0,
+     "l": "傳送點"
+    },
+    {
+     "k": "trial",
+     "x": 26,
+     "y": 58,
+     "r": 1,
+     "l": "考驗房"
+    },
+    {
+     "k": "trial",
+     "x": 44,
+     "y": 58,
+     "r": 1,
+     "l": "考驗房"
+    },
+    {
+     "k": "trial",
+     "x": 62,
+     "y": 58,
+     "r": 1,
+     "l": "考驗房"
+    },
+    {
+     "k": "boss",
+     "x": 82,
+     "y": 58,
+     "r": 3,
+     "l": "走到底：白之亞瑪（銀幣）",
+     "lp": "t"
+    },
+    {
+     "k": "out",
+     "x": 95,
+     "y": 90,
+     "r": 4,
+     "l": "往裡走：傳送門（祖靈的試煉）",
+     "lp": "l"
+    },
+    {
+     "k": "note",
+     "r": 2,
+     "l": "每間考驗房打完，點同一間房的圖騰選刺青。三間的順序不固定。"
+    },
+    {
+     "k": "note",
+     "r": 5,
+     "l": "祖靈的試煉：找娜瓦莉交出銀幣。"
+    }
+   ],
+   "p": [
+    [
+     4,
+     58
+    ],
+    [
+     82,
+     58
+    ],
+    [
+     93,
+     86
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "arastas",
+   "st": "arastas",
+   "area": "阿拉塔斯",
+   "m": "pos",
+   "s": [
+    "4/arastas/i1",
+    "4/arastas/i2",
+    "4/arastas/i3",
+    "4/arastas/i4",
+    "4/arastas/i5"
+   ],
+   "q": [
+    [
+     "4/arastas/i1",
+     "開船到阿拉塔斯，點傳送點"
+    ],
+    [
+     "4/arastas/i1",
+     "找傳道士羅蘭迪斯對話，跟著他走進教堂"
+    ],
+    [
+     "4/arastas/i2",
+     "到門口攻擊力場把它打破"
+    ],
+    [
+     "4/arastas/i3",
+     "到城鎮中央敲晨鐘",
+     1
+    ],
+    [
+     "4/arastas/i4",
+     "到地圖東側懸崖敲晚鐘",
+     1
+    ],
+    [
+     "4/arastas/i5",
+     "走到底的圓形坑，打救贖者之手．托維安"
+    ],
+    [
+     "4/arastas/i6",
+     "進挖掘"
+    ]
+   ],
+   "e": [
+    {
+     "k": "village",
+     "d": [
+      [
+       14,
+       14
+      ],
+      [
+       74,
+       86
+      ]
+     ],
+     "r": 3,
+     "l": "城鎮"
+    },
+    {
+     "k": "cliff",
+     "d": [
+      [
+       96,
+       6
+      ],
+      [
+       96,
+       94
+      ]
+     ],
+     "r": 4
+    },
+    {
+     "k": "quest",
+     "x": 44,
+     "y": 50,
+     "r": 3,
+     "l": "中央：晨鐘"
+    },
+    {
+     "k": "quest",
+     "x": 88,
+     "y": 50,
+     "r": 4,
+     "l": "東側懸崖：晚鐘",
+     "lp": "t"
+    },
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "跟羅蘭迪斯進教堂"
+    },
+    {
+     "k": "warn",
+     "r": 2,
+     "l": "門口力場：打破"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "走到底：圓形坑 托維安"
+    },
+    {
+     "k": "out",
+     "r": 6,
+     "l": "挖掘"
+    },
+    {
+     "k": "note",
+     "r": 4,
+     "l": "「東側」照小地圖（上北）擺在右邊。"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "excavation",
+   "st": "arastas",
+   "area": "挖掘",
+   "m": "flow",
+   "s": [
+    "4/arastas/i6",
+    "4/arastas/i7",
+    "4/arastas/i8"
+   ],
+   "q": [
+    [
+     "4/arastas/i6",
+     "進挖掘，點傳送點"
+    ],
+    [
+     "4/arastas/i6",
+     "走到中央檢查點後繼續往深處"
+    ],
+    [
+     "4/arastas/i7",
+     "走到先行者熔爐，打烏托邦的第一使者．本篤特斯"
+    ],
+    [
+     "4/arastas/i8",
+     "進挖掘場遺址，看黑衣幽魂重鑄武器"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "wp",
+     "r": 1,
+     "l": "中央檢查點 → 往深處"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "先行者熔爐：本篤特斯"
+    },
+    {
+     "k": "npc",
+     "r": 3,
+     "l": "挖掘場遺址：黑衣幽魂"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "id": "ngakanu",
+   "st": "heart",
+   "area": "尼加卡努",
+   "m": "pos",
+   "s": [
+    "4/heart/j1",
+    "4/heart/j2",
+    "4/heart/j3",
+    "4/heart/j4"
+   ],
+   "q": [
+    [
+     "4/heart/j1",
+     "去尼加卡努"
+    ],
+    [
+     "4/heart/j2",
+     "一開始就會遇到稀有怪瘋狂屠宰者"
+    ],
+    [
+     "4/heart/j3",
+     "醫藥之環在村子中間，沿外圍走會錯過",
+     1
+    ],
+    [
+     "4/heart/j3",
+     "這張圖有幾種隨機版型，位置不固定",
+     1
+    ],
+    [
+     "4/heart/j4",
+     "沿著地圖最外圍走最順，穿過柵欄和外圍村牆，找到部族之心入口"
+    ],
+    [
+     "4/heart/j4",
+     "通往地下的「無盡深淵」不用進去"
+    ]
+   ],
+   "e": [
+    {
+     "k": "village",
+     "d": [
+      [
+       10,
+       10
+      ],
+      [
+       90,
+       90
+      ]
+     ],
+     "r": 4,
+     "l": "外圍村牆"
+    },
+    {
+     "k": "zone",
+     "d": [
+      [
+       32,
+       30
+      ],
+      [
+       68,
+       70
+      ]
+     ],
+     "r": 2,
+     "l": "村子中間"
+    },
+    {
+     "k": "quest",
+     "x": 50,
+     "y": 52,
+     "r": 2,
+     "l": "醫藥之環（可跳過）",
+     "o": 1
+    },
+    {
+     "k": "in",
+     "x": 6,
+     "y": 90,
+     "r": 0,
+     "l": "上岸",
+     "u": 1,
+     "lp": "b"
+    },
+    {
+     "k": "boss",
+     "x": 22,
+     "y": 90,
+     "r": 1,
+     "l": "一開始：瘋狂屠宰者",
+     "lp": "r"
+    },
+    {
+     "k": "out",
+     "x": 92,
+     "y": 8,
+     "r": 4,
+     "l": "部族之心入口",
+     "u": 1,
+     "lp": "b"
+    },
+    {
+     "k": "note",
+     "r": 3,
+     "l": "有幾種隨機版型，醫藥之環和出口的位置不固定。虛線 = 沿最外圍走。"
+    },
+    {
+     "k": "note",
+     "r": 5,
+     "l": "無盡深淵（往地下）不用進去。"
+    }
+   ],
+   "p": [
+    [
+     6,
+     86
+    ],
+    [
+     4,
+     40
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     88,
+     4
+    ]
+   ]
+  },
+  {
+   "act": 4,
+   "id": "heart",
+   "st": "heart",
+   "area": "部族之心",
+   "m": "flow",
+   "s": [
+    "4/heart/j5",
+    "4/heart/j6",
+    "4/heart/j7"
+   ],
+   "q": [
+    [
+     "4/heart/j5",
+     "進部族之心，點傳送點"
+    ],
+    [
+     "4/heart/j5",
+     "穿過叢林，途中的聚會所有好幾個稀有和魔法寶箱",
+     1
+    ],
+    [
+     "4/heart/j6",
+     "用檢查點旁的位置當起點"
+    ],
+    [
+     "4/heart/j7",
+     "打酋長．塔瓦凱，一共三個階段"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "chest",
+     "r": 1,
+     "l": "途中聚會所：寶箱"
+    },
+    {
+     "k": "wp",
+     "r": 2,
+     "l": "頭目房前：檢查點"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "塔瓦凱（三階段）"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "harbour",
+   "st": "harbour",
+   "area": "奧瑞亞港口",
+   "m": "flow",
+   "s": [
+    "5/harbour/a1",
+    "5/harbour/a2",
+    "5/harbour/a3",
+    "5/harbour/a4"
+   ],
+   "q": [
+    [
+     "5/harbour/a1",
+     "上岸先點傳送點，跟黑衣幽魂對話"
+    ],
+    [
+     "5/harbour/a2",
+     "往前走到牆邊的絞刑架，救下被吊著的男人"
+    ],
+    [
+     "5/harbour/a3",
+     "港口停著兩艘空船",
+     1
+    ],
+    [
+     "5/harbour/a4",
+     "走到底打監守中士．奧迪格"
+    ],
+    [
+     "5/harbour/a5",
+     "進藏匿處"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "上岸（傳送點）"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "牆邊絞刑架：救下男人"
+    },
+    {
+     "k": "chest",
+     "r": 2,
+     "l": "兩艘空船：鑰匙 + 箱子（順路）"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "走到底：奧迪格"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "藏匿處"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "cisterns",
+   "st": "cistern",
+   "area": "貧民窟 → 蓄水池",
+   "m": "flow",
+   "s": [
+    "5/cistern/b3",
+    "5/cistern/b4",
+    "5/cistern/b5",
+    "5/cistern/b6",
+    "5/cistern/b7"
+   ],
+   "q": [
+    [
+     "5/cistern/b3",
+     "從上方出口進費歐普羅斯貧民窟"
+    ],
+    [
+     "5/cistern/b3",
+     "這張圖沒有傳送點"
+    ],
+    [
+     "5/cistern/b4",
+     "一路找蓄水池的入口"
+    ],
+    [
+     "5/cistern/b4",
+     "修道院和懸吊庭院都跳過"
+    ],
+    [
+     "5/cistern/b6",
+     "找到水車，把卡住它的蟑螂巢全部打掉"
+    ],
+    [
+     "5/cistern/b7",
+     "繼續走，打害獸領主，然後進守護神廣場，先點傳送點"
+    ],
+    [
+     "5/cistern/b8",
+     "找艾爾維尼領神秘藥罈"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "藏匿處上方出口：貧民窟"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "沒有傳送點：一次走完"
+    },
+    {
+     "k": "cave",
+     "r": 2,
+     "l": "蓄水池入口"
+    },
+    {
+     "k": "quest",
+     "r": 4,
+     "l": "水車：打掉蟑螂巢"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "害獸領主"
+    },
+    {
+     "k": "out",
+     "r": 5,
+     "l": "守護神廣場（先點傳送點）"
+    },
+    {
+     "k": "npc",
+     "r": 6,
+     "l": "回藏匿處：艾爾維尼（神秘藥罈）"
+    },
+    {
+     "k": "note",
+     "r": 3,
+     "l": "貧民窟的修道院和懸吊庭院都跳過。"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "plaza",
+   "st": "arena",
+   "area": "守護神廣場 → 衛士角鬥場",
+   "m": "flow",
+   "s": [
+    "5/arena/c1",
+    "5/arena/c2",
+    "5/arena/c3",
+    "5/arena/c4",
+    "5/arena/c5"
+   ],
+   "q": [
+    [
+     "5/arena/c1",
+     "傳送回守護神廣場"
+    ],
+    [
+     "5/arena/c1",
+     "主出口通往永恆眾神殿，先不要走"
+    ],
+    [
+     "5/arena/c2",
+     "在廣場深處召喚瑟卓斯"
+    ],
+    [
+     "5/arena/c3",
+     "找到衛士角鬥場入口進去"
+    ],
+    [
+     "5/arena/c3",
+     "噴泉旁的墮道巨像擋路才打"
+    ],
+    [
+     "5/arena/c4",
+     "走進大競技場，打特拉特斯獨眼巨人．薩克斯"
+    ],
+    [
+     "5/arena/c5",
+     "撿起他掉的武器維洛妮卡"
+    ]
+   ],
+   "e": [
+    {
+     "k": "wp",
+     "r": 0,
+     "l": "守護神廣場"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "主出口（永恆眾神殿）先不要走"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "廣場深處：召喚瑟卓斯"
+    },
+    {
+     "k": "cave",
+     "r": 3,
+     "l": "衛士角鬥場入口"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "噴泉旁：墮道巨像（擋路才打）",
+     "o": 1
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "大競技場：薩克斯"
+    },
+    {
+     "k": "item",
+     "r": 6,
+     "l": "撿武器維洛妮卡"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "pantheon",
+   "st": "crypt",
+   "area": "永恆眾神殿 → 凋落陵墓",
+   "m": "flow",
+   "s": [
+    "5/crypt/d1",
+    "5/crypt/d2",
+    "5/crypt/d3",
+    "5/crypt/d4",
+    "5/crypt/d5",
+    "5/crypt/d6",
+    "5/crypt/d7"
+   ],
+   "q": [
+    [
+     "5/crypt/d1",
+     "走主出口進永恆眾神殿，點傳送點"
+    ],
+    [
+     "5/crypt/d2",
+     "走到深處的善之神殿，召喚瑟卓斯和黑衣幽魂"
+    ],
+    [
+     "5/crypt/d3",
+     "法諾斯和圓形排列的雕像謎題都跳過",
+     1
+    ],
+    [
+     "5/crypt/d4",
+     "進神聖陵墓，點傳送點。先找凋落陵墓的入口，不要走往花園的主出口"
+    ],
+    [
+     "5/crypt/d5",
+     "進凋落陵墓，點傳送點，召喚艾爾維尼並對話"
+    ],
+    [
+     "5/crypt/d6",
+     "找到凋落的根源，清掉一波波的怪，打爆凋落之心，再打倒凋落憎惡"
+    ],
+    [
+     "5/crypt/d7",
+     "撿起地上的寶石殼顱骨"
+    ],
+    [
+     "5/crypt/d8",
+     "精魂永久 +40"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "永恆眾神殿"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "深處：善之神殿"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "法諾斯、雕像謎題：跳過",
+     "o": 1
+    },
+    {
+     "k": "out",
+     "r": 3,
+     "l": "神聖陵墓：找凋落陵墓入口（不走主出口）"
+    },
+    {
+     "k": "npc",
+     "r": 4,
+     "l": "凋落陵墓：召喚艾爾維尼"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "凋落之心 → 凋落憎惡"
+    },
+    {
+     "k": "item",
+     "r": [
+      6,
+      7
+     ],
+     "l": "寶石殼顱骨（精魂 +40）"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "den",
+   "st": "den",
+   "area": "花園 → 墮落莊園 → 逸樂之窟",
+   "m": "flow",
+   "s": [
+    "5/den/e1",
+    "5/den/e2",
+    "5/den/e3",
+    "5/den/e4",
+    "5/den/e5",
+    "5/den/e6"
+   ],
+   "q": [
+    [
+     "5/den/e1",
+     "走主出口進塞西莉亞的花園，點傳送點"
+    ],
+    [
+     "5/den/e2",
+     "花園直接找墮落莊園的入口。樹籬迷宮、溫室、棋桌都跳過"
+    ],
+    [
+     "5/den/e3",
+     "找往地下的逸樂之窟入口"
+    ],
+    [
+     "5/den/e4",
+     "走到血肉劇場"
+    ],
+    [
+     "5/den/e5",
+     "打墮落邪豬．歐爾曼多"
+    ],
+    [
+     "5/den/e6",
+     "撿地上的專精之書"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "塞西莉亞的花園"
+    },
+    {
+     "k": "out",
+     "r": 1,
+     "l": "直接找墮落莊園入口"
+    },
+    {
+     "k": "cave",
+     "r": 2,
+     "l": "莊園：往地下的逸樂之窟"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "血肉劇場"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "歐爾曼多"
+    },
+    {
+     "k": "item",
+     "r": 5,
+     "l": "撿專精之書"
+    },
+    {
+     "k": "note",
+     "r": 1,
+     "l": "花園的樹籬迷宮、溫室、棋桌都跳過。"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "estate",
+   "st": "estate",
+   "area": "高階聖堂莊園",
+   "m": "flow",
+   "s": [
+    "5/estate/f1",
+    "5/estate/f2",
+    "5/estate/f3",
+    "5/estate/f4",
+    "5/estate/f5",
+    "5/estate/f6",
+    "5/estate/f7"
+   ],
+   "q": [
+    [
+     "5/estate/f1",
+     "走到深處的大門，召喚瑟卓斯和艾爾維尼對話"
+    ],
+    [
+     "5/estate/f3",
+     "搜各個房間，收集四個半身像"
+    ],
+    [
+     "5/estate/f3",
+     "一間一間開，別漏小房間"
+    ],
+    [
+     "5/estate/f5",
+     "到餐廳，把四個半身像放上底座"
+    ],
+    [
+     "5/estate/f6",
+     "打受折磨的野獸．席洛。打完地板會塌，直接掉進地窖迴廊"
+    ],
+    [
+     "5/estate/f7",
+     "找九之搖籃的出口"
+    ],
+    [
+     "5/estate/f4",
+     "如果瑪薩里歐斯的半身像撿不起來，是已知的問題：離開這張圖再進來，就能撿"
+    ]
+   ],
+   "e": [
+    {
+     "k": "npc",
+     "r": 0,
+     "l": "墮落莊園深處的大門"
+    },
+    {
+     "k": "item",
+     "r": [
+      1,
+      2
+     ],
+     "l": "各房間：半身像 ×4（別漏小房間）"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "餐廳：放上底座"
+    },
+    {
+     "k": "boss",
+     "r": 4,
+     "l": "席洛 → 地板塌"
+    },
+    {
+     "k": "out",
+     "r": [
+      4,
+      5
+     ],
+     "l": "地窖迴廊：找九之搖籃出口"
+    },
+    {
+     "k": "note",
+     "r": 6,
+     "l": "瑪薩里歐斯的半身像撿不起來：離開這張圖再進來。"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "cradle",
+   "st": "cradle",
+   "area": "九之搖籃 → 附身大殿",
+   "m": "flow",
+   "s": [
+    "5/cradle/g1",
+    "5/cradle/g3",
+    "5/cradle/g4",
+    "5/cradle/g5",
+    "5/cradle/g6",
+    "5/cradle/g7"
+   ],
+   "q": [
+    [
+     "5/cradle/g1",
+     "進九之搖籃，召喚瑟卓斯，點傳送點"
+    ],
+    [
+     "5/cradle/g3",
+     "找到石棺附近的小孩埃西對話"
+    ],
+    [
+     "5/cradle/g4",
+     "打九之守護者．保利厄斯"
+    ],
+    [
+     "5/cradle/g5",
+     "點古老石棺"
+    ],
+    [
+     "5/cradle/g6",
+     "從頭目房裡的出口進附身大殿"
+    ],
+    [
+     "5/cradle/g7",
+     "打烏托邦祭司長．尼祿，然後走貴族露臺的出口"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "傳送點：召喚瑟卓斯"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "石棺附近：小孩埃西"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "保利厄斯"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "古老石棺"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "頭目房裡的出口：附身大殿"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "尼祿 → 貴族露臺出口"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "id": "terraces",
+   "st": "saviour",
+   "area": "貴族露臺 → 救贖者廣場",
+   "m": "flow",
+   "s": [
+    "5/saviour/i1",
+    "5/saviour/i2",
+    "5/saviour/i3",
+    "5/saviour/i4",
+    "5/saviour/i5",
+    "5/saviour/i7"
+   ],
+   "q": [
+    [
+     "5/saviour/i1",
+     "進貴族露臺，點傳送點"
+    ],
+    [
+     "5/saviour/i1",
+     "往前找到海門，會觸發一段演說"
+    ],
+    [
+     "5/saviour/i2",
+     "打救世者之槌．馬格努斯"
+    ],
+    [
+     "5/saviour/i3",
+     "上鐘塔拉下拉桿，打開海門"
+    ],
+    [
+     "5/saviour/i4",
+     "進救贖者廣場，點傳送點"
+    ],
+    [
+     "5/saviour/i5",
+     "先過兩個小頭目"
+    ],
+    [
+     "5/saviour/i7",
+     "打救世者．魯默里厄斯，一共兩個階段"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "貴族露臺"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "往前：海門"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "馬格努斯"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "上鐘塔拉拉桿：海門打開"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "救贖者廣場"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "兩個小頭目"
+    },
+    {
+     "k": "boss",
+     "r": 6,
+     "l": "魯默里厄斯（兩階段）"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "expanse",
+   "st": "expanse",
+   "area": "腐化疆域",
+   "m": "pos",
+   "s": [
+    "6/expanse/a3",
+    "6/expanse/a4",
+    "6/doryani/b1",
+    "6/oriana/e1"
+   ],
+   "q": [
+    [
+     "6/expanse/a3",
+     "進腐化疆域，點傳送點，再跟傳送點旁的黑衣幽魂對話"
+    ],
+    [
+     "tell:6:0",
+     "三個夢境的入口都在這張圖"
+    ],
+    [
+     "6/doryani/b1",
+     "在腐化疆域找到入口的肉團，進多里亞尼之夢"
+    ],
+    [
+     "6/tavakai/c1",
+     "從腐化疆域進塔瓦凱之夢"
+    ],
+    [
+     "6/asala/d1",
+     "從腐化疆域進阿薩拉之夢"
+    ],
+    [
+     "6/oriana/e1",
+     "在腐化疆域的傳送點旁跟黑衣幽魂對話，開啟歐莉雅娜之夢"
+    ],
+    [
+     "tell:6:1",
+     "三個夢的順序不限；歐莉雅娜之夢要三個都做完才會開"
+    ],
+    [
+     "6/expanse/a4",
+     "這張圖的稀有怪血很多，擋路才打"
+    ]
+   ],
+   "e": [
+    {
+     "k": "wp",
+     "x": 44,
+     "y": 50,
+     "r": 0,
+     "l": "傳送點",
+     "lp": "l"
+    },
+    {
+     "k": "npc",
+     "x": 58,
+     "y": 50,
+     "r": [
+      0,
+      5
+     ],
+     "l": "旁邊：黑衣幽魂",
+     "lp": "r"
+    },
+    {
+     "k": "cave",
+     "r": [
+      1,
+      2
+     ],
+     "l": "肉團：多里亞尼之夢"
+    },
+    {
+     "k": "cave",
+     "r": [
+      1,
+      3
+     ],
+     "l": "塔瓦凱之夢"
+    },
+    {
+     "k": "cave",
+     "r": [
+      1,
+      4
+     ],
+     "l": "阿薩拉之夢"
+    },
+    {
+     "k": "note",
+     "r": 6,
+     "l": "三個夢順序不限；都做完再回傳送點旁找黑衣幽魂開歐莉雅娜之夢。"
+    },
+    {
+     "k": "note",
+     "r": 7,
+     "l": "稀有怪血很多，擋路才打。"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "doryani",
+   "st": "doryani",
+   "area": "多里亞尼之夢",
+   "m": "flow",
+   "s": [
+    "6/doryani/b1",
+    "6/doryani/b2",
+    "6/doryani/b3",
+    "6/doryani/b4",
+    "6/doryani/b5"
+   ],
+   "q": [
+    [
+     "6/doryani/b1",
+     "進多里亞尼之夢，點傳送點"
+    ],
+    [
+     "6/doryani/b2",
+     "找到黑衣幽魂對話"
+    ],
+    [
+     "6/doryani/b3",
+     "打奇才．多里亞尼"
+    ],
+    [
+     "6/doryani/b4",
+     "打完要點開繭，放出多里亞尼並跟他對話，才算完成"
+    ],
+    [
+     "6/doryani/b5",
+     "回腐化疆域"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "黑衣幽魂"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "奇才．多里亞尼"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "點開繭（才算完成）"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "回腐化疆域"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "tavakai",
+   "st": "tavakai",
+   "area": "塔瓦凱之夢",
+   "m": "flow",
+   "s": [
+    "6/tavakai/c1",
+    "6/tavakai/c2",
+    "6/tavakai/c3",
+    "6/tavakai/c4"
+   ],
+   "q": [
+    [
+     "6/tavakai/c1",
+     "從腐化疆域進塔瓦凱之夢，點傳送點"
+    ],
+    [
+     "6/tavakai/c2",
+     "找到黑衣幽魂對話，沿著雪地木棧道走到頭目場"
+    ],
+    [
+     "6/tavakai/c2",
+     "地圖上標著翠玉傳承的地方是興趣點，順路可以看一下"
+    ],
+    [
+     "6/tavakai/c3",
+     "打尼加庫拉馬寇伊．塔瓦凱"
+    ],
+    [
+     "6/tavakai/c4",
+     "點開繭，跟塔瓦凱對話，回腐化疆域"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "黑衣幽魂"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "沿雪地木棧道走"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "翠玉傳承（順路看）",
+     "o": 1
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "頭目場：塔瓦凱"
+    },
+    {
+     "k": "quest",
+     "r": 4,
+     "l": "點開繭 → 回腐化疆域"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "asala",
+   "st": "asala",
+   "area": "阿薩拉之夢",
+   "m": "flow",
+   "s": [
+    "6/asala/d1",
+    "6/asala/d2",
+    "6/asala/d3",
+    "6/asala/d4"
+   ],
+   "q": [
+    [
+     "6/asala/d1",
+     "從腐化疆域進阿薩拉之夢，點傳送點"
+    ],
+    [
+     "6/asala/d2",
+     "這裡的稀有怪很痛，一次拉一隻"
+    ],
+    [
+     "6/asala/d2",
+     "途中遇到水之女祭司．卡拉迪，可以跟她拿一件物品"
+    ],
+    [
+     "6/asala/d3",
+     "打無盡之泉絲克瑪．阿薩拉"
+    ],
+    [
+     "6/asala/d4",
+     "點開繭，跟阿薩拉對話，回腐化疆域"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "稀有怪很痛：一次拉一隻"
+    },
+    {
+     "k": "npc",
+     "r": 2,
+     "l": "途中：卡拉迪（拿一件物品）"
+    },
+    {
+     "k": "boss",
+     "r": 3,
+     "l": "阿薩拉"
+    },
+    {
+     "k": "quest",
+     "r": 4,
+     "l": "點開繭 → 回腐化疆域"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "oriana",
+   "st": "oriana",
+   "area": "歐莉雅娜之夢",
+   "m": "flow",
+   "s": [
+    "6/oriana/e1",
+    "6/oriana/e2",
+    "6/oriana/e3",
+    "6/oriana/e4",
+    "6/oriana/e6"
+   ],
+   "q": [
+    [
+     "6/oriana/e1",
+     "在腐化疆域的傳送點旁跟黑衣幽魂對話，開啟歐莉雅娜之夢"
+    ],
+    [
+     "6/oriana/e2",
+     "往破碎教堂走，找到歐莉雅娜對話"
+    ],
+    [
+     "6/oriana/e3",
+     "打支離破碎．歐莉雅娜"
+    ],
+    [
+     "6/oriana/e4",
+     "撿地上的專精之書。有人回報要等大約 30 秒才出現"
+    ],
+    [
+     "6/oriana/e6",
+     "從她後方的出口進巨獸領域"
+    ]
+   ],
+   "e": [
+    {
+     "k": "npc",
+     "r": 0,
+     "l": "傳送點旁：黑衣幽魂開夢境"
+    },
+    {
+     "k": "quest",
+     "r": 1,
+     "l": "往破碎教堂：歐莉雅娜"
+    },
+    {
+     "k": "boss",
+     "r": 2,
+     "l": "歐莉雅娜"
+    },
+    {
+     "k": "item",
+     "r": 3,
+     "l": "專精之書（可能要等 30 秒）"
+    },
+    {
+     "k": "out",
+     "r": 4,
+     "l": "她後方的出口：巨獸領域"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "beast",
+   "st": "beast",
+   "area": "巨獸領域 → 夢魘核心",
+   "m": "flow",
+   "s": [
+    "6/beast/f1",
+    "6/beast/f2",
+    "6/beast/f3",
+    "6/beast/f4",
+    "6/beast/f5"
+   ],
+   "q": [
+    [
+     "6/beast/f1",
+     "進巨獸領域，點傳送點"
+    ],
+    [
+     "6/beast/f1",
+     "稀有怪血很多，帶精髓的也可以跳過，直接往前"
+    ],
+    [
+     "6/beast/f2",
+     "看到鬆動的薄膜就打開，進夢魘核心，點傳送點"
+    ],
+    [
+     "6/beast/f3",
+     "看到保險箱先開再打頭目",
+     1
+    ],
+    [
+     "6/beast/f4",
+     "回城補滿藥劑，檢查三種元素抗性"
+    ],
+    [
+     "6/beast/f5",
+     "打開最後一道薄膜，打巨獸"
+    ]
+   ],
+   "e": [
+    {
+     "k": "in",
+     "r": 0,
+     "l": "入口（傳送點）"
+    },
+    {
+     "k": "warn",
+     "r": 1,
+     "l": "稀有怪跳過，直接往前"
+    },
+    {
+     "k": "quest",
+     "r": 2,
+     "l": "鬆動的薄膜 → 夢魘核心"
+    },
+    {
+     "k": "chest",
+     "r": 3,
+     "l": "保險箱先開"
+    },
+    {
+     "k": "warn",
+     "r": 4,
+     "l": "回城補藥劑、查抗性"
+    },
+    {
+     "k": "boss",
+     "r": 5,
+     "l": "最後一道薄膜：巨獸"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "id": "refuge",
+   "st": "end6",
+   "area": "高地神塔庇護所",
+   "m": "flow",
+   "s": [
+    "6/end6/g1",
+    "6/end6/g2",
+    "6/end6/g3",
+    "6/end6/g4",
+    "6/end6/g5"
+   ],
+   "q": [
+    [
+     "6/end6/g1",
+     "從第六章傳送到高地神塔庇護所"
+    ],
+    [
+     "6/end6/g2",
+     "找多里亞尼對話，領第二本專精之書"
+    ],
+    [
+     "6/end6/g4",
+     "跟多里亞尼拿第一顆換界石"
+    ],
+    [
+     "6/end6/g5",
+     "放進地圖裝置，開第一張地圖"
+    ]
+   ],
+   "e": [
+    {
+     "k": "wp",
+     "r": 0,
+     "l": "傳送到高地神塔庇護所"
+    },
+    {
+     "k": "npc",
+     "r": 1,
+     "l": "多里亞尼：第二本專精之書"
+    },
+    {
+     "k": "item",
+     "r": 2,
+     "l": "第一顆換界石"
+    },
+    {
+     "k": "quest",
+     "r": 3,
+     "l": "地圖裝置：開第一張地圖"
     }
    ]
   }
