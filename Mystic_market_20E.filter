@@ -1,0 +1,807 @@
+# 這份過濾器 2026-12-17 起停止更新（價格停在這天）。請改用軟軟-POE2查價器「設定 › 過濾器」的 Mystic_1～6。
+# 後期嚴格版：只顯示市價 20 崇高以上的（換界石、T5 黃裝、高價白裝除外）
+# 聯盟：Conquerors of Wraeclast
+# 價格更新：2026-12-17 17:57
+# Divine Orb = 204.0 ex
+# 由 update_market_filter.py 自動產生，請改腳本，不要直接改這個檔。
+# Based on poe2brain by lifan-builds (https://github.com/lifan-builds/poe2brain)
+# White and magic gear rules adapted from NeverSink's filter
+# (https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2), under this licence:
+# MIT License
+#
+# Copyright (c) 2026 NeverSink
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+Show # price >= 2040 ex
+	BaseType == "Aldur's Legacy" "Atalui's Bloodletting" "Atziri's Communion" "Azmeri Reliquary Key" "Dialla's Desire" "Esh's Radiance" "Her Declaration" "Hinekora's Lock" "Khatal's Rejuvenation" "Mirror of Kalandra" "Rakiata's Flow" "Raven-Touched Shard" "Rigwald's Ferocity" "Seraph's Heart" "Silas' Hunger" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Exodus" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre" "Zarokh's Reliquary Key: Against the Darkness" "Zerphi's Infamy"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 130 0 200 255
+	CustomAlertSoundOptional "MysticSounds/jackpot.wav" 300
+	PlayEffect Purple
+	MinimapIcon 0 Purple Star
+
+Show # price >= 100 ex
+	BaseType == "Altered Collarbone" "Amanamu's Gaze" "An Audience with the King" "Ancient Collarbone" "Ancient Crisis Fragment" "Ancient Jawbone" "Ancient Rib" "Astrid's Creativity" "Breachlord Sac" "Breachlord's Amalgam" "Breachlord's Rift" "Breachstone" "Carved Cunning" "Carved Majesty" "Concentrated Liquid Fear" "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Divine Orb" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Essence of Hysteria" "Faded Crisis Fragment" "Fracturing Orb" "Garukhan's Resolve" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Greater Rune of Nobility" "Greatwolf's Bane" "Head of the King" "Hyrri's Draw" "Idol of Eeshta" "Idol of Ralakesh" "Idol of Sirrius" "Kulemak's Invitation" "Kurgal's Gaze" "Lundara's Gale" "Medved's Felling" "Meginord's Pride" "Mórrigan's Insight" "Olroth's Reliquary Key" "Omen of Abyssal Echoes" "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Opiloti's Soul Core of Assault" "Origin Core" "Origin Cradle" "Origin Spark" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Chaos Orb" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Exalted Orb" "Perfect Flux" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Jeweller's Orb" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Vision Rune" "Perfect Ward Rune" "Potent Liquid Ferocity" "Rabbit Idol" "Raven's Reflection" "Ritualistic Reliquary Key" "Sevira's Devotion" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "Simulacrum" "Soul Core of Azcapa" "Tangmazu's Reliquary Key" "Tecrod's Gaze" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Trickster's Shard" "Tzamoto's Soul Core of Ferocity" "Uhtred's Omen" "Ulaman's Gaze" "Uncut Skill Gem (Level 20)" "Uncut Spirit Gem (Level 20)" "Weathered Crisis Fragment" "Xesht's Reliquary Key"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	CustomAlertSoundOptional "MysticSounds/high.wav" 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # price >= 25 ex
+	BaseType == "Ahn's Citadel" "Amanamu's Tithe" "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Potent Liquid Contempt" "Arbiter's Ignition" "Cadigan's Epiphany" "Carved Mischief" "Carved Tenacity" "Celestial Alloy" "Countess Seske's Rune of Archery" "Cowardly Fate" "Deadly Fate" "Doedre's Undoing" "Dominus' Grasp" "Emergent Instinct" "Esh's Prowess" "Essence of Horror" "Essence of the Breach" "Estazunti's Soul Core of Convalescence" "Expedition Logbook" "Farrul's Rune of the Chase" "Greater Essence of Opulence" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Hayoxi's Fulmination" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Egrin" "Idol of Maxarius" "Idol of Thruldana" "Ixchel's Torment" "Kaom's Madness" "Katla's Gloom" "Kolr's Hunt" "Liquid Despair" "Masterwork Rune" "Olroth's Saga" "Omen of Amelioration" "Omen of Dextral Crystallisation" "Omen of Putrefaction" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Orb of Annulment" "Perfect Essence of Battle" "Perfect Orb of Augmentation" "Perfect Regal Orb" "Potent Liquid Contempt" "Potent Liquid Melancholy" "Preserved Collarbone" "Preserved Cranium" "Primate Idol" "Reaver Catalyst" "Refined Necrotic Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Rune of Foundations" "Rune of Renown" "Serle's Triumph" "Sevira's Malice" "Sibilant Catalyst" "Sione's Temper" "Soul Core of Jiquani" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Sovereign Alloy" "Styrn's Ferocity" "Tangmazu's Thurible" "Tecrod's Revenge" "The Runefather's Alloy" "Transcendent Alloy" "Tul's Avalanche" "Uhtred's Constellation" "Uhtred's Rite" "Uhtred's Saga" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 8)" "Uncut Spirit Gem (Level 9)" "Uruk's Smelting" "Victorious Fate" "Void Flux" "Vorana's Saga"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 200 40 120 255
+	CustomAlertSoundOptional "MysticSounds/worth.wav" 300
+	PlayEffect Pink
+	MinimapIcon 0 Pink Star
+
+Show # price >= 20 ex
+	BaseType == "Ancient Concentrated Liquid Fear" "Arbiter's Reach" "Atziri's Impatience" "Blazing Flux" "Chilling Flux" "Crackling Flux" "Essence of Abrasion" "Essence of Insanity" "Greater Chaos Orb" "Hawk Idol" "Liquid Disgust" "Medved's Saga" "Olroth's Conviction" "Olroth's Hubris" "Perfect Orb of Transmutation" "Refined Esh's Catalyst" "Refined Reaver Catalyst" "Rune of Reach" "Solerai's Spite" "Thaumaturgic Flux (Level 20)" "Uncut Spirit Gem (Level 16)" "Xopec's Soul Core of Power"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 240 150 40 255
+	PlayAlertSound 2 250
+	PlayEffect Orange
+	MinimapIcon 1 Orange Circle
+
+Show # stack of 2+ reaches 20 ex
+	StackSize >= 2
+	BaseType == "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Call of the Shadows" "Charging Rune" "Chayula's Catalyst" "Courtesan Mannan's Rune of Cruelty" "Cryptic Key" "Darktongue's Reproach" "Einhar's Beastrite" "Esh's Catalyst" "Fenumus' Rune of Agony" "Greater Exalted Orb" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Iron Rune" "Liquid Paranoia" "Liquid Verisium" "Medved's Tending" "Olroth's Crest of the Sun" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Sinistral Exaltation" "Orb of Chance" "Ox Idol" "Panther Idol" "Preserved Rib" "Quipolatl's Soul Core of Flow" "Refined Chayula's Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst" "Saqawal's Rune of the Sky" "Soul Core of Atmohua" "Soul Core of Citaqualotl" "Soul Core of Zalatl" "Soul Core of Zantipi" "The Greatwolf's Rune of Claws" "The Runebinder's Alloy" "Topotante's Soul Core of Dampening" "Tul's Catalyst" "Uhtred's Sidereus" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 7)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uromoti's Soul Core of Attenuation" "Vorana's Carnage" "Warding Rune of Nourishment" "Xibaqua's Rending" "Xoph's Catalyst" "Zarokh's Refrain"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 3+ reaches 20 ex
+	StackSize >= 3
+	BaseType == "Ancient Potent Liquid Melancholy" "Ancient Rune of Dueling" "Ancient Rune of the Horde" "Chaos Orb" "Citaqualotl's Soul Core of Foulness" "Craiceann's Rune of Warding" "Daresso's Passion" "Essence of Delirium" "Essence of Opulence" "Essence of the Body" "Farrul's Rune of the Hunt" "Fenumus' Rune of Draining" "Gnawed Collarbone" "Greater Essence of Haste" "Greater Essence of Ruin" "Greater Iron Rune" "Idol of Alira" "Idol of Oak" "Idol of Yeena" "Idol of the Martyr" "Idol of the Sycophant" "Kalisa's Crescendo" "Lesser Essence of Abrasion" "Necrotic Catalyst" "Ngamahu's Fire" "Omen of Bartering" "Omen of Greater Exaltation" "Omen of the Blackblooded" "Passion of Aldur" "Prototype Seventeen" "Refined Carapace Catalyst" "Revered Starlit Ore" "Rune of Vitality" "Rune of the Blossom" "Skittering Catalyst" "Soul Core of Cholotl" "Soul Core of Ticaba" "Tasalio's Rhythm" "The Greatwolf's Rune of Willpower" "The Triskelion Reforged" "Twilight Reliquary Key" "Uncut Spirit Gem (Level 18)" "Uncut Support Gem (Level 4)" "Veridical Starlit Ore" "Ward Rune" "Warding Rune of Heart" "Zalatl's Soul Core of Insulation"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 4+ reaches 20 ex
+	StackSize >= 4
+	BaseType == "Ailith's Chimes" "Ancient Liquid Paranoia" "Ancient Rune of Mechanism" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Atmohua's Soul Core of Retreat" "Atziri's Allure" "Bear Idol" "Betrayal of Aldur" "Body Rune" "Essence of Haste" "Essence of the Abyss" "Fenumus' Rune of Spinning" "Gnawed Jawbone" "Greater Ward Rune" "Hayoxi's Soul Core of Heatproofing" "Idol of the Pharisee" "Lesser Body Rune" "Liquid Envy" "Morgana's Tempest" "Oisín's Oath" "Paquate's Pact" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Haste" "Perfect Essence of the Mind" "Protective Alloy" "Romira's Requital" "Rune of Consistency" "Rune of the Prism" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Soul Core of Opiloti" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Tacati's Soul Core of Affliction" "Thane Grannell's Rune of Mastery" "Thaumaturgic Flux (Level 15)" "Uncut Skill Gem (Level 8)" "Uncut Spirit Gem (Level 7)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 5)" "Warding Rune of Armature" "Warding Rune of Disintegration" "Warding Rune of Hollowing" "Warding Rune of Reinforcement" "Warding Starlit Ore" "Zarokh's Revolt"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 5+ reaches 20 ex
+	StackSize >= 5
+	BaseType == "Ancient Liquid Disgust" "Ancient Rune of Extraction" "Arakaali's Lust" "Diluted Liquid Greed" "Essence of Insulation" "Essence of Ruin" "Expansive Alloy" "Flesh Catalyst" "Gnawed Rib" "Greater Essence of Abrasion" "Greater Essence of Insulation" "Greater Essence of Thawing" "Greater Jeweller's Orb" "Greater Robust Rune" "Ire of Aldur" "Lesser Essence of Opulence" "Lesser Iron Rune" "Lesser Robust Rune" "Mystic Alloy" "Omen of Resurgence" "Omen of the Ancients" "Perfect Essence of Abrasion" "Preserved Jawbone" "Prismatic Alloy" "Rune of Accumulation" "Simulacrum Splinter" "Snake Idol" "Stoat Idol" "Styrn's Mountain" "Uncut Skill Gem (Level 5)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 5)" "Uul-Netol's Catalyst" "Vilenta's Propulsion" "Warding Rune of Equinox" "Warding Rune of Salvaging" "Wolf Idol"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 6+ reaches 20 ex
+	StackSize >= 6
+	BaseType == "Adaptive Alloy" "Ancient Diluted Liquid Greed" "Ancient Rune of Blades" "Ancient Rune of Retaliation" "Eonyr's Thunder" "Essence of Enhancement" "Essence of Ice" "Gemcutter's Prism" "Greater Body Rune" "Greater Charging Rune" "Greater Essence of Grounding" "Lesser Resolve Rune" "Perfect Essence of Seeking" "Shattered Triskelion" "Storm Rune" "Thaumaturgic Flux (Level 13)" "Uhtred's Crest of the Chalice" "Warding Rune of Annihilation"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 7+ reaches 20 ex
+	StackSize >= 7
+	BaseType == "Ancient Rune of Detonation" "Breath of Aldur" "Essence of Grounding" "Lesser Adept Rune" "Perfect Essence of Sorcery" "Refined Neural Catalyst" "Resolve Rune" "Rune of Culmination" "Swift Alloy" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Thaumaturgic Flux (Level 18)" "Thrud's Might" "Uncut Skill Gem (Level 1)" "Uncut Spirit Gem (Level 12)"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 8+ reaches 20 ex
+	StackSize >= 8
+	BaseType == "Adaptive Catalyst" "Adept Rune" "Boar Idol" "Carapace Catalyst" "Essence of Sorcery" "Glassblower's Bauble" "Greater Adept Rune" "Greater Regal Orb" "Lesser Essence of Command" "Lesser Essence of Haste" "Lesser Storm Rune" "Neural Catalyst" "Refined Uul-Netol's Catalyst" "Rune of the Hunt" "Tacati's Ire" "Uncut Spirit Gem (Level 6)" "Xipocado's Soul Core of Dominion"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 9+ reaches 20 ex
+	StackSize >= 9
+	BaseType == "Armourer's Scrap" "Cholotl's Soul Core of War" "Craiceann's Rune of Recovery" "Diluted Liquid Guilt" "Greater Essence of Command" "Idol of Silk" "Kurgal's Leash" "Robust Rune" "Uncut Skill Gem (Level 9)"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 10+ reaches 20 ex
+	StackSize >= 10
+	BaseType == "Cat Idol" "Cyclonic Alloy" "Essence of Command" "Glacial Rune" "Greater Resolve Rune" "Helbrym's Hide" "Lesser Glacial Rune" "Omen of the Liege" "Perfect Essence of Flames" "Thaumaturgic Flux (Level 19)" "Uncut Skill Gem (Level 11)" "Warding Rune of Bodyguards"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 11+ reaches 20 ex
+	StackSize >= 11
+	BaseType == "Ancient Rune of Witchcraft" "Bhatair's Vengeance" "Essence of Thawing" "Essence of the Infinite" "Lady Hestra's Rune of Winter" "Refined Flesh Catalyst" "Vaal Orb"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 12+ reaches 20 ex
+	StackSize >= 12
+	BaseType == "Blacksmith's Whetstone" "Chance Shard" "Desert Rune" "Exceptional Verisium" "Greater Storm Rune" "Owl Idol" "Perfect Essence of Ice" "Perfect Essence of Opulence" "Refined Adaptive Catalyst" "Runic Alloy" "Uncut Skill Gem (Level 3)"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 13+ reaches 20 ex
+	StackSize >= 13
+	BaseType == "Ancient Liquid Envy" "Greater Rebirth Rune" "Lesser Essence of Grounding" "Lesser Ward Rune" "Perfect Essence of Electricity" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 2)" "Uncut Support Gem (Level 2)" "Venerable Starlit Ore"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 14+ reaches 20 ex
+	StackSize >= 14
+	BaseType == "Essence of Seeking" "Greater Desert Rune" "Lesser Essence of Sorcery" "Uncut Skill Gem (Level 16)"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 15+ reaches 20 ex
+	StackSize >= 15
+	BaseType == "Ancient Diluted Liquid Guilt" "Ancient Rune of the Titan" "Farrul's Rune of Grace" "Lesser Essence of Seeking" "Omen of Gambling" "Perfect Essence of Ruin" "Thane Girt's Rune of Wildness" "Uncut Skill Gem (Level 15)" "Viridi's Lead"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 16+ reaches 20 ex
+	StackSize >= 16
+	BaseType == "Ancient Rune of Discovery" "Essence of Electricity" "Greater Essence of Seeking" "Lesser Essence of the Body" "Omen of the Sovereign"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 17+ reaches 20 ex
+	StackSize >= 17
+	BaseType == "Essence of Flames" "Orb of Alchemy" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 18+ reaches 20 ex
+	StackSize >= 18
+	BaseType == "Cirel's Cultivation" "Diluted Liquid Ire" "Greater Essence of Enhancement" "Inspiration Rune" "Lesser Essence of Ruin" "Perfect Essence of the Body" "Thaumaturgic Flux (Level 17)"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 19+ reaches 20 ex
+	StackSize >= 19
+	BaseType == "Ancient Rune of Decay" "Greater Essence of Sorcery" "Guatelitzi's Ablation" "Omen of Refreshment" "Perfect Essence of the Infinite" "Varashta's Blessing" "Vruun's Inevitability"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # stack of 20+ reaches 20 ex
+	StackSize >= 20
+	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Essence of Battle" "Exalted Orb" "Greater Essence of the Infinite" "Greater Glacial Rune" "Kulemak's Dominion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Ice" "Rebirth Rune" "Rune of Confrontation" "Rune of Vital Flame" "Thaumaturgic Flux (Level 16)" "Transmutation Shard" "Vruun's Aftermath" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Glancing" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Stability" "Warding Rune of Symbiosis"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 225 205 140 255
+	PlayAlertSound 2 180
+	PlayEffect Yellow Temp
+	MinimapIcon 2 Yellow Circle
+
+Show # unique base, tier 2040 ex
+	Rarity Unique
+	BaseType == "Golden Charm" "Grand Manchettes" "Incense Relic" "Runic Fork" "Sapphire" "Ultimate Mana Flask" "Winged Dagger"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 130 0 200 255
+	CustomAlertSoundOptional "MysticSounds/jackpot.wav" 300
+	PlayEffect Purple
+	MinimapIcon 0 Purple Star
+
+Show # unique base, tier 100 ex
+	Rarity Unique
+	BaseType == "Anemic Flask" "Chain Tiara" "Commander Sword" "Covetous Blade" "Cursed Blade" "Engraved Bracers" "Featherweight Boots" "Fierce Greathelm" "Gargantuan Mana Flask" "Giant Maul" "Glass Shank" "Grand Regalia" "Heartwood Shortbow" "Intricate Crest Shield" "Lamellar Mail" "Lavish Crown" "Morning Star" "Ornate Gauntlets" "Ornate Ringmail" "Primed Quiver" "Ring" "Ruby" "Silver Charm" "Stone Charm" "Tethering Bands" "Time-Lost Diamond" "Tribal Bow" "Unset Ring" "Vampiric Longsword" "Vase Relic"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	CustomAlertSoundOptional "MysticSounds/high.wav" 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # exceptional unique
+	Rarity Unique
+	Quality >= 21
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 200 40 120 255
+	CustomAlertSoundOptional "MysticSounds/exceptional.wav" 300
+	PlayEffect Pink
+	MinimapIcon 0 Pink Star
+
+Show # exceptional unique
+	Rarity Unique
+	Sockets >= 3
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 200 40 120 255
+	CustomAlertSoundOptional "MysticSounds/exceptional.wav" 300
+	PlayEffect Pink
+	MinimapIcon 0 Pink Star
+
+Show # exceptional unique
+	Rarity Unique
+	Sockets >= 2
+	Class == "Boots" "Bucklers" "Claws" "Crest Shields" "Daggers" "Flails" "Foci" "Gloves" "Helmets" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quivers" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 200 40 120 255
+	CustomAlertSoundOptional "MysticSounds/exceptional.wav" 300
+	PlayEffect Pink
+	MinimapIcon 0 Pink Star
+
+Show # unique base, tier 25 ex
+	Rarity Unique
+	BaseType == "Aberrant Sledge" "Array Buckler" "Blacksteel Tower Shield" "Conqueror Plate" "Decorated Helm" "Embroidered Gloves" "Greatbow" "Perching Staff" "Riveted Mitts" "Sanctuary Sword" "Scalper's Jacket" "Shrine Sceptre" "Stoic Sceptre" "Thawing Charm" "Transcendent Mana Flask" "Trarthan Cannon" "Twilight Longsword" "Viper Cap"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 200 40 120 255
+	CustomAlertSoundOptional "MysticSounds/worth.wav" 300
+	PlayEffect Pink
+	MinimapIcon 0 Pink Star
+
+Show # unique base, tier 20 ex
+	Rarity Unique
+	BaseType == "Amber Amulet" "Amethyst Ring" "Ashbark Talisman" "Crucible Tower Shield" "Diamond" "Explorer Armour" "Garment" "Heavy Belt" "Jade Amulet" "Leather Vest" "Mail Belt" "Moulded Mitts" "Ornate Belt" "Penetrating Quiver" "Prismatic Ring" "Pronged Spear" "Sapphire Ring" "Silk Robe" "Solar Amulet" "Stellar Amulet" "Tribal Mask" "Two-Stone Ring" "Ultimate Life Flask" "Utility Belt"
+	SetFontSize 45
+	SetTextColor 0 0 0 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 240 150 40 255
+	PlayAlertSound 2 250
+	PlayEffect Orange
+	MinimapIcon 1 Orange Circle
+
+Hide # cheap uniques
+	Rarity Unique
+	BaseType == "Abyssal Signet" "Acrid Wand" "Aged Cuffs" "Altar Robe" "Amethyst Charm" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Ancient Leggings" "Ancient Mail" "Ancient Visor" "Antidote Charm" "Antler Focus" "Arced Blade" "Artillery Bow" "Ascetic Garb" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Azure Amulet" "Barbed Spear" "Barricade Tower Shield" "Barrier Quarterstaff" "Bastard Sword" "Beaded Circlet" "Blazon Crest Shield" "Bloodletting Dagger" "Bloodstone Amulet" "Blunt Quiver" "Bold Sabatons" "Bolstered Mitts" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Brimmed Helm" "Broadhead Quiver" "Bronze Greaves" "Burnished Gauntlets" "Chain Mail" "Champion Cuirass" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Chronal Sceptre" "Cinched Boots" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Composite Bow" "Conscripted Instrument" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crimson Amulet" "Crone Knife" "Crude Bow" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Death Mask" "Deified Crest Shield" "Desolate Crossbow" "Destroyer Mitts" "Double Belt" "Doubled Gauntlets" "Dousing Charm" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Enlightened Robe" "Execratus Hammer" "Exquisite Vest" "Face Mask" "Familial Talisman" "Fanatic Bow" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felled Greatclub" "Felt Cap" "Fine Belt" "Fine Bracers" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Forked Spear" "Frayed Shoes" "Frigid Wand" "Full Plate" "Fur Plate" "Furtive Wraps" "Galvanic Wand" "Gargantuan Life Flask" "Gauze Wraps" "Gelid Staff" "Gilded Vestments" "Glacial Fortress" "Gladiator Armour" "Gold Amulet" "Gold Circlet" "Gold Ring" "Goldcast Cuffs" "Goliath Greathelm" "Gothic Quarterstaff" "Grand Cuisses" "Grand Spear" "Grand Visage" "Grounding Charm" "Guarded Helm" "Hardwood Spear" "Hardwood Targe" "Havoc Raiment" "Heavy Bow" "Heavy Crown" "Helix Spear" "Heraldric Tower Shield" "Hermit Garb" "Heroic Armour" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Ironclad Vestments" "Ironhead Spear" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Forgehammer" "Keth Raiment" "Knight Armour" "Lace Hood" "Laced Boots" "Laminate Buckler" "Lapis Amulet" "Lattice Sandals" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Leather Buckler" "Leatherbound Hood" "Linen Belt" "Linen Wraps" "Lizardscale Boots" "Loaded Belt" "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lunar Amulet" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Martyr Crown" "Monument Greaves" "Nettle Talisman" "Oak Greathammer" "Omen Crest Shield" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Pearl Ring" "Permafrost Staff" "Piercing Crossbow" "Pilgrim Vestments" "Plate Belt" "Plate Gauntlets" "Plated Buckler" "Plated Mace" "Pointed Maul" "Primal Markings" "Pyrophyte Staff" "Quilted Vest" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Rawhide Belt" "Recurve Bow" "Reefsteel Greaves" "Reflecting Staff" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Roaring Staff" "Rogue Armour" "Rope Cuffs" "Rotwood Oar" "Rough Greaves" "Ruby Charm" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Sacral Quiver" "Sacred Focus" "Sacrificial Mantle" "Sacrificial Regalia" "Sapphire Charm" "Scale Mail" "Scarlet Pendant" "Scout's Vest" "Seaglass Spear" "Seal Relic" "Searing Wand" "Sectioned Bracers" "Secured Leggings" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shaman Mantle" "Shielded Helm" "Shortbow" "Shortsword" "Shrouded Vest" "Sickle Sword" "Sigil Crest Shield" "Silk Slippers" "Siphoning Wand" "Slim Mace" "Smuggler Coat" "Soldier Greathelm" "Solid Mask" "Sombre Gloves" "Spiked Buckler" "Spiked Club" "Spined Bracers" "Spiral Wraps" "Spired Greathelm" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Staunching Charm" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Stocky Mitts" "Stone Greaves" "Stone Tower Shield" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Tapestry Relic" "Tattered Robe" "Tempered Mitts" "Temple Maul" "Tenebrous Crown" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Charm" "Topaz Ring" "Torment Club" "Torn Gloves" "Totemic Greatclub" "Toxic Quiver" "Trimmed Greaves" "Twig Circlet" "Twig Focus" "Twisted Wand" "Utility Wraps" "Vaal Cuirass" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Velvet Cap" "Venerable Defender" "Veridical Chain" "Vermeil Circlet" "Vicious Talisman" "Visceral Quiver" "Visored Helm" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Voodoo Focus" "Votive Raiment" "War Spear" "Warden Bow" "Warding Quarterstaff" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Wide Belt" "Winged Spear" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Greathelm" "Wrapped Quarterstaff" "Wrapped Sandals" "Zealot Bow"
+	DisableDropSound True
+
+Show # other uniques
+	Rarity Unique
+	SetFontSize 36
+	SetTextColor 220 220 220 255
+	SetBorderColor 120 120 120 255
+
+Hide # gold
+	BaseType == "Gold"
+	DisableDropSound True
+
+Show # one source, or a price within 7 days, reaches the minimum
+	BaseType == "Ailith's Chimes" "Ancient Rune of Shattering" "Atziri's Allure" "Call of the Shadows" "Cirel's Cultivation" "Courtesan Mannan's Rune of Cruelty" "Einhar's Beastrite" "Guatelitzi's Ablation" "Hayoxi's Soul Core of Heatproofing" "Idol of Greust" "Idol of Kraityn" "Idol of the Martyr" "Idol of the Pharisee" "Idol of the Sycophant" "Kalisa's Crescendo" "Lesser Ward Rune" "Medved's Tending" "Oisín's Oath" "Omen of Catalysing Exaltation" "Omen of Dextral Necromancy" "Ox Idol" "Prototype Seventeen" "Quipolatl's Soul Core of Flow" "Rune of Vital Flame" "Rune of Vitality" "Soul Core of Atmohua" "Tasalio's Rhythm" "Thane Leld's Rune of Spring" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Vorana's Carnage" "Ward Rune" "Xibaqua's Rending" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation" "Zarokh's Refrain" "Zarokh's Revolt"
+	SetFontSize 42
+	SetTextColor 240 170 90 255
+	SetBorderColor 120 120 120 255
+
+Hide # below 20 ex
+	BaseType == "Adaptive Alloy" "Adaptive Catalyst" "Adept Rune" "Ailith's Chimes" "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Despair" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Ancient Rune of Animosity" "Ancient Rune of Blades" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Extraction" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of Witchcraft" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Arakaali's Lust" "Arcanist's Etcher" "Arjun's Medal" "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Atmohua's Soul Core of Retreat" "Atziri's Allure" "Bear Idol" "Betrayal of Aldur" "Bhatair's Vengeance" "Blacksmith's Whetstone" "Boar Idol" "Body Rune" "Breach Splinter" "Breath of Aldur" "Call of the Shadows" "Carapace Catalyst" "Cat Idol" "Chance Shard" "Chaos Orb" "Charging Rune" "Chayula's Catalyst" "Cholotl's Soul Core of War" "Cirel's Cultivation" "Citaqualotl's Soul Core of Foulness" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Cryptic Key" "Cyclonic Alloy" "Daresso's Passion" "Darktongue's Reproach" "Desert Rune" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Einhar's Beastrite" "Eonyr's Thunder" "Esh's Catalyst" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Delirium" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Exalted Orb" "Exceptional Verisium" "Expansive Alloy" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Flesh Catalyst" "Gemcutter's Prism" "Glacial Rune" "Glassblower's Bauble" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Adept Rune" "Greater Body Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Greater Exalted Orb" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Iron Rune" "Greater Jeweller's Orb" "Greater Mind Rune" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Rebirth Rune" "Greater Regal Orb" "Greater Resolve Rune" "Greater Robust Rune" "Greater Stone Rune" "Greater Storm Rune" "Greater Ward Rune" "Guatelitzi's Ablation" "Hayoxi's Soul Core of Heatproofing" "Helbrym's Hide" "Idol of Alira" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Idol of Oak" "Idol of Silk" "Idol of Yeena" "Idol of the Martyr" "Idol of the Pharisee" "Idol of the Sycophant" "Inspiration Rune" "Ire of Aldur" "Iron Rune" "Kalisa's Crescendo" "Kulemak's Dominion" "Kurgal's Leash" "Lady Hestra's Rune of Winter" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Desert Rune" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Iron Rune" "Lesser Jeweller's Orb" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Resolve Rune" "Lesser Robust Rune" "Lesser Stone Rune" "Lesser Storm Rune" "Lesser Ward Rune" "Liquid Envy" "Liquid Paranoia" "Liquid Verisium" "Medved's Crest of the Circle" "Medved's Tending" "Mind Rune" "Morgana's Tempest" "Mystic Alloy" "Necrotic Catalyst" "Neural Catalyst" "Ngamahu's Fire" "Oisín's Oath" "Olroth's Crest of the Sun" "Omen of Bartering" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Gambling" "Omen of Greater Exaltation" "Omen of Refreshment" "Omen of Resurgence" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Omen of the Liege" "Omen of the Sovereign" "Orb of Alchemy" "Orb of Augmentation" "Orb of Chance" "Orb of Transmutation" "Owl Idol" "Ox Idol" "Panther Idol" "Paquate's Pact" "Passion of Aldur" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Haste" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind" "Preserved Jawbone" "Preserved Rib" "Prismatic Alloy" "Protective Alloy" "Prototype Seventeen" "Quipolatl's Soul Core of Flow" "Ratha's Assault" "Rebirth Rune" "Refined Adaptive Catalyst" "Refined Carapace Catalyst" "Refined Chayula's Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst" "Refined Uul-Netol's Catalyst" "Regal Orb" "Regal Shard" "Resolve Rune" "Revered Starlit Ore" "Robust Rune" "Romira's Requital" "Rune of Accumulation" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Vital Flame" "Rune of Vitality" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Runic Alloy" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Scroll of Wisdom" "Shattered Triskelion" "Simulacrum Splinter" "Skittering Catalyst" "Snake Idol" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Opiloti" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Stag Idol" "Stoat Idol" "Stone Rune" "Storm Rune" "Styrn's Mountain" "Swift Alloy" "Tacati's Ire" "Tacati's Soul Core of Affliction" "Tasalio's Rhythm" "Tawhoa's Tending" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "The Runebinder's Alloy" "The Triskelion Reforged" "Thrud's Might" "Topotante's Soul Core of Dampening" "Transmutation Shard" "Tul's Catalyst" "Twilight Reliquary Key" "Uhtred's Crest of the Chalice" "Uhtred's Sidereus" "Uncut Skill Gem (Level 1)" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 12)" "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 2)" "Uncut Skill Gem (Level 3)" "Uncut Skill Gem (Level 4)" "Uncut Skill Gem (Level 5)" "Uncut Skill Gem (Level 6)" "Uncut Skill Gem (Level 7)" "Uncut Skill Gem (Level 8)" "Uncut Skill Gem (Level 9)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 12)" "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 15)" "Uncut Spirit Gem (Level 17)" "Uncut Spirit Gem (Level 18)" "Uncut Spirit Gem (Level 19)" "Uncut Spirit Gem (Level 4)" "Uncut Spirit Gem (Level 5)" "Uncut Spirit Gem (Level 6)" "Uncut Spirit Gem (Level 7)" "Uncut Support Gem (Level 1)" "Uncut Support Gem (Level 2)" "Uncut Support Gem (Level 3)" "Uncut Support Gem (Level 4)" "Uncut Support Gem (Level 5)" "Uromoti's Soul Core of Attenuation" "Uul-Netol's Catalyst" "Vaal Orb" "Varashta's Blessing" "Venerable Starlit Ore" "Veridical Starlit Ore" "Verisium" "Vilenta's Propulsion" "Viridi's Lead" "Vorana's Carnage" "Vorana's Crest of the Scythe" "Vruun's Aftermath" "Vruun's Inevitability" "Ward Rune" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Warding Starlit Ore" "Wolf Idol" "Xibaqua's Rending" "Xipocado's Soul Core of Dominion" "Xoph's Catalyst" "Zalatl's Soul Core of Insulation" "Zarokh's Refrain" "Zarokh's Revolt"
+	DisableDropSound True
+
+Show # %D9 $type->exoticbases $tier->superexoticbases !exotics_btier
+	Rarity Normal Magic Rare
+	BaseType == "Aberrant Sledge" "Abyssal Signet" "Ancient Gauntlets" "Ancient Leggings" "Ancient Mail" "Ancient Visor" "Anemic Flask" "Diamond" "Glacial Fortress" "Heartwood Shortbow" "Loaded Belt" "Ornate Ringmail" "Pearlescent Amulet" "Perching Staff" "Primal Markings" "Primordial Blade" "Reflecting Staff" "Runic Fork" "Sacrificial Regalia" "Scarlet Pendant" "Tenebrous Crown" "Time-Lost Diamond" "Twisted Wand" "Two-Stone Ring" "Venerable Defender" "Veridical Chain" "Warding Quarterstaff"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D8 $type->exoticbases $tier->kalandrabases !exotics_btier
+	Rarity Normal Magic Rare
+	BaseType == "Dusk Amulet" "Dusk Ring" "Gloam Amulet" "Gloam Ring" "Penumbra Amulet" "Penumbra Ring" "Tenebrous Amulet" "Tenebrous Ring"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %H8 $type->exoticbases $tier->assassincoins !exotics_btier
+	Rarity Normal Magic Rare
+	Class == "Coin"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D8 $type->exoticbases $tier->pseudocrafts1 !exotics_btier
+	Rarity Normal Magic Rare
+	BaseType == "Absent Amulet" "Grasping Mail" "Refined Breach Ring"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D8 $type->exoticbases $tier->pseudocrafts2 !exotics_ctier
+	Rarity Normal Magic Rare
+	BaseType == "Biostatic Ring" "Corona Amulet" "Distorted Amulet" "Forking Belt" "Grasping Ring" "Invoking Belt" "Kinetic Ring" "Lament Amulet" "Mnemonic Ring" "Oneiric Ring" "Portent Amulet" "Sinew Belt" "Stalking Belt" "Twisted Amulet" "Vitalic Ring"
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D8 $type->exoticbases $tier->commonexoticbaseshigh !gear_jewelmagic
+	ItemLevel >= 82
+	Rarity Normal Magic
+	BaseType == "Breach Ring"
+	SetFontSize 42
+	SetTextColor 0 70 255 255
+	SetBorderColor 0 70 255 255
+	SetBackgroundColor 30 0 70 255
+	PlayAlertSound 2 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # $type->artifact $tier->fishingrod !exotics_artifact
+	Rarity Normal Magic Rare
+	Class == "Fishing Rods"
+	SetFontSize 40
+	SetTextColor 240 0 0 255
+	SetBorderColor 240 0 0 255
+	SetBackgroundColor 20 20 0 255
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 1 Orange Pentagon
+
+Show # %D9 $type->exotic->exceptional $tier->overqual1q1 !exotics_artifacthigh
+	Corrupted False
+	Quality >= 27
+	Rarity Normal Magic Rare
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Cinquedea" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dark Blade" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	SetFontSize 42
+	SetTextColor 240 0 0 255
+	SetBorderColor 240 0 0 255
+	SetBackgroundColor 70 0 20 255
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 0 Orange Pentagon
+
+Show # %D9 $type->exotic->exceptional $tier->oversockt1s3 !exotics_artifacthigh
+	Corrupted False
+	Sockets >= 3
+	Rarity Normal Magic Rare
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Cinquedea" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dark Blade" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	SetFontSize 42
+	SetTextColor 240 0 0 255
+	SetBorderColor 240 0 0 255
+	SetBackgroundColor 70 0 20 255
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 0 Orange Pentagon
+
+Show # %D9 $type->exotic->exceptional $tier->oversockt1s2 !exotics_artifacthigh
+	Corrupted False
+	Sockets >= 2
+	Rarity Normal Magic Rare
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Cinquedea" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dark Blade" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	SetFontSize 42
+	SetTextColor 240 0 0 255
+	SetBorderColor 240 0 0 255
+	SetBackgroundColor 70 0 20 255
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 0 Orange Pentagon
+
+Show # %D9 $type->exotic->exceptional $tier->chancingoverqual !itemproperty_achancing
+	Corrupted False
+	Quality >= 24
+	Rarity Normal
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear"
+	SetFontSize 45
+	SetTextColor 125 255 89 255
+	SetBorderColor 125 255 89 255
+	SetBackgroundColor 0 50 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # %D9 $type->exotic->exceptional $tier->chancingoversocket3 !itemproperty_achancing
+	Corrupted False
+	Sockets >= 3
+	Rarity Normal
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear"
+	SetFontSize 45
+	SetTextColor 125 255 89 255
+	SetBorderColor 125 255 89 255
+	SetBackgroundColor 0 50 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # %D9 $type->exotic->exceptional $tier->chancingoversocket2 !itemproperty_achancing
+	Corrupted False
+	Sockets >= 2
+	Rarity Normal
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear"
+	SetFontSize 45
+	SetTextColor 125 255 89 255
+	SetBorderColor 125 255 89 255
+	SetBackgroundColor 0 50 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # %D7 $type->exotic->exceptional $tier->oversockt2s3 !exotics_btier
+	Corrupted False
+	Sockets >= 3
+	Rarity Normal Magic Rare
+	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D7 $type->exotic->exceptional $tier->oversockt2s2 !exotics_btier
+	Corrupted False
+	Sockets >= 2
+	Rarity Normal Magic Rare
+	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D7 $type->exotic->exceptional $tier->overqual1q2 !exotics_ctier
+	Corrupted False
+	Quality >= 21
+	Rarity Normal Magic Rare
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D9 $type->exotic->state $tier->twicecorruptedmagic !exotics_ctier
+	TwiceCorrupted True
+	Rarity Normal Magic
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D7 $type->chancing $tier->chancea !itemproperty_achancing
+	Mirrored False
+	Corrupted False
+	Rarity Normal
+	BaseType == "Heavy Belt" "Utility Belt"
+	SetFontSize 45
+	SetTextColor 125 255 89 255
+	SetBorderColor 125 255 89 255
+	SetBackgroundColor 0 50 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # %D9 $type->endgame->normalcraft->economy $tier->group1t1 !itemproperty_aecocraft
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 82
+	Rarity Normal
+	BaseType == "Ancestral Sword" "Ancestral Tiara" "Crescent Dagger" "Daggerfoot Shoes" "Falconer's Jacket" "Maji Talisman" "Obliterator Bow" "Ornate Knife" "Ritual Dagger" "Slipstrike Vest" "Spectral Kris" "Storm Dagger" "Tawhoan Tower Shield" "Tyrant Blade" "Vaal Greaves" "Vile Robe" "Warlord Cuirass"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 127 127 255
+	SetBackgroundColor 65 0 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # %D7 $type->endgame->normalcraft->economy $tier->group1t2 !itemproperty_becocraft
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 82
+	Rarity Normal
+	BaseType == "Blacksteel Sabatons" "Desolate Crossbow" "Drakeskin Boots" "Gemini Bow" "Gemini Crossbow" "Heavy Trap" "Imperial Greathelm" "Kamasan Tiara" "Masterwork Trap" "Mechanised Trap" "Sanctified Staff" "Siege Crossbow" "Sirenscale Gloves" "Sleek Jacket" "Tasalian Focus" "Vaal Mitts"
+	SetFontSize 40
+	SetBorderColor 255 127 127
+	SetBackgroundColor 20 20 0 255
+	PlayAlertSound 3 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Diamond
+
+Show # %D9 $type->endgame->normalcraft->economy $tier->group2t1 !itemproperty_aecocraft
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 81
+	Rarity Normal
+	BaseType == "Extravagant Crossbow" "Holy Longsword" "Khanda" "Plate Belt" "Solar Amulet"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 127 127 255
+	SetBackgroundColor 65 0 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # %D8 $type->ut->magic $tier->gear5a !exotics_btier
+	UnidentifiedItemTier >= 5
+	Rarity Magic
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Cinquedea" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dark Blade" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	AreaLevel >= 65
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D7 $type->ut->magic $tier->gear4a !exotics_ctier
+	UnidentifiedItemTier >= 4
+	Rarity Magic
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Amphora Trap" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Cinquedea" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dark Blade" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	AreaLevel >= 65
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D7 $type->ut->magic $tier->gear5b !exotics_ctier
+	UnidentifiedItemTier >= 5
+	Rarity Magic
+	BaseType == "Abyssal Cuirass" "Acrid Wand" "Aegis Quarterstaff" "Akoyan Club" "Ancestral Sword" "Ancient Buckler" "Ancient Cuffs" "Apostle Leggings" "Ashbark Talisman" "Attuned Wand" "Austere Garb" "Barbed Bracers" "Baroque Targe" "Cavalry Boots" "Champion Helm" "Charged Dirk" "Charmed Shoes" "Chronal Sceptre" "Cinched Boots" "Clasped Sceptre" "Commander Gauntlets" "Cryptic Helm" "Cultist Gauntlets" "Death Mantle" "Desert Cap" "Divine Crown" "Dragonscale Boots" "Dreaming Quarterstaff" "Elegant Crossbow" "Elegant Wraps" "Extravagant Crossbow" "Fanatic Bow" "Fang Talisman" "Faridun Mask" "Feathered Raiment" "Flexed Crossbow" "Flowing Raiment" "Fortified Hammer" "Fortress Sabatons" "Fortress Tower Shield" "Frigid Wand" "Fungal Talisman" "Gemini Crossbow" "Gleaming Cuffs" "Grand Bracers" "Grand Spear" "Guardian Bow" "Heavy Trap" "Hexed Blade" "Imperial Sword" "Jaw Trap" "Kamasan Tiara" "Khanda" "Leyline Focus" "Luxurious Slippers" "Masked Greathelm" "Mortuary Sword" "Noble Sabatons" "Opulent Gloves" "Ornate Greaves" "Ornate Knife" "Ornate Mitts" "Ornate Plate" "Overclad Armour" "Paragon Greathelm" "Penetrating Quiver" "Quickslip Shoes" "Rambler Jacket" "Reaping Staff" "Regalia Longsword" "Rending Staff" "Roaring Staff" "Ruination Maul" "Sabre" "Sacramental Robe" "Sacred Focus" "Saintly Crown" "Sanctified Staff" "Sandsworn Sandals" "Searing Wand" "Seastorm Mantle" "Siphoning Wand" "Soaring Mask" "Soaring Spear" "Soaring Targe" "Sorcerous Tiara" "Spiked Spear" "Stalking Bracers" "Stalking Spear" "Stoic Sceptre" "Strife Pick" "Striking Quarterstaff" "Swiftstalker Coat" "Tawhoan Greatclub" "Temple Spear" "Thane Mail" "Thunder Talisman" "Trapper Hood" "Utzaal Cuirass" "Vaal Crest Shield" "Vaal Gloves" "Vaal Greaves" "Vaal Mitts" "Vaal Tower Shield" "Vaal Wraps" "Visceral Quiver" "Volant Quiver" "Voltaic Staff" "Voltaic Trap" "Warlock Leggings" "Woven Cap" "Wrath Sceptre" "Wyrmscale Coat"
+	AreaLevel >= 65
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D8 $type->ut->magic $tier->j5a !exotics_btier
+	UnidentifiedItemTier >= 5
+	Rarity Magic
+	BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
+	AreaLevel >= 65
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D8 $type->ut->magic $tier->j4a !exotics_btier
+	UnidentifiedItemTier >= 4
+	Rarity Magic
+	BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
+	AreaLevel >= 65
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D7 $type->ut->magic $tier->j3a !exotics_ctier
+	UnidentifiedItemTier >= 3
+	Rarity Magic
+	BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
+	AreaLevel >= 65
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D7 $type->ut->magic $tier->j5b !exotics_ctier
+	UnidentifiedItemTier >= 5
+	Rarity Magic
+	BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
+	AreaLevel >= 65
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D7 $type->ut->magic $tier->j4b !exotics_ctier
+	UnidentifiedItemTier >= 4
+	Rarity Magic
+	BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
+	AreaLevel >= 65
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D7 $type->ut->magic $tier->j5c !exotics_ctier
+	UnidentifiedItemTier >= 5
+	Rarity Magic
+	BaseType == "Crimson Amulet" "Double Belt" "Emerald Ring" "Fine Belt" "Heavy Belt" "Iron Ring" "Lazuli Ring" "Long Belt" "Rawhide Belt"
+	AreaLevel >= 65
+	SetFontSize 40
+	SetTextColor 0 240 190 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 1 Blue Diamond
+
+Show # %D9 $type->endgame->charms $tier->topqualitycharms !exotics_btier
+	Mirrored False
+	Corrupted False
+	Quality >= 18
+	ItemLevel >= 82
+	Rarity Normal Magic
+	Class == "Charms"
+	AreaLevel >= 65
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # %D7 $type->endgame->jewellery $tier->jt1ideallevel !gear_highlightdrop2
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 82
+	Rarity Normal Magic
+	BaseType == "Amethyst Ring" "Breach Ring" "Prismatic Ring" "Solar Amulet"
+	AreaLevel >= 65
+	SetFontSize 42
+	SetBackgroundColor 30 0 70 255
+
+Show # rare gear, top tier
+	Rarity Rare
+	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Claws" "Crest Shields" "Crossbows" "Daggers" "Flails" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Wands"
+	UnidentifiedItemTier >= 5
+	SetFontSize 45
+	SetTextColor 255 255 119 255
+	SetBorderColor 255 255 119 255
+	SetBackgroundColor 80 65 0 255
+	CustomAlertSoundOptional "MysticSounds/rare_t5.wav" 300
+	PlayEffect Yellow
+	MinimapIcon 0 Yellow Diamond
+
+Show # rare gear while levelling
+	Rarity Rare
+	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Claws" "Crest Shields" "Crossbows" "Daggers" "Flails" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Wands"
+	AreaLevel < 65
+	SetFontSize 38
+	SetTextColor 205 205 95 255
+	SetBorderColor 120 120 120 255
+
+Hide # remaining normal and magic gear
+	Rarity Normal Magic Rare
+	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Claws" "Crest Shields" "Crossbows" "Daggers" "Flails" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Wands"
+	DisableDropSound True
+
+Show # waystones
+	Class == "Waystones"
+	SetFontSize 40
+	SetTextColor 220 220 220 255
+	SetBorderColor 120 120 120 255
+
+Show # no price data: shown so nothing valuable is lost
+	SetFontSize 36
+	SetTextColor 220 220 220 255
+	SetBorderColor 120 120 120 255
