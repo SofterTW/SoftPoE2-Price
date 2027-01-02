@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "rev": 1798894653,
+ "generated": 1798894653910,
+ "files": {
+  "Mystic_market.filter": {
+   "size": 81604,
+   "sha256": "eb0d274f517979be8520b7df14e3b9b876969af511e0091c179e7be4ad01a43b"
+  },
+  "Mystic_market_20E.filter": {
+   "size": 67960,
+   "sha256": "90b63054e06b5ae04ed9c867fdd7185b62deb5c770b2c3eac75ef4b0e374ef50"
+  },
+  "Mystic_market_50E.filter": {
+   "size": 66240,
+   "sha256": "e67968e0d027af0ea90ffce0e7aa5528bcc2c0a719b9f06fa7210bdabc0b5872"
+  },
+  "Mystic_market_1D.filter": {
+   "size": 62494,
+   "sha256": "1fa1167f0af95ede15b59dd5e6090e200c51a6dc9bbe2a154aa980a0678163d0"
+  },
+  "MysticSounds/jackpot.wav": {
+   "size": 129470,
+   "sha256": "b797ba102658c3ab80baafc8d5a81011ee811a229ad6070136ca9bcfdda3fd61"
+  },
+  "MysticSounds/high.wav": {
+   "size": 204394,
+   "sha256": "f6309fd9e48898daa7307005f8564f9eac073ee707fc5aff2f4bef6db0e3b5d0"
+  },
+  "MysticSounds/worth.wav": {
+   "size": 136094,
+   "sha256": "918f84886ed1abbbb8a732e08df9eddcba92d1c1c7e65721a8cd1c205241c28b"
+  },
+  "MysticSounds/rare_t5.wav": {
+   "size": 216570,
+   "sha256": "edc18e63a401c71664780860661826e3410004695c5b13b897822b10bbbb7769"
+  },
+  "MysticSounds/exceptional.wav": {
+   "size": 215630,
+   "sha256": "40e4cfa787fc3c8fd998599f2cb4f9f12e654c400867c6dd12db9875f731e4f0"
+  }
+ },
+ "data": {
+  "name": "Mystic_data.json",
+  "size": 341765,
+  "sha256": "744b18b5d559ccc4747d232295a486784caef804a6b931a0cf55d4bd4eb83b67",
+  "generated": 1798894653910
+ },
+ "voiceIndex": {
+  "name": "voices.json",
+  "size": 242024,
+  "sha256": "552f0fffdbe3dcb144acfd3e6a4830cf6b49f00d3ab5679706d7927c773c751f"
+ }
+}
